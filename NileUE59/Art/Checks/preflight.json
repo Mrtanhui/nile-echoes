@@ -1,0 +1,193 @@
+{
+  "time": "2026-12-27T18:20:35.954169+00:00",
+  "shots": {
+    "street": {
+      "original": "$WORKSPACE/Nile-光影试玩-01/Blender-写实试渲/工程/01-开罗商业街.blend",
+      "original_hash": "ea9c32bdc14da9050d4d088d81a44c58dac7a33d39eaec6be7d6ac262e79e49b",
+      "scene": "Scenes/01-开罗商业街.blend",
+      "scene_hash": "764ac5fd2ad6eb36c1c3a38ad87d1875da914592abc316cfac721596f3e19f2f",
+      "preview": "Studies/street-proof.png",
+      "preview_hash": "c862857a81390d1dece2073fa0a38d2b71d13354e4a2c59921acc7c2f3d93d17",
+      "size": [
+        960,
+        540
+      ],
+      "packed_images": 78,
+      "layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        29,
+        30,
+        31,
+        32,
+        33,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51
+      ],
+      "camera_error": [
+        0.0,
+        1.8671101460071903e-07,
+        3.2880225830922427e-07
+      ]
+    },
+    "river": {
+      "original": "$WORKSPACE/Nile-光影试玩-01/Blender-写实试渲/工程/02-尼罗河与吉萨.blend",
+      "original_hash": "521ea013ead2c9058884221b3d66ac297f32df3ce34db7321fbeff77a8764594",
+      "scene": "Scenes/02-尼罗河与吉萨.blend",
+      "scene_hash": "09bf07de773b62c126ff42da722e667484cea48d294ce31329754c8986e37991",
+      "preview": "Studies/river-proof.png",
+      "preview_hash": "733dc8c4140f4d81f4b361f46d84f6776f34b34d34fbf2dac15a49c4878de792",
+      "size": [
+        960,
+        540
+      ],
+      "packed_images": 41,
+      "layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        17,
+        18,
+        19,
+        20,
+        21,
+        42,
+        43,
+        46,
+        47
+      ],
+      "camera_error": [
+        0.0,
+        1.1151007970493857e-07,
+        1.6183705042749352e-07
+      ]
+    },
+    "hero": {
+      "original": "$WORKSPACE/Nile-光影试玩-01/Blender-写实试渲/工程/03-集市人物近景.blend",
+      "original_hash": "d7ab2d4279664d4c5ccf0f0fdf8f01e1ff813b4a07b4e9fa261f91613977dd3d",
+      "scene": "Scenes/03-集市人物近景.blend",
+      "scene_hash": "002a8724ab7f0fd5b7ab7bcd67decfd9e578223cb776f3f63d0ab093099c6487",
+      "preview": "Studies/hero-seams.png",
+      "preview_hash": "b6c3e67e5223d25871fb104ce78b095050ddcd25803b5c0ea4c448aac114751c",
+      "size": [
+        1280,
+        720
+      ],
+      "packed_images": 85,
+      "layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        29,
+        30,
+        31,
+        32,
+        33,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51
+      ],
+      "camera_error": [
+        0.0,
+        8.429369702178807e-08,
+        4.32827508234368e-06
+      ]
+    },
+    "night": {
+      "original": "$WORKSPACE/Nile-光影试玩-01/Blender-写实试渲/工程/04-照相馆夜街.blend",
+      "original_hash": "bd3216a1c2662ef0c4de891a94217a60597af6511d8d6703e6aac2e9678e5d37",
+      "scene": "Scenes/04-照相馆夜街.blend",
+      "scene_hash": "e271cc28b60871b948b02d013d97ecf5f81737e838886042efe4245caa2c5894",
+      "preview": "Studies/night-proof.png",
+      "preview_hash": "387386541d5a47e7dd7816139810f73977b397ede9be1e98a0ad03eb744e5599",
+      "size": [
+        960,
+        540
+      ],
+      "packed_images": 75,
+      "layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        32,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51
+      ],
+      "camera_error": [
+        0.0,
+        6.664001874625056e-08,
+        3.2880225830922427e-07
+      ]
+    }
+  }
+}

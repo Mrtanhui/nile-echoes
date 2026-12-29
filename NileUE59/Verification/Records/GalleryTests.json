@@ -1,0 +1,41 @@
+{
+  "screens": [
+    {
+      "width": 1440,
+      "height": 920,
+      "tabs": 13,
+      "pairs": 5
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "tabs": 13,
+      "pairs": 5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "tabs": 13,
+      "pairs": 5
+    }
+  ],
+  "resources": [
+    "modern_0_bazar.png",
+    "modern_0_hero.png",
+    "modern_0_inset31.png",
+    "modern_0_street.png",
+    "modern_0_street_shift.png",
+    "modern_1_street.png",
+    "modern_2_bazar.png",
+    "modern_2_night.png",
+    "old_0_front.png",
+    "old_0_gi.png",
+    "old_0_market.png",
+    "old_0_river.png",
+    "old_0_river_shift.png",
+    "old_1_dusk.png",
+    "old_1_waterfront.png",
+    "old_2_river.png"
+  ],
+  "errors": []
+}

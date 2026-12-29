@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>尼罗河回声 · <!--NILE_MODE--></title>
+<style>
+:root{--gold:#e8b87b;--brass:#dacaac;--txt:#eeede7;--soft:#a7b5b7;--dim:#687c80;--abyss:#071317;--line:#26383b;--front:#102328;--serif:"Songti SC","STSong","Noto Serif CJK SC",serif;--sand:"Avenir Next",Avenir,system-ui,-apple-system,"PingFang SC",sans-serif;--alignment:41%;font-family:var(--sand);background:var(--abyss);color:var(--txt);font-size:15px;line-height:1.6}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+button,a,input{font:inherit;outline-offset:5px}
+button{border:0;background:transparent;color:inherit;cursor:pointer;padding:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold)}
+a{text-decoration:none;color:var(--brass)}
+a:hover,button:hover{color:var(--gold)}
+svg{vertical-align:middle;display:block;flex:none}
+button[aria-pressed=true]{color:var(--gold)}
+body{padding:clamp(18px,2.25vw,42px) clamp(22px,3.65vw,86px) 24px}
+.wrap{margin:auto;max-width:1920px}
+header,.mast,.controls,nav,.actions,.stage-info,.meta,footer,.tools,#zoom,.byline,.explain,.refs{display:flex;align-items:center}
+header,.controls,.stage-info,footer,.byline{justify-content:space-between}
+header{padding-bottom:clamp(17px,2.2vw,33px);gap:18px}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:.08em;line-height:1.18}
+h1{font-size:clamp(24px,2vw,36px)}
+.mast{gap:17px}
+#mark{color:var(--gold);width:54px;height:54px}
+.roman{text-transform:uppercase;letter-spacing:.235em;color:var(--soft);font-size:10px;margin-top:4px}
+.byline{font-size:13px;gap:18px;color:var(--soft)}
+.byline strong{color:var(--gold);letter-spacing:.22em;font-size:15px;font-weight:500;border-right:1px solid var(--line);padding-right:18px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(255px,22.5vw,375px);gap:clamp(24px,2.5vw,46px)}
+.controls{min-height:44px;padding-bottom:13px}
+.tools,.refs,.actions{gap:14px}
+.refs{color:var(--soft);font-size:13px}
+.refs span{font-size:12px;letter-spacing:.14em}
+#mode{padding:3px 13px;border:1px solid #385057;border-radius:3px;transition:background .15s}
+#mode[aria-pressed=true]{background:#273f42;border-color:#39585c;color:var(--txt)}
+#mode:hover{border-color:var(--gold)}
+nav{gap:14px}
+nav button{font-size:14px}
+nav button+button{border-left:1px solid #33474d;padding-left:14px}
+.tools button{font-size:13px;color:var(--soft);height:27px}
+#zoom{gap:9px}
+#zoom button{font-size:18px;width:21px}
+#zoom button[disabled]{color:#45585e}
+#zoom #scale{font-variant-numeric:tabular-nums;min-width:34px;font-size:12px}
+.tools .square{width:26px;display:flex;align-items:center;justify-content:center}
+.tools button:hover{color:var(--gold)}
+#pic{aspect-ratio:16/9;overflow:hidden;position:relative;isolation:isolate;background:#102024;touch-action:none;user-select:none;cursor:ew-resize;--alignment:41%}
+#pic.magnify{cursor:grab}
+#pic[aria-busy=true]{background-size:cover;background-position:center}
+#pic[aria-busy=true] img,#pic[aria-busy=true] #pane,#pic[aria-busy=true] #divide,#pic[aria-busy=true] .cap{visibility:hidden}
+#pic[aria-busy=true]:after{content:"加载原图…";position:absolute;bottom:12px;right:13px;background:#0a161aea;color:#eeede7;padding:6px 12px;font-size:12px;letter-spacing:.04em}
+#pic.magnify:active{cursor:grabbing}
+#pic img{width:100%;height:100%;display:block;position:absolute;inset:0;transform-origin:center center;pointer-events:none;-webkit-user-drag:none}
+#pane{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--alignment)) 0 0);background:#172a30}
+#divide{position:absolute;top:0;left:var(--alignment);height:100%;transform:translateX(-50%);width:42px;display:flex;align-items:center;justify-content:center;cursor:ew-resize}
+#divide:before{content:"";background:#fff9e8;position:absolute;top:0;bottom:0;width:2px;box-shadow:0 0 9px #0c131a80}
+#divide:focus-visible{outline-offset:-5px}
+.grip{position:relative;border:1px solid #fff9e8;color:white;width:38px;height:38px;background:#111d24cc;border-radius:50%;display:grid;place-items:center}
+#pic.full #pane,#pic.full #divide,#pic.full #lcap,#pic.full #rcap{display:none}
+.cap{position:absolute;bottom:12px;left:13px;background:#0a161aeb;border:1px solid #dae8e92d;letter-spacing:.025em;color:white;font-size:12px;padding:5px 11px;border-radius:2px;pointer-events:none}
+#rcap{left:auto;right:13px}
+#err{position:absolute;inset:0;align-content:center;text-align:center;background:var(--front);font-size:15px;color:var(--gold)}
+.stage-info{border-bottom:1px solid var(--line);padding:20px 0 17px;gap:15px}
+.details{display:flex;align-items:center;gap:16px}
+.number{font-family:Georgia,serif;font-variant-numeric:lining-nums;color:var(--gold);font-size:32px;font-style:italic;line-height:1}
+h2{font-size:clamp(22px,1.6vw,30px);letter-spacing:.045em}
+.actions{font-size:13px;gap:18px;white-space:nowrap}
+.actions a{display:flex;gap:5px;align-items:center}
+.meta{gap:8px 19px;flex-wrap:wrap;font-size:12px;letter-spacing:.02em;color:var(--soft);padding-top:14px}
+.meta span{display:inline-flex;align-items:center;gap:7px}
+.meta span+span:before{content:"";width:3px;height:3px;border-radius:50%;background:var(--dim);margin-right:11px}
+aside{display:flex;flex-direction:column}
+.sidehead{min-height:44px;color:var(--soft);letter-spacing:.07em;font-size:13px;padding:5px 0 13px;display:flex;align-items:center;justify-content:space-between}
+.tiny{font-size:11px;letter-spacing:.07em;color:#91a4a9}
+#reel{display:grid;grid-template-columns:1fr;gap:12px}
+.shot{display:grid;grid-template-columns:42% 1fr;align-items:center;text-align:left;gap:14px;position:relative;min-width:0;padding:5px;border:1px solid transparent;transition:background .16s}
+.shot[aria-pressed=true]{background:var(--front);border-color:#405657}
+.shot[aria-pressed=true]:after{content:"";position:absolute;width:2px;left:-1px;top:10%;bottom:10%;background:var(--gold)}
+.shot img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;opacity:.74}
+.shot:hover,.shot[aria-pressed=true]{color:var(--gold)}
+.shot:hover img,.shot[aria-pressed=true] img{opacity:1}
+.shot b{font-weight:500;font-size:clamp(13px,1vw,17px);display:block;padding:2px 0 0}
+.shot i{font-size:11px;letter-spacing:.14em;font-style:normal;color:var(--soft)}
+.shot sup{display:inline-block;font-size:11px;vertical-align:baseline;margin-right:6px}
+.caption{margin-top:clamp(22px,2.4vw,40px);padding-top:24px;border-top:1px solid var(--line);color:var(--soft)}
+h3{color:var(--gold);font-weight:500;letter-spacing:.08em;font-size:14px;margin-bottom:9px}
+.caption p{font-size:14px;line-height:1.9;text-wrap:pretty}
+#focus{display:flex;gap:17px;align-items:center;flex-wrap:wrap;margin-top:12px}
+#focus button{font-size:13px;color:var(--brass);display:flex;align-items:center;gap:6px;padding:3px 0;border-bottom:1px solid #334846}
+#focus button:hover,#focus button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+footer{gap:22px;color:var(--soft);font-size:12px;padding:28px 0 0}
+.explain{gap:11px}
+.explain svg{color:var(--gold)}
+.expanded{overflow:hidden}
+.expanded #stage{position:fixed;inset:0;margin:0;background:#03090b;z-index:10;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+.expanded .controls,.expanded #pic{width:min(100%,calc((100dvh - 90px)*16/9))}
+.expanded #stage .meta,.expanded .stage-info{display:none}
+@media(max-width:1110px){body{padding-left:24px;padding-right:24px}.layout{grid-template-columns:minmax(0,1fr) 228px;gap:22px}.shot{gap:10px;grid-template-columns:40% 1fr}.shot i{font-size:10px}#reel{gap:6px}.caption{margin-top:18px;padding-top:14px}.caption p{font-size:13px}.meta{gap:5px 11px}.meta span+span:before{margin-right:5px}.actions{gap:11px;font-size:12px}.byline span{display:none}.byline strong{border:0;padding:0}.refs span{display:none}}
+@media(max-width:900px){.layout{display:flex;flex-direction:column;gap:22px}#reel{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.shot{display:flex;flex-direction:column;gap:6px;padding:6px;align-items:flex-start}.shot i{display:none}.shot b{font-size:13px;padding-bottom:4px}.sidehead{display:none}.caption{border:0;padding-top:0}.caption h3,.caption p{display:inline}.caption h3{margin-right:12px}.meta{gap:4px 14px}.actions{gap:16px}footer{align-items:flex-start;flex-direction:column;gap:10px;padding-top:19px;border-top:1px solid var(--line);margin-top:22px}}
+@media(max-width:620px){body{padding:17px 14px 22px}#mark{width:43px;height:43px}.mast{gap:12px}.byline strong{font-size:12px}h1{font-size:21px}.roman{font-size:8px}.controls{gap:11px;min-height:42px;padding-bottom:10px}.refs{gap:10px}nav{gap:9px}nav button{font-size:12px}nav button+button{padding-left:9px}.tools{gap:8px}#mode{padding:3px 8px;font-size:12px}#zoom{gap:0}.stage-info{flex-direction:column;gap:12px;align-items:flex-start;padding:15px 0 13px}.details{gap:10px}.number{font-size:26px}h2{font-size:21px}.actions{gap:20px}.cap{font-size:10px;padding:4px 7px;bottom:7px;left:7px}.grip{width:31px;height:31px}#rcap{left:auto;right:7px}#reel{grid-template-columns:1fr 1fr;gap:8px}.shot{display:grid;grid-template-columns:43% 1fr;gap:7px}.shot sup{display:none}.shot b{font-size:12px}.meta{font-size:11px;gap:5px}.meta span+span:before{margin-right:1px}.meta span:nth-child(n+4){display:none}.expanded #stage{padding:10px}.expanded .controls,.expanded #pic{width:min(100%,calc((100dvh - 68px)*16/9))}}
+@media(max-width:370px){#zoom{display:none}.byline strong{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="mast">
+<svg id="mark" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45"><circle cx="28" cy="22" r="18" stroke-opacity=".55"/><path d="M11 32 28 8l17 24M28 8l1 23M4 34q6-5 12 0t12 0 12 0 12 0M4 40q6-5 12 0t12 0 12 0 12 0M11 46q6-5 12 0t12 0 12 0"/><circle cx="28" cy="8" r="3" fill="currentColor"/></svg>
+<div><h1>尼罗河回声</h1><p class="roman">Echoes of the Nile</p></div>
+</div>
+<div class="byline"><strong><!--NILE_MODE--></strong><span>Blender · Cycles 离线渲染</span></div>
+</header>
+<main class="layout">
+<section id="stage" aria-label="同机位画面比较">
+<div class="controls">
+<div class="refs"><span>对比原图</span><nav aria-label="左侧画面"><button id="trial" type="button">原试玩</button><button id="old" type="button">旧版 Cycles</button></nav><button type="button" id="mode">仅看新版</button></div>
+<div class="tools">
+<div id="zoom"><button type="button" id="minus" aria-label="缩小">−</button><button type="button" id="scale" title="重置缩放">1×</button><button type="button" id="plus" aria-label="放大">＋</button></div>
+<button id="expand" type="button" class="square" aria-label="展开放映" title="展开放映 · Esc 退出"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4"><path id="corners" d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5"/></svg></button>
+</div></div>
+<figure id="pic" aria-label="拖动分隔线比较画面，可双击放大">
+<img id="new" alt="新版 Cycles 离线成图" draggable="false">
+<div id="pane"><img id="before" alt="同机位原始画面" draggable="false"></div>
+<div class="cap" id="lcap"></div><div class="cap" id="rcap">新版 Cycles</div>
+<div id="divide" tabindex="0" role="slider" aria-label="左侧画面所占百分比" aria-valuemin="0" aria-valuemax="100" aria-valuenow="41">
+<div class="grip"><svg width="23" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m8 5-5 5 5 5m8 0 5-5-5-5"/></svg></div>
+</div>
+<div id="err" hidden role="alert">图像未能载入，请保留随页附带的图片目录。</div>
+</figure>
+<div class="stage-info"><div class="details" aria-live="polite"><span id="serial" class="number"></span><h2 id="name"></h2></div>
+<div class="actions"><a id="big" target="_blank" rel="noopener">打开原图 ↗</a><a id="blend" download>工程 ↓</a><a id="log" target="_blank" rel="noopener">渲染记录 ↗</a></div></div>
+<div class="meta" id="meta"></div>
+</section>
+<aside>
+<div class="sidehead"><span>镜头选择</span><span class="tiny">01 — 04</span></div>
+<div id="reel" aria-label="四景切换"></div>
+<div class="caption"><h3 id="detail"></h3><p id="desc"></p><div id="focus" aria-label="放大局部细节"></div></div>
+</aside>
+</main>
+<footer><div class="explain"><svg width="19" height="18" viewBox="0 0 19 18" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 5 2 9l4 4m7 0 4-4-4-4M9.5 1v16"/></svg><p>拖动分隔线对照，双击放大后可拖动画面。按 1 至 4 切换镜头。</p></div><p>新版画面为离线作品。游玩帧率请参阅实时版测试。</p></footer>
+</div>
+<script>
+'use strict'
+const shots=<!--NILE_DATA-->
+const details={
+  street:[['车窗反光',.234,.377],['路面砂砾',.720,.792]],
+  river:[['船头绳结',.823,.823],['远岸帆影',.788,.237]],
+  hero:[['眉眼与发丝',.431,.345],['衣领与鞍缝',.481,.702]],
+  night:[['花灯与窗景',.322,.319],['石板反光',.713,.708]]
+}
+const $=id=>document.getElementById(id)
+const stage=$('pic'),line=$('divide')
+let selection=0,reference='old',single=false,position=41,magnification=1,offsetX=0,offsetY=0,drag=null,large=false,seq=0
+let spot=-1
+const clamp=(n,min,max)=>Math.max(min,Math.min(max,n))
+const pressed=(e,b)=>e.setAttribute('aria-pressed',String(b))
+const fact=(s)=>{let e=document.createElement('span');e.textContent=s;return e}
+function layout(){
+  const w=stage.clientWidth,h=stage.clientHeight
+  Array.from($('focus').children).forEach((e,i)=>pressed(e,i===spot))
+  if(spot>=0){
+    const [,x,y]=details[shots[selection].id][spot]
+    offsetX=(.5-x)*w*magnification
+    offsetY=(.5-y)*h*magnification
+  }
+  const maxX=w*(magnification-1)*.5,maxY=h*(magnification-1)*.5
+  offsetX=clamp(offsetX,-maxX,maxX)
+  offsetY=clamp(offsetY,-maxY,maxY)
+  stage.style.setProperty('--alignment',position+'%')
+  line.setAttribute('aria-valuenow',Math.round(position))
+  line.setAttribute('aria-valuetext',Math.round(position)+'% '+$('lcap').textContent)
+  $('lcap').hidden=position*w/100<111
+  $('rcap').hidden=(100-position)*w/100<111
+  stage.classList.toggle('magnify',magnification>1)
+  for(const e of [$('new'),$('before')])e.style.transform='translate('+offsetX+'px,'+offsetY+'px) scale('+magnification+')'
+  $('scale').textContent=magnification+'×'
+  $('minus').disabled=magnification===1
+  $('plus').disabled=magnification===4
+}
+function compare(source,alone=false){
+  reference=source;single=alone
+  stage.classList.toggle('full',single)
+  for(const id of ['trial','old'])pressed($(id),!single&&id===source)
+  pressed($('mode'),single);$('mode').textContent=single?'返回对照':'仅看新版'
+  $('lcap').textContent=source==='old'?'旧版 Cycles':'原试玩'
+  $('before').src=shots[selection][source]
+  $('before').alt=shots[selection].name+' · '+$('lcap').textContent
+  if(position===0||position===100)position=41
+  layout()
+}
+function choose(index){
+  selection=index
+  const s=shots[index],revision=++seq
+  if(location.hash!=='#'+s.id){
+    try{history.replaceState(null,'','#'+s.id)}catch{location.hash=s.id}
+  }
+  stage.style.backgroundImage='url("'+s.thumb+'")'
+  stage.setAttribute('aria-busy','true')
+  $('err').hidden=true
+  $('new').src=s.image
+  $('new').alt=s.name+' · 新版 Cycles'
+  magnification=1;offsetX=0;offsetY=0;spot=-1
+  $('serial').textContent=s.index;$('name').textContent=s.title
+  $('detail').textContent=s.detail;$('desc').textContent=s.desc
+  $('focus').replaceChildren(...details[s.id].map(([label],i)=>{
+    const b=document.createElement('button')
+    b.type='button'
+    b.innerHTML='<svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="7" cy="7" r="5.4"/><path d="M7 4v6M4 7h6m4 4 5 5"/></svg>'+label
+    b.onclick=()=>{
+      if(spot===i){zoom(1);return}
+      spot=i;magnification=4;position=43;layout()
+      if(window.innerWidth<=900)$('stage').scrollIntoView({block:'center'})
+    }
+    return b
+  }))
+  $('big').href=s.image;$('big').textContent=(s.size[0]===3840?'4K 原图':'查看小样')+' ↗'
+  $('blend').href=s.scene;$('blend').hidden=!s.scene;$('log').href=s.evidence
+  $('meta').replaceChildren(...[s.size[0]+' × '+s.size[1]+' · '+s.size[2]+' 位',s.fov+'° 水平视角','最多 '+s.samples+' 次采样','Blender '+s.version,'渲染 '+Math.floor(s.duration/60)+' 分 '+(s.duration%60)+' 秒'].map(fact))
+  Array.from($('reel').children).forEach((b,i)=>pressed(b,i===index))
+  compare(reference,single)
+  const done=()=>{if(revision===seq)stage.setAttribute('aria-busy','false')}
+  Promise.all([$('new').decode(),$('before').decode()]).then(done,done)
+}
+function zoom(z,x=0,y=0){
+  spot=-1
+  const next=clamp(z,1,4),ratio=next/magnification
+  offsetX=x+(offsetX-x)*ratio;offsetY=y+(offsetY-y)*ratio
+  magnification=next;layout()
+}
+function expand(active){
+  large=active
+  document.body.classList.toggle('expanded',active)
+  $('expand').setAttribute('aria-label',active?'退出放映':'展开放映')
+  $('expand').title=active?'退出放映 · Esc':'展开放映 · Esc 退出'
+  $('corners').setAttribute('d',active?'M2 7h5V2m6 0v5h5m0 6h-5v5m-6 0v-5H2':'M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5')
+  layout()
+}
+for(const [i,s] of shots.entries()){
+  const b=document.createElement('button'),im=new Image()
+  b.type='button';b.className='shot'
+  b.setAttribute('aria-label',s.index+' '+s.name)
+  im.src=s.thumb;im.alt='';im.decoding='async';b.append(im)
+  const label=document.createElement('span')
+  label.innerHTML='<i>镜头 '+s.index+'</i><b>'+s.name+'</b>'
+  b.append(label);b.onclick=()=>choose(i);$('reel').append(b)
+}
+for(const id of ['trial','old'])$(id).onclick=()=>compare(id)
+for(const id of ['new','before'])$(id).onerror=()=>{$('err').hidden=false}
+$('mode').onclick=()=>compare(reference,!single)
+$('plus').onclick=()=>zoom(magnification+1)
+$('minus').onclick=()=>zoom(magnification-1)
+$('scale').onclick=()=>zoom(1)
+$('expand').onclick=()=>expand(!large)
+window.addEventListener('resize',layout)
+stage.addEventListener('pointerdown',e=>{
+  if(!e.isPrimary||e.button!==0)return
+  const r=stage.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top
+  const divide=!single&&(magnification===1||Math.abs(x-position*r.width*.01)<24)
+  if(!divide&&magnification===1)return
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,sx:offsetX,sy:offsetY,divide,orig:position}
+  stage.setPointerCapture(e.pointerId)
+  if(divide&&Math.abs(x-position*r.width*.01)>24){position=x*100/r.width;drag.orig=position;layout()}
+})
+stage.addEventListener('pointermove',e=>{
+  if(!drag||drag.id!==e.pointerId)return
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y
+  if(drag.divide)position=clamp(drag.orig+dx/stage.clientWidth*100,0,100)
+  else{spot=-1;offsetX=drag.sx+dx;offsetY=drag.sy+dy}
+  layout()
+})
+stage.addEventListener('lostpointercapture',()=>{drag=null})
+stage.addEventListener('dblclick',e=>{
+  const r=stage.getBoundingClientRect()
+  zoom(magnification===1?2:1,e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2)
+})
+line.addEventListener('keydown',e=>{
+  const n=e.shiftKey?10:2
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return
+  e.preventDefault()
+  position=clamp(({ArrowLeft:position-n,ArrowRight:position+n,Home:0,End:100})[e.key],0,100)
+  layout()
+})
+document.addEventListener('keydown',e=>{
+  if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey)return
+  if(/^[1-4]$/.test(e.key))choose(+e.key-1)
+  else if(e.key==='Escape'){if(large)expand(false);else zoom(1)}
+  else if(e.key==='ArrowRight')choose((selection+1)%4)
+  else if(e.key==='ArrowLeft')choose((selection+3)%4)
+})
+function fromHash(){
+  const key=location.hash.slice(1)
+  return Math.max(0,shots.findIndex(s=>s.id===key))
+}
+window.addEventListener('hashchange',()=>{if(fromHash()!==selection)choose(fromHash())})
+choose(fromHash())
+</script>
+</body>
+</html>

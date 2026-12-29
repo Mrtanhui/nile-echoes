@@ -1,0 +1,89 @@
+{
+  "source": "Blender projection vs UE 5.9 authoring parameters, no live viewport pixels used",
+  "level": "/Game/NileGame/Maps/TwoStars",
+  "engine": "5.9.0-61469031+++UE5+Release-5.9",
+  "viewport": [
+    3840,
+    2160
+  ],
+  "cameras": [
+    {
+      "index": 0,
+      "name": "street",
+      "era": 1,
+      "day": 0,
+      "fov": 70,
+      "camera": "镜头 · street",
+      "projections": 225,
+      "depth_m": [
+        0.75,
+        2.0,
+        8.0,
+        44.0,
+        200.0
+      ],
+      "max_pixel_error": 0.0007953041552970605,
+      "mean_pixel_error": 0.0005554690009582249,
+      "source_fields_identical": true
+    },
+    {
+      "index": 1,
+      "name": "river",
+      "era": 0,
+      "day": 0,
+      "fov": 76,
+      "camera": "镜头 · river",
+      "projections": 225,
+      "depth_m": [
+        0.75,
+        2.0,
+        8.0,
+        44.0,
+        200.0
+      ],
+      "max_pixel_error": 0.00043706063075519354,
+      "mean_pixel_error": 0.00020335472492579172,
+      "source_fields_identical": true
+    },
+    {
+      "index": 2,
+      "name": "hero",
+      "era": 1,
+      "day": 0,
+      "fov": 49,
+      "camera": "镜头 · hero",
+      "projections": 225,
+      "depth_m": [
+        0.75,
+        2.0,
+        8.0,
+        44.0,
+        200.0
+      ],
+      "max_pixel_error": 0.0008868195146345939,
+      "mean_pixel_error": 0.0006909459550286013,
+      "source_fields_identical": true
+    },
+    {
+      "index": 3,
+      "name": "night",
+      "era": 1,
+      "day": 2,
+      "fov": 70,
+      "camera": "镜头 · night",
+      "projections": 225,
+      "depth_m": [
+        0.75,
+        2.0,
+        8.0,
+        44.0,
+        200.0
+      ],
+      "max_pixel_error": 0.000500954827818606,
+      "mean_pixel_error": 0.0004312605257396192,
+      "source_fields_identical": true
+    }
+  ],
+  "max_pixel_error": 0.0008868195146345939,
+  "total_test_points": 900
+}

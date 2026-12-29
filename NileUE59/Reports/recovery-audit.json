@@ -1,0 +1,770 @@
+{
+  "initial": {
+    "application": {
+      "name": "尼罗河回声.app",
+      "version": "4.0.0",
+      "architecture": "arm64",
+      "bytes": 5975224060,
+      "signature": "local ad hoc, strict deep verified",
+      "uuid": "2CB8AAE0-0501-35CD-8A19-A15F60140C2E"
+    },
+    "blender": {
+      "files": 193,
+      "bytes": 2017412457,
+      "list_sha256": "472f66c9aeaa7eece56d4e6205a51faec3cd9c4c4fdd0041b1746477615231fc"
+    },
+    "workshop": {
+      "files": 752,
+      "bytes": 800513723,
+      "list_sha256": "ce136c14d38c544865a0045ca96f8b8e4a7f1af8051f5f8225cc46f40ff6cac6"
+    },
+    "assets": {
+      "files": 774,
+      "bytes": 5185079757,
+      "list_sha256": "7cc2a36cac084d6a26d4792ee0e23a99a519cb7057719bee85b7321dbe9423a9",
+      "data_verified": true
+    },
+    "map": {
+      "name": "TwoStars",
+      "verified": true,
+      "sha256": "7de8acfa08172a72a1cab3ec4d7a149334fb3d286b38c0d265bc8d08403b019d"
+    },
+    "ok": true
+  },
+  "initial_pixels": {
+    "frames": 12,
+    "reused": 10,
+    "channels": 82317312,
+    "different": 17,
+    "absolute": 17,
+    "max": 1,
+    "fallbacks": true,
+    "initial_difference": 47425,
+    "initial_max": 25,
+    "repeat_difference": 17,
+    "repeat_max": 1
+  },
+  "changed": [
+    "Bridge/Core/EraResidency.hpp"
+  ],
+  "checked_sources": 67,
+  "sha256": "f47ffe3b794e501b27d5d7bb081162e2b28a3591268c01afd68d8fe645d37fdd",
+  "pressure": {
+    "signals": "synthetic",
+    "clock": "elapsed",
+    "wait_s": 30.0784,
+    "frames": 3705,
+    "normal": 94,
+    "released": 1833,
+    "restored": 1778,
+    "using_cache_again": 1724,
+    "crossings": 22,
+    "cold_peak_bytes": 4623532032,
+    "restored_peak_bytes": 4809228288,
+    "entry_ms": [
+      68.2508,
+      72.7283,
+      59.5957,
+      66.8902,
+      59.8532,
+      58.0076,
+      74.7952,
+      79.8033,
+      62.4918,
+      85.8508,
+      65.9948,
+      48.9577,
+      9.8348,
+      48.4921,
+      9.1753,
+      52.889,
+      10.4397,
+      52.7119,
+      10.6216,
+      55.5973,
+      12.3686,
+      50.1309
+    ],
+    "median_before_ms": 67.5705,
+    "median_after_ms": 30.43035
+  },
+  "screens": {
+    "input": {
+      "checkpoints": 16,
+      "screens": {
+        "input-00": [
+          1920,
+          1080,
+          59.0
+        ],
+        "input-01": [
+          1920,
+          1080,
+          43.67
+        ],
+        "input-02": [
+          1920,
+          1080,
+          44.48
+        ],
+        "input-03": [
+          1920,
+          1080,
+          43.09
+        ],
+        "input-04": [
+          1920,
+          1080,
+          55.4
+        ],
+        "input-05": [
+          1920,
+          1080,
+          54.07
+        ],
+        "input-06": [
+          1920,
+          1080,
+          44.74
+        ],
+        "input-07": [
+          1920,
+          1080,
+          44.9
+        ],
+        "input-08": [
+          1920,
+          1080,
+          61.61
+        ],
+        "input-09": [
+          1920,
+          1080,
+          35.93
+        ],
+        "input-10": [
+          1920,
+          1080,
+          28.92
+        ],
+        "input-11": [
+          1920,
+          1080,
+          55.89
+        ],
+        "input-12": [
+          1920,
+          1080,
+          31.54
+        ],
+        "input-13": [
+          1920,
+          1080,
+          29.37
+        ],
+        "input-14": [
+          1920,
+          1080,
+          58.76
+        ],
+        "input-15": [
+          1920,
+          1080,
+          55.54
+        ]
+      },
+      "states": "Reports/recheck-input/checkpoints.csv",
+      "saves": {
+        "Journey": {
+          "era": 1,
+          "stage": 0,
+          "hero": 1,
+          "mode": 0
+        },
+        "Explore": {
+          "era": 0,
+          "stage": 27,
+          "hero": 1,
+          "mode": 4
+        }
+      }
+    },
+    "lens": {
+      "checkpoints": 11,
+      "screens": {
+        "lens-00": [
+          1920,
+          1080,
+          50.26
+        ],
+        "lens-01": [
+          1920,
+          1080,
+          48.75
+        ],
+        "lens-02": [
+          1920,
+          1080,
+          60.17
+        ],
+        "lens-03": [
+          1920,
+          1080,
+          45.1
+        ],
+        "lens-04": [
+          1920,
+          1080,
+          42.89
+        ],
+        "lens-05": [
+          1920,
+          1080,
+          36.69
+        ],
+        "lens-06": [
+          1920,
+          1080,
+          50.34
+        ],
+        "lens-07": [
+          1920,
+          1080,
+          47.27
+        ],
+        "lens-08": [
+          1920,
+          1080,
+          60.78
+        ],
+        "lens-09": [
+          1920,
+          1080,
+          60.18
+        ],
+        "lens-10": [
+          1920,
+          1080,
+          30.4
+        ]
+      },
+      "states": "Reports/recheck-lens/checkpoints.csv",
+      "F10": [
+        1920,
+        1080,
+        48.75
+      ]
+    },
+    "cast": {
+      "checkpoints": 8,
+      "screens": {
+        "cast-00": [
+          1920,
+          1080,
+          49.1
+        ],
+        "cast-01": [
+          1920,
+          1080,
+          44.31
+        ],
+        "cast-02": [
+          1920,
+          1080,
+          49.23
+        ],
+        "cast-03": [
+          1920,
+          1080,
+          48.89
+        ],
+        "cast-04": [
+          1920,
+          1080,
+          53.5
+        ],
+        "cast-05": [
+          1920,
+          1080,
+          34.34
+        ],
+        "cast-06": [
+          1920,
+          1080,
+          57.09
+        ],
+        "cast-07": [
+          1920,
+          1080,
+          70.75
+        ]
+      },
+      "states": "Reports/recheck-cast/checkpoints.csv"
+    },
+    "stills": {
+      "checkpoints": 4,
+      "screens": {
+        "street": [
+          1920,
+          1080,
+          53.67
+        ],
+        "river": [
+          1920,
+          1080,
+          55.61
+        ],
+        "hero": [
+          1920,
+          1080,
+          48.76
+        ],
+        "night": [
+          1920,
+          1080,
+          55.33
+        ]
+      },
+      "states": "Reports/recheck-stills/checkpoints.csv",
+      "registered_cameras": [
+        {
+          "view": "street",
+          "max_eye_error_m": 4.4928620871221905e-07,
+          "axis_difference": 3.1299467092674405e-08
+        },
+        {
+          "view": "river",
+          "max_eye_error_m": 9.536743172944284e-08,
+          "axis_difference": 5.222144724766004e-08
+        },
+        {
+          "view": "hero",
+          "max_eye_error_m": 2.798142187286301e-07,
+          "axis_difference": 5.842018389556328e-08
+        },
+        {
+          "view": "night",
+          "max_eye_error_m": 5.753961177700489e-07,
+          "axis_difference": 4.370639253075628e-08
+        }
+      ]
+    },
+    "extra": {
+      "checkpoints": 6,
+      "screens": {
+        "route-00": [
+          1920,
+          1080,
+          37.03
+        ],
+        "route-01": [
+          1920,
+          1080,
+          42.93
+        ],
+        "route-02": [
+          1920,
+          1080,
+          64.71
+        ],
+        "route-03": [
+          1920,
+          1080,
+          58.45
+        ],
+        "route-04": [
+          1920,
+          1080,
+          41.38
+        ],
+        "route-05": [
+          1920,
+          1080,
+          56.85
+        ]
+      },
+      "states": "Reports/recheck-extra/checkpoints.csv"
+    },
+    "gallery": {
+      "checkpoints": 22,
+      "screens": {
+        "gallery-00": [
+          1920,
+          1080,
+          46.91
+        ],
+        "gallery-01": [
+          1920,
+          1080,
+          51.21
+        ],
+        "gallery-02": [
+          1920,
+          1080,
+          51.4
+        ],
+        "gallery-03": [
+          1920,
+          1080,
+          53.53
+        ],
+        "gallery-04": [
+          1920,
+          1080,
+          48.04
+        ],
+        "gallery-05": [
+          1920,
+          1080,
+          43.76
+        ],
+        "gallery-06": [
+          1920,
+          1080,
+          50.17
+        ],
+        "gallery-07": [
+          1920,
+          1080,
+          42.91
+        ],
+        "gallery-08": [
+          1920,
+          1080,
+          48.59
+        ],
+        "gallery-09": [
+          1920,
+          1080,
+          41.93
+        ],
+        "gallery-10": [
+          1920,
+          1080,
+          59.0
+        ],
+        "gallery-11": [
+          1920,
+          1080,
+          39.46
+        ],
+        "gallery-12": [
+          1920,
+          1080,
+          39.48
+        ],
+        "gallery-13": [
+          1920,
+          1080,
+          39.39
+        ],
+        "gallery-14": [
+          1920,
+          1080,
+          39.47
+        ],
+        "gallery-15": [
+          1920,
+          1080,
+          39.49
+        ],
+        "gallery-16": [
+          1920,
+          1080,
+          38.46
+        ],
+        "gallery-17": [
+          1920,
+          1080,
+          37.94
+        ],
+        "gallery-18": [
+          1920,
+          1080,
+          38.16
+        ],
+        "gallery-19": [
+          1920,
+          1080,
+          38.09
+        ],
+        "gallery-20": [
+          1920,
+          1080,
+          59.0
+        ],
+        "gallery-21": [
+          1920,
+          1080,
+          56.02
+        ]
+      },
+      "states": "Reports/recheck-gallery/checkpoints.csv",
+      "frame_caps": [
+        60,
+        40,
+        30,
+        60
+      ],
+      "photo_presets": [
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    "portrait": {
+      "checkpoints": 12,
+      "screens": {
+        "portrait-00": [
+          1920,
+          1080,
+          43.73
+        ],
+        "portrait-01": [
+          1920,
+          1080,
+          51.39
+        ],
+        "portrait-02": [
+          1920,
+          1080,
+          45.91
+        ],
+        "portrait-03": [
+          1920,
+          1080,
+          57.13
+        ],
+        "portrait-04": [
+          1920,
+          1080,
+          34.57
+        ],
+        "portrait-05": [
+          1920,
+          1080,
+          36.91
+        ],
+        "portrait-06": [
+          1920,
+          1080,
+          36.73
+        ],
+        "portrait-07": [
+          1920,
+          1080,
+          59.0
+        ],
+        "portrait-08": [
+          1920,
+          1080,
+          58.4
+        ],
+        "portrait-09": [
+          1920,
+          1080,
+          51.47
+        ],
+        "portrait-10": [
+          1920,
+          1080,
+          41.45
+        ],
+        "portrait-11": [
+          1920,
+          1080,
+          41.37
+        ]
+      },
+      "states": "Reports/recheck-portrait/checkpoints.csv"
+    },
+    "lighting": {
+      "checkpoints": 11,
+      "screens": {
+        "lighting-00": [
+          1920,
+          1080,
+          56.77
+        ],
+        "lighting-01": [
+          1920,
+          1080,
+          47.37
+        ],
+        "lighting-02": [
+          1920,
+          1080,
+          35.72
+        ],
+        "lighting-03": [
+          1920,
+          1080,
+          38.64
+        ],
+        "lighting-04": [
+          1920,
+          1080,
+          41.58
+        ],
+        "lighting-05": [
+          1920,
+          1080,
+          68.15
+        ],
+        "lighting-06": [
+          1920,
+          1080,
+          62.15
+        ],
+        "lighting-07": [
+          1920,
+          1080,
+          54.87
+        ],
+        "lighting-08": [
+          1920,
+          1080,
+          58.42
+        ],
+        "lighting-09": [
+          1920,
+          1080,
+          59.26
+        ],
+        "lighting-10": [
+          1920,
+          1080,
+          58.7
+        ]
+      },
+      "states": "Reports/recheck-lighting/checkpoints.csv"
+    }
+  },
+  "windows": {
+    "first": {
+      "backbuffer": [
+        1920,
+        1080
+      ],
+      "scene": [
+        1920,
+        1080
+      ],
+      "ui": [
+        1920,
+        1080
+      ],
+      "quality": 1,
+      "confirmed": 236
+    },
+    "small": {
+      "backbuffer": [
+        1280,
+        720
+      ],
+      "scene": [
+        1280,
+        720
+      ],
+      "ui": [
+        1280,
+        720
+      ],
+      "quality": 1,
+      "confirmed": 246
+    },
+    "tall": {
+      "backbuffer": [
+        1728,
+        1118
+      ],
+      "scene": [
+        1728,
+        1118
+      ],
+      "ui": [
+        1728,
+        1118
+      ],
+      "quality": 1,
+      "confirmed": 238
+    },
+    "wide": {
+      "backbuffer": [
+        2560,
+        1440
+      ],
+      "scene": [
+        1920,
+        1080
+      ],
+      "ui": [
+        1920,
+        1080
+      ],
+      "quality": 1,
+      "confirmed": 227
+    },
+    "fixed": {
+      "backbuffer": [
+        2560,
+        1440
+      ],
+      "scene": [
+        2560,
+        1440
+      ],
+      "ui": [
+        2560,
+        1440
+      ],
+      "quality": 2,
+      "confirmed": 225
+    }
+  },
+  "images": [
+    {
+      "shot": "street",
+      "initial_sha256": "7656b044884c09ee85ba3e30572cbdd248a6f56c1e2ba6bc2a001ebec971a43f",
+      "final_sha256": "c1a7eb65e939c6502c8d4f1895ab391754458fee9e9de06818e525413279f9a3",
+      "channels": 6220800,
+      "different": 467,
+      "mae": 7.683899176954733e-05,
+      "p99": 0,
+      "maximum": 2
+    },
+    {
+      "shot": "river",
+      "initial_sha256": "43fd3ca91340f48a049c14912e203be649d66bf12e91bdcfc88239b9e914a957",
+      "final_sha256": "2f394bf0907fab96d6ca2e05be1b00292ebb4c30a9fd73c970b4f5ae19e6c6ff",
+      "channels": 6220800,
+      "different": 103,
+      "mae": 1.7200360082304527e-05,
+      "p99": 0,
+      "maximum": 2
+    },
+    {
+      "shot": "hero",
+      "initial_sha256": "f9608d982d9911ffbb4b42850b7a8fc7692b3186e218dad02d54062c6dc93bb4",
+      "final_sha256": "bc9c2a7eb4c402b87e0eb1a687e993db911206d053627cd991a04bdb0e3d2d4c",
+      "channels": 6220800,
+      "different": 59,
+      "mae": 9.96656378600823e-06,
+      "p99": 0,
+      "maximum": 2
+    },
+    {
+      "shot": "night",
+      "initial_sha256": "9b6abd7c92fa10420985f10b351b046861942fcc29360446f5a33c0c3dd9df6d",
+      "final_sha256": "37169b4c6802808cce9ba6eacd03529b2377361405d5bd1b8b0748ebbe1454a6",
+      "channels": 6220800,
+      "different": 86,
+      "mae": 1.478909465020576e-05,
+      "p99": 0,
+      "maximum": 2
+    }
+  ],
+  "method": "RenderOffScreen + MetalOffscreenOnly",
+  "count": 90
+}

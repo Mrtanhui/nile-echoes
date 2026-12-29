@@ -1,0 +1,42 @@
+[
+  {
+    "shot": "street",
+    "initial_sha256": "7656b044884c09ee85ba3e30572cbdd248a6f56c1e2ba6bc2a001ebec971a43f",
+    "final_sha256": "c1a7eb65e939c6502c8d4f1895ab391754458fee9e9de06818e525413279f9a3",
+    "channels": 6220800,
+    "different": 467,
+    "mae": 7.683899176954733e-05,
+    "p99": 0,
+    "maximum": 2
+  },
+  {
+    "shot": "river",
+    "initial_sha256": "43fd3ca91340f48a049c14912e203be649d66bf12e91bdcfc88239b9e914a957",
+    "final_sha256": "2f394bf0907fab96d6ca2e05be1b00292ebb4c30a9fd73c970b4f5ae19e6c6ff",
+    "channels": 6220800,
+    "different": 103,
+    "mae": 1.7200360082304527e-05,
+    "p99": 0,
+    "maximum": 2
+  },
+  {
+    "shot": "hero",
+    "initial_sha256": "f9608d982d9911ffbb4b42850b7a8fc7692b3186e218dad02d54062c6dc93bb4",
+    "final_sha256": "bc9c2a7eb4c402b87e0eb1a687e993db911206d053627cd991a04bdb0e3d2d4c",
+    "channels": 6220800,
+    "different": 59,
+    "mae": 9.96656378600823e-06,
+    "p99": 0,
+    "maximum": 2
+  },
+  {
+    "shot": "night",
+    "initial_sha256": "9b6abd7c92fa10420985f10b351b046861942fcc29360446f5a33c0c3dd9df6d",
+    "final_sha256": "37169b4c6802808cce9ba6eacd03529b2377361405d5bd1b8b0748ebbe1454a6",
+    "channels": 6220800,
+    "different": 86,
+    "mae": 1.478909465020576e-05,
+    "p99": 0,
+    "maximum": 2
+  }
+]

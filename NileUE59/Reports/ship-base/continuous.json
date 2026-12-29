@@ -1,0 +1,211 @@
+{
+  "source": "ship-base",
+  "note": "All actions after 1.25s pre-roll, including the first second of every segment. Maximum intervals use unrounded frame times.",
+  "skipped": {
+    "startup": 1,
+    "entry": 2,
+    "steady": 0
+  },
+  "ue": {
+    "total": {
+      "frames": 9718,
+      "seconds": 161.99659,
+      "rate": 59.983,
+      "low1_per_s": 41.936,
+      "p95": 20.716,
+      "p99": 22.849,
+      "max": 35.354,
+      "over33": 1,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "黄昏驾车",
+        "max": 35.354
+      },
+      {
+        "route": 2,
+        "label": "夜街转头",
+        "max": 24.652
+      },
+      {
+        "route": 3,
+        "label": "码头环视",
+        "max": 29.715
+      },
+      {
+        "route": 4,
+        "label": "日落行船",
+        "max": 23.097
+      },
+      {
+        "route": 5,
+        "label": "夜航第一人称",
+        "max": 22.828
+      },
+      {
+        "route": 6,
+        "label": "商业街步行",
+        "max": 21.807
+      },
+      {
+        "route": 7,
+        "label": "黄昏驾车",
+        "max": 21.841
+      },
+      {
+        "route": 8,
+        "label": "夜街转头",
+        "max": 19.706
+      },
+      {
+        "route": 9,
+        "label": "码头环视",
+        "max": 22.4
+      },
+      {
+        "route": 10,
+        "label": "日落行船",
+        "max": 23.195
+      },
+      {
+        "route": 11,
+        "label": "夜航第一人称",
+        "max": 23.515
+      },
+      {
+        "route": 12,
+        "label": "商业街步行",
+        "max": 32.832
+      },
+      {
+        "route": 13,
+        "label": "黄昏驾车",
+        "max": 22.213
+      },
+      {
+        "route": 14,
+        "label": "夜街转头",
+        "max": 19.096
+      },
+      {
+        "route": 15,
+        "label": "码头环视",
+        "max": 23.216
+      },
+      {
+        "route": 16,
+        "label": "日落行船",
+        "max": 23.858
+      },
+      {
+        "route": 17,
+        "label": "夜航第一人称",
+        "max": 26.362
+      }
+    ]
+  },
+  "scene": {
+    "total": {
+      "frames": 9718,
+      "seconds": 162.00339,
+      "rate": 59.98,
+      "low1_per_s": 40.11,
+      "p95": 21.066,
+      "p99": 23.467,
+      "max": 39.452,
+      "over33": 2,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "黄昏驾车",
+        "max": 38.756
+      },
+      {
+        "route": 2,
+        "label": "夜街转头",
+        "max": 24.225
+      },
+      {
+        "route": 3,
+        "label": "码头环视",
+        "max": 22.439
+      },
+      {
+        "route": 4,
+        "label": "日落行船",
+        "max": 22.838
+      },
+      {
+        "route": 5,
+        "label": "夜航第一人称",
+        "max": 23.467
+      },
+      {
+        "route": 6,
+        "label": "商业街步行",
+        "max": 26.573
+      },
+      {
+        "route": 7,
+        "label": "黄昏驾车",
+        "max": 25.416
+      },
+      {
+        "route": 8,
+        "label": "夜街转头",
+        "max": 20.818
+      },
+      {
+        "route": 9,
+        "label": "码头环视",
+        "max": 23.598
+      },
+      {
+        "route": 10,
+        "label": "日落行船",
+        "max": 24.377
+      },
+      {
+        "route": 11,
+        "label": "夜航第一人称",
+        "max": 24.644
+      },
+      {
+        "route": 12,
+        "label": "商业街步行",
+        "max": 39.452
+      },
+      {
+        "route": 13,
+        "label": "黄昏驾车",
+        "max": 27.934
+      },
+      {
+        "route": 14,
+        "label": "夜街转头",
+        "max": 19.726
+      },
+      {
+        "route": 15,
+        "label": "码头环视",
+        "max": 24.437
+      },
+      {
+        "route": 16,
+        "label": "日落行船",
+        "max": 22.922
+      },
+      {
+        "route": 17,
+        "label": "夜航第一人称",
+        "max": 26.266
+      }
+    ]
+  }
+}

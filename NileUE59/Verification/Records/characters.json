@@ -1,0 +1,50 @@
+{
+  "street": {
+    "asset": "SM_Modern_Lead_0000",
+    "group": "Lead",
+    "editable": -1,
+    "label": "相馆 · 卡里姆 · 行走与表演",
+    "pivot": [
+      34026.367,
+      23025.723,
+      306.111
+    ],
+    "vertices": 40007,
+    "triangles": 40980,
+    "instances": [
+      3169
+    ]
+  },
+  "hero": {
+    "asset": "SM_Cast_Maya",
+    "group": "Lead",
+    "editable": -1,
+    "label": "相馆 · 玛雅 · 行走与表演",
+    "pivot": [
+      34026.367,
+      23025.591,
+      303.243
+    ],
+    "vertices": 26071,
+    "triangles": 37757,
+    "instances": [
+      3169
+    ]
+  },
+  "night": {
+    "asset": "SM_Cast_Noor",
+    "group": "Lead",
+    "editable": -1,
+    "label": "相馆 · 努尔 · 行走与表演",
+    "pivot": [
+      36768.998,
+      22553.458,
+      322.777
+    ],
+    "vertices": 44536,
+    "triangles": 54732,
+    "instances": [
+      3163
+    ]
+  }
+}

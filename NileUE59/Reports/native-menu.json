@@ -1,0 +1,169 @@
+{
+  "maps": [
+    {
+      "map": "NileModern",
+      "engine": "5.9.0-61469031+++UE5+Release-5.9",
+      "ok": true,
+      "views": [
+        {
+          "action": "View1_street",
+          "camera": "street",
+          "light": [
+            6.1,
+            "M_West0"
+          ],
+          "eye_cm": [
+            33621.759033203125,
+            23153.660583496094,
+            423.56977462768555
+          ],
+          "angle": 70.0,
+          "character": "SM_Modern_Lead_0000"
+        },
+        {
+          "action": "View2_hero",
+          "camera": "hero",
+          "light": [
+            6.1,
+            "M_West0"
+          ],
+          "eye_cm": [
+            34126.77917480469,
+            22899.62921142578,
+            388.100004196167
+          ],
+          "angle": 49.0,
+          "character": "SM_Cast_Maya"
+        },
+        {
+          "action": "View3_night",
+          "camera": "night",
+          "light": [
+            0.81,
+            "M_West2"
+          ],
+          "eye_cm": [
+            36806.70166015625,
+            22976.283264160156,
+            441.3047790527344
+          ],
+          "angle": 70.0,
+          "character": "SM_Cast_Noor"
+        }
+      ],
+      "lights": [
+        [
+          "Night",
+          [
+            0.81,
+            "M_West2"
+          ]
+        ],
+        [
+          "Day",
+          [
+            6.1,
+            "M_West0"
+          ]
+        ],
+        [
+          "GoldenHour",
+          [
+            6.7,
+            "M_West1"
+          ]
+        ]
+      ],
+      "registered": 14
+    },
+    {
+      "map": "NileAncient",
+      "engine": "5.9.0-61469031+++UE5+Release-5.9",
+      "ok": true,
+      "views": [
+        {
+          "action": "View4_river",
+          "camera": "river",
+          "light": [
+            6.1,
+            "M_West0"
+          ],
+          "eye_cm": [
+            35800.0,
+            22800.0,
+            340.00000953674316
+          ],
+          "angle": 76.0
+        },
+        {
+          "action": "View5_market",
+          "camera": "market",
+          "light": [
+            6.1,
+            "M_West0"
+          ],
+          "eye_cm": [
+            36170.0,
+            23580.0,
+            346.0
+          ],
+          "angle": 68.0
+        },
+        {
+          "action": "View6_dusk",
+          "camera": "dusk",
+          "light": [
+            6.7,
+            "M_West1"
+          ],
+          "eye_cm": [
+            38640.0,
+            17650.0,
+            624.0
+          ],
+          "angle": 54.43000030517578
+        },
+        {
+          "action": "View7_sphinx",
+          "camera": "king",
+          "light": [
+            6.1,
+            "M_West0"
+          ],
+          "eye_cm": [
+            4220.7,
+            -10.800000000000011,
+            1489.2
+          ],
+          "angle": 48.45549011230469,
+          "cm_error": 1.0658141036401503e-14
+        }
+      ],
+      "lights": [
+        [
+          "Night",
+          [
+            0.81,
+            "M_West2"
+          ]
+        ],
+        [
+          "Day",
+          [
+            6.1,
+            "M_West0"
+          ]
+        ],
+        [
+          "GoldenHour",
+          [
+            6.7,
+            "M_West1"
+          ]
+        ]
+      ],
+      "registered": 14
+    }
+  ],
+  "verified": true
+}

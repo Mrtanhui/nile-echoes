@@ -1,0 +1,112 @@
+{
+  "frame": "Frames/04-照相馆夜街.png",
+  "master": "Scenes/04-照相馆夜街.blend",
+  "preview": "Preview/night.jpg",
+  "scene_hash": "e271cc28b60871b948b02d013d97ecf5f81737e838886042efe4245caa2c5894",
+  "frame_hash": "f7f02374e005cd2c80e9336cced9688e2f8fbdb56cf1e2ebc0a6417d4b092fb0",
+  "thumbnail_hash": "a0450f90637a17c10b5d3cfbe3e24d3d8a6a9b6efecb583c09e85b4ec73f42a2",
+  "size_ratio_to_older_cycles": [
+    2.0,
+    2.0
+  ],
+  "new": {
+    "size": [
+      3840,
+      2160
+    ],
+    "depth": 16,
+    "mean_display_luma": 0.29483,
+    "display_luma_p1_p5_p50_p95_p99": [
+      0.01238,
+      0.03295,
+      0.26823,
+      0.65827,
+      0.77477
+    ],
+    "pure_black_ratio": 0.00141083,
+    "pure_white_ratio": 0.0,
+    "unique_green_levels": 63327
+  },
+  "older_cycles": {
+    "size": [
+      1920,
+      1080
+    ],
+    "depth": 16,
+    "mean_display_luma": 0.28914,
+    "display_luma_p1_p5_p50_p95_p99": [
+      0.01161,
+      0.03384,
+      0.26574,
+      0.64738,
+      0.76864
+    ],
+    "pure_black_ratio": 0.00030189,
+    "pure_white_ratio": 0.0,
+    "unique_green_levels": 58686
+  },
+  "game_capture": {
+    "size": [
+      1728,
+      972
+    ],
+    "depth": 8,
+    "mean_display_luma": 0.17823,
+    "display_luma_p1_p5_p50_p95_p99": [
+      0.00391,
+      0.0134,
+      0.10705,
+      0.63519,
+      0.89328
+    ],
+    "pure_black_ratio": 0.00282148,
+    "pure_white_ratio": 0.0,
+    "unique_green_levels": 3305
+  },
+  "device": [
+    "Apple M2 Max (GPU - 30 cores)"
+  ],
+  "samples": 192,
+  "adaptive": 0.014000000432133675,
+  "render_seconds": 1484.534,
+  "total_seconds": 1491.939,
+  "camera_error": [
+    0.0,
+    6.664001874625056e-08,
+    3.2880225830922427e-07
+  ],
+  "packed_layers": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    32,
+    42,
+    43,
+    46,
+    48,
+    49,
+    50,
+    51
+  ],
+  "packed_count": 75,
+  "linked_materials": 97,
+  "objects": 1426,
+  "max_reported_mb": 7558
+}

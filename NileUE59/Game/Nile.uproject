@@ -1,0 +1,64 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Games",
+    "Description": "尼罗河回声 · 两颗星 | Nile Echoes",
+    "Modules": [
+        {
+            "Name": "Nile",
+            "Type": "Runtime",
+            "LoadingPhase": "PostConfigInit",
+            "PlatformAllowList": [
+                "Mac"
+            ]
+        }
+    ],
+    "TargetPlatforms": [
+        "Mac"
+    ],
+    "Plugins": [
+        {
+            "Name": "PythonScriptPlugin",
+            "Enabled": true,
+            "TargetAllowList": [
+                "Editor"
+            ]
+        },
+        {
+            "Name": "Fab",
+            "Enabled": false
+        },
+        {
+            "Name": "Bridge",
+            "Enabled": false
+        },
+        {
+            "Name": "OnlineSubsystemSteam",
+            "Enabled": false
+        },
+        {
+            "Name": "AndroidFileServer",
+            "Enabled": false
+        },
+        {
+            "Name": "OpenXR",
+            "Enabled": false
+        },
+        {
+            "Name": "ModelingToolsEditorMode",
+            "Enabled": false
+        },
+        {
+            "Name": "UdpMessaging",
+            "Enabled": false
+        },
+        {
+            "Name": "TcpMessaging",
+            "Enabled": false
+        },
+        {
+            "Name": "ModelContextProtocol",
+            "Enabled": false
+        }
+    ]
+}

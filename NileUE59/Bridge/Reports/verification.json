@@ -1,0 +1,273 @@
+{
+  "scope": "Shared gameplay core, C API, Apple Metal and Blender photo. No UE presentation timing.",
+  "play": {
+    "campaigns": 12,
+    "stages_per_campaign": 27,
+    "route_mount_fight_outcome": [
+      [
+        "1",
+        "cart",
+        "0",
+        "reveal"
+      ],
+      [
+        "2",
+        "cart",
+        "0",
+        "reveal"
+      ],
+      [
+        "3",
+        "cart",
+        "0",
+        "silence"
+      ],
+      [
+        "1",
+        "cart",
+        "1",
+        "silence"
+      ],
+      [
+        "2",
+        "cart",
+        "1",
+        "silence"
+      ],
+      [
+        "3",
+        "cart",
+        "1",
+        "reveal"
+      ],
+      [
+        "1",
+        "horse",
+        "0",
+        "silence"
+      ],
+      [
+        "2",
+        "horse",
+        "0",
+        "silence"
+      ],
+      [
+        "3",
+        "horse",
+        "0",
+        "reveal"
+      ],
+      [
+        "1",
+        "horse",
+        "1",
+        "reveal"
+      ],
+      [
+        "2",
+        "horse",
+        "1",
+        "reveal"
+      ],
+      [
+        "3",
+        "horse",
+        "1",
+        "silence"
+      ]
+    ],
+    "log": "play/run.log"
+  },
+  "story": {
+    "campaigns": 12,
+    "stages_per_campaign": 27,
+    "route_mount_fight_outcome": [
+      [
+        "1",
+        "cart",
+        "0",
+        "reveal"
+      ],
+      [
+        "2",
+        "cart",
+        "0",
+        "reveal"
+      ],
+      [
+        "3",
+        "cart",
+        "0",
+        "silence"
+      ],
+      [
+        "1",
+        "cart",
+        "1",
+        "silence"
+      ],
+      [
+        "2",
+        "cart",
+        "1",
+        "silence"
+      ],
+      [
+        "3",
+        "cart",
+        "1",
+        "reveal"
+      ],
+      [
+        "1",
+        "horse",
+        "0",
+        "silence"
+      ],
+      [
+        "2",
+        "horse",
+        "0",
+        "silence"
+      ],
+      [
+        "3",
+        "horse",
+        "0",
+        "reveal"
+      ],
+      [
+        "1",
+        "horse",
+        "1",
+        "reveal"
+      ],
+      [
+        "2",
+        "horse",
+        "1",
+        "reveal"
+      ],
+      [
+        "3",
+        "horse",
+        "1",
+        "silence"
+      ]
+    ],
+    "log": "story/run.log"
+  },
+  "rides": {
+    "count": 20,
+    "blocked": 0
+  },
+  "endings": {
+    "combinations": 4,
+    "saved_portraits": 4
+  },
+  "district": "PASS 36 rooms · two-way pathfinding · interior cameras",
+  "album": "PASS album · 81 locations · 36 entrances · 366 stills · save · quest / vehicle / fight / race guards",
+  "sides": "PASS seven side quests, five vehicles, flight, combat, knockdown, revival, independent slots",
+  "boxing": "PASS combat -> F -> save/resume -> G -> F -> E Foreman -> loaves=12->0 -> resume Evidence",
+  "parser": "PASS workshop parser: absent, malformed, wrong era, unsupported version, invalid slot, invalid type, fixed filter, whitelist, repeated ids, +/-8 m limit",
+  "pilot": "PASS images and both glass paths",
+  "workshop": {
+    "0": {
+      "moved": 51,
+      "checked": 3399,
+      "unchanged": 3348
+    },
+    "1": {
+      "moved": 50,
+      "checked": 3944,
+      "unchanged": 3894
+    }
+  },
+  "api": {
+    "log": "smoke.H1igaF/run.log",
+    "queues": [
+      "independent",
+      "shared"
+    ],
+    "routes": 6,
+    "leases": 4,
+    "portrait": "F4, pause, orbit, aperture, gaze, hide UI, return"
+  },
+  "slots": {
+    "Journey": {
+      "schema": 3,
+      "era": 1,
+      "hero": 2,
+      "stage": 0,
+      "mode": 0
+    },
+    "Explore": {
+      "schema": 3,
+      "era": 0,
+      "hero": 2,
+      "stage": 27,
+      "mode": 3
+    }
+  },
+  "cameras": [
+    {
+      "shot": "street",
+      "hero": 0,
+      "fov": 70.0,
+      "position_delta_m": 4.7473216805273036e-06
+    },
+    {
+      "shot": "river",
+      "hero": 2,
+      "fov": 76.0,
+      "position_delta_m": 9.536743172944284e-08
+    },
+    {
+      "shot": "hero",
+      "hero": 3,
+      "fov": 49.0,
+      "position_delta_m": 2.743631688232159e-06
+    },
+    {
+      "shot": "night",
+      "hero": 1,
+      "fov": 70.0,
+      "position_delta_m": 4.838306080177413e-06
+    }
+  ],
+  "light_test": {
+    "red_channel_gain": 50.223289489746094,
+    "mean_absolute_residual_rgb": 3.215020569768967e-06,
+    "before_after_cleared": [
+      [
+        52.506020447530865,
+        44.26278549382716,
+        37.13714313271605
+      ],
+      [
+        102.72877893518519,
+        37.95969714506173,
+        26.80311535493827
+      ],
+      [
+        52.506018518518516,
+        44.26278935185185,
+        37.13714313271605
+      ]
+    ]
+  },
+  "photo": {
+    "version": "5.3.1",
+    "objects": 1601,
+    "packed": 80,
+    "native_fixtures": 1,
+    "detail_materials": 113,
+    "detail_layers": 33,
+    "fov": 46.49999958643309,
+    "test_samples": 3,
+    "test_width": 512,
+    "test_height": 288,
+    "relative_path": "live.xbtAiU/PhotoProfile/Blender 相册/2026-12-27 20.47.01.989"
+  }
+}

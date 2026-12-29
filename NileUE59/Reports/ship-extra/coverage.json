@@ -1,0 +1,95 @@
+{
+  "complete": false,
+  "segments": {
+    "0": {
+      "trial": 7.984,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "1": {
+      "trial": 7.984,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "2": {
+      "trial": 7.983,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "3": {
+      "trial": 7.983,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "4": {
+      "trial": 7.984,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "5": {
+      "trial": 7.987,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "6": {
+      "trial": 7.981,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "7": {
+      "trial": 7.983,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "8": {
+      "trial": 7.982,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "9": {
+      "trial": 7.982,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "10": {
+      "trial": 7.985,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "11": {
+      "trial": 7.985,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "12": {
+      "trial": 7.984,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "13": {
+      "trial": 7.982,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "14": {
+      "trial": 7.983,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "15": {
+      "trial": 7.984,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "16": {
+      "trial": 7.983,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "17": {
+      "trial": 7.981,
+      "visible": 0.0,
+      "timestamps": 0
+    }
+  }
+}

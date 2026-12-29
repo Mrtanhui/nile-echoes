@@ -1,0 +1,46 @@
+[
+  {
+    "scene": "street",
+    "eye_delta_m": 4.4928620871221905e-07,
+    "aim_delta": 3.28409798898418e-08,
+    "fov_delta": 0.0,
+    "reference_preview_mae": 1.2455324074074074,
+    "width": 1920,
+    "height": 1080,
+    "before_sha": "2b2fc689d6080f84b366004d321bda68b33eb042eb07ba1c18c0037a08167d8b",
+    "after_sha": "7656b044884c09ee85ba3e30572cbdd248a6f56c1e2ba6bc2a001ebec971a43f"
+  },
+  {
+    "scene": "river",
+    "eye_delta_m": 9.536743172944284e-08,
+    "aim_delta": 5.266460203216727e-08,
+    "fov_delta": 0.0,
+    "reference_preview_mae": 0.8733043981481482,
+    "width": 1920,
+    "height": 1080,
+    "before_sha": "82af453167dabbd70778dedaa4f595676b0040e5c95c0d4c1c168b15278f7973",
+    "after_sha": "43fd3ca91340f48a049c14912e203be649d66bf12e91bdcfc88239b9e914a957"
+  },
+  {
+    "scene": "hero",
+    "eye_delta_m": 2.798142187286301e-07,
+    "aim_delta": 6.551956744242256e-08,
+    "fov_delta": 0.0,
+    "reference_preview_mae": 1.4394097222222222,
+    "width": 1920,
+    "height": 1080,
+    "before_sha": "a2617d45de70eef33401d81b6fbe3a6705edd7dab4a9f50fb63edcfdb24c7415",
+    "after_sha": "f9608d982d9911ffbb4b42850b7a8fc7692b3186e218dad02d54062c6dc93bb4"
+  },
+  {
+    "scene": "night",
+    "eye_delta_m": 5.753961177700489e-07,
+    "aim_delta": 6.888899279881137e-08,
+    "fov_delta": 0.0,
+    "reference_preview_mae": 0.9957754629629629,
+    "width": 1920,
+    "height": 1080,
+    "before_sha": "e7d6fe01ff2036d66bb49ebf857fd325ab70b42c40dcfafe30fffce30a7064c6",
+    "after_sha": "9b6abd7c92fa10420985f10b351b046861942fcc29360446f5a33c0c3dd9df6d"
+  }
+]

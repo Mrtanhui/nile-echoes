@@ -1,0 +1,49 @@
+{
+  "tag": "v4.0.0",
+  "archives": [
+    {
+      "name": "NileEchoes-4.0.0-Mac.zip",
+      "bytes": 3775373514,
+      "sha256": "002c761d2b70ae3d7151c50389cd810967e0dfba4b838d329365ed99b288a69d",
+      "parts": [
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.001",
+          "bytes": 1887686757,
+          "sha256": "c392ada3caa04b5611047d852baff3e7047fdfef76fa8f7826c66efdd9270a6d"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.002",
+          "bytes": 1887686757,
+          "sha256": "e076add89ad331005db3ad692a33165a02a13dfa8a3c96ec959358d60236755e"
+        }
+      ]
+    },
+    {
+      "name": "NileEchoes-4.0.0-Dev.zip",
+      "bytes": 6111153388,
+      "sha256": "138b2185f6a6ddf61c92459960d901f151f4dcde596d8252a93d93db456b90dd",
+      "parts": [
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.001",
+          "bytes": 1527788347,
+          "sha256": "bbac26745791f40140ef0739483310a53a81bc0e7b9b22c2a29d55d99059f24a"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.002",
+          "bytes": 1527788347,
+          "sha256": "3441fc604b00e14f38e16bdd7675a8b729535e5ce25b60073218cc68d65ef74a"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.003",
+          "bytes": 1527788347,
+          "sha256": "e90ff69f9baaecdbe0366b848e1af847bc10646e69787c17c6dbf3770928cd78"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.004",
+          "bytes": 1527788347,
+          "sha256": "c964577bd66c05a0cd3a4ea8a0b00a7cb8edf8c48ed5c0827e2bb1be9fe7e17d"
+        }
+      ]
+    }
+  ]
+}

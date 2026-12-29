@@ -1,0 +1,370 @@
+{
+  "source": "visible-singleextra",
+  "method": "UE render-thread final draw submissions, verified with FRHIGPUFence or device drain. No presentation timing.",
+  "observer": {
+    "attached": 1,
+    "callbacks": 3278,
+    "passes": 3281
+  },
+  "positive_callbacks": 2229,
+  "drained": 1,
+  "polled": 3280,
+  "overall": {
+    "seconds": 47.92717,
+    "samples": 2882,
+    "unique": 2881,
+    "duplicates": 1,
+    "attempts": 2881,
+    "unique_per_s": 59.987,
+    "low1_per_s": 46.065,
+    "submit_p50": 16.674,
+    "submit_p95": 18.261,
+    "submit_p99": 19.949,
+    "worst": 30.09,
+    "over25": 3,
+    "over33": 0,
+    "poll_p95_ms": 32.646,
+    "full": 73.42,
+    "widths": {
+      "1536": 152,
+      "1664": 422,
+      "1792": 192,
+      "1920": 2116
+    },
+    "targets": [
+      "1920×1080"
+    ]
+  },
+  "scenes": [
+    {
+      "name": "cockpit",
+      "label": "夜间驾驶舱",
+      "seconds": 7.98272,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.005,
+      "low1_per_s": 48.35,
+      "submit_p50": 16.643,
+      "submit_p95": 19.16,
+      "submit_p99": 20.497,
+      "worst": 20.831,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 34.485,
+      "full": 0.0,
+      "widths": {
+        "1536": 152,
+        "1664": 328
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "name": "horse",
+      "label": "沙地骑行",
+      "seconds": 7.98077,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.019,
+      "low1_per_s": 48.256,
+      "submit_p50": 16.665,
+      "submit_p95": 19.032,
+      "submit_p99": 20.461,
+      "worst": 20.919,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 18.951,
+      "full": 40.42,
+      "widths": {
+        "1664": 94,
+        "1792": 192,
+        "1920": 194
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "name": "cart",
+      "label": "运河马车",
+      "seconds": 7.98282,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.004,
+      "low1_per_s": 50.681,
+      "submit_p50": 16.667,
+      "submit_p95": 18.299,
+      "submit_p99": 19.035,
+      "worst": 21.687,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 18.261,
+      "full": 100.0,
+      "widths": {
+        "1920": 480
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "name": "room",
+      "label": "店内环视",
+      "seconds": 7.98319,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.001,
+      "low1_per_s": 54.807,
+      "submit_p50": 16.681,
+      "submit_p95": 17.409,
+      "submit_p99": 17.743,
+      "worst": 19.196,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 17.363,
+      "full": 100.0,
+      "widths": {
+        "1920": 480
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "name": "giza",
+      "label": "吉萨近景",
+      "seconds": 7.98272,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.005,
+      "low1_per_s": 37.946,
+      "submit_p50": 16.683,
+      "submit_p95": 17.74,
+      "submit_p99": 24.175,
+      "worst": 30.09,
+      "over25": 3,
+      "over33": 0,
+      "poll_p95_ms": 19.896,
+      "full": 100.0,
+      "widths": {
+        "1920": 480
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "name": "bend",
+      "label": "夕照转桨",
+      "seconds": 8.01494,
+      "samples": 482,
+      "unique": 481,
+      "duplicates": 1,
+      "attempts": 481,
+      "unique_per_s": 59.888,
+      "low1_per_s": 53.575,
+      "submit_p50": 16.686,
+      "submit_p95": 17.534,
+      "submit_p99": 18.106,
+      "worst": 19.205,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 18.811,
+      "full": 100.0,
+      "widths": {
+        "1920": 482
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    }
+  ],
+  "loops": [
+    {
+      "seconds": 47.92717,
+      "samples": 2882,
+      "unique": 2881,
+      "duplicates": 1,
+      "attempts": 2881,
+      "unique_per_s": 59.987,
+      "low1_per_s": 46.065,
+      "submit_p50": 16.674,
+      "submit_p95": 18.261,
+      "submit_p99": 19.949,
+      "worst": 30.09,
+      "over25": 3,
+      "over33": 0,
+      "poll_p95_ms": 32.646,
+      "full": 73.42,
+      "widths": {
+        "1536": 152,
+        "1664": 422,
+        "1792": 192,
+        "1920": 2116
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "seconds": 7.98272,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.005,
+      "low1_per_s": 48.35,
+      "submit_p50": 16.643,
+      "submit_p95": 19.16,
+      "submit_p99": 20.497,
+      "worst": 20.831,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 34.485,
+      "full": 0.0,
+      "widths": {
+        "1536": 152,
+        "1664": 328
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "index": 1,
+      "seconds": 7.98077,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.019,
+      "low1_per_s": 48.256,
+      "submit_p50": 16.665,
+      "submit_p95": 19.032,
+      "submit_p99": 20.461,
+      "worst": 20.919,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 18.951,
+      "full": 40.42,
+      "widths": {
+        "1664": 94,
+        "1792": 192,
+        "1920": 194
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "index": 2,
+      "seconds": 7.98282,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.004,
+      "low1_per_s": 50.681,
+      "submit_p50": 16.667,
+      "submit_p95": 18.299,
+      "submit_p99": 19.035,
+      "worst": 21.687,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 18.261,
+      "full": 100.0,
+      "widths": {
+        "1920": 480
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "index": 3,
+      "seconds": 7.98319,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.001,
+      "low1_per_s": 54.807,
+      "submit_p50": 16.681,
+      "submit_p95": 17.409,
+      "submit_p99": 17.743,
+      "worst": 19.196,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 17.363,
+      "full": 100.0,
+      "widths": {
+        "1920": 480
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "index": 4,
+      "seconds": 7.98272,
+      "samples": 480,
+      "unique": 480,
+      "duplicates": 0,
+      "attempts": 480,
+      "unique_per_s": 60.005,
+      "low1_per_s": 37.946,
+      "submit_p50": 16.683,
+      "submit_p95": 17.74,
+      "submit_p99": 24.175,
+      "worst": 30.09,
+      "over25": 3,
+      "over33": 0,
+      "poll_p95_ms": 19.896,
+      "full": 100.0,
+      "widths": {
+        "1920": 480
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    },
+    {
+      "index": 5,
+      "seconds": 8.01494,
+      "samples": 482,
+      "unique": 481,
+      "duplicates": 1,
+      "attempts": 481,
+      "unique_per_s": 59.888,
+      "low1_per_s": 53.575,
+      "submit_p50": 16.686,
+      "submit_p95": 17.534,
+      "submit_p99": 18.106,
+      "worst": 19.205,
+      "over25": 0,
+      "over33": 0,
+      "poll_p95_ms": 18.811,
+      "full": 100.0,
+      "widths": {
+        "1920": 482
+      },
+      "targets": [
+        "1920×1080"
+      ]
+    }
+  ]
+}

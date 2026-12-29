@@ -1,0 +1,52 @@
+{
+  "candidates": 390,
+  "excluded": 7,
+  "eligible": 383,
+  "tested_triangle_bounds": 344458,
+  "max_obstruction": 2.407115936279297,
+  "minimum_camera_z": 2.8,
+  "margin": 0.198125,
+  "nav_sha256": "dd3da2ebff95c039f1f6bb30c69bf4e8b8597a3ead83ee3c6ffa7a995ddf9e6a",
+  "piers": {
+    "257": {
+      "marked": 57,
+      "cleared": 55,
+      "highest": 2.401
+    },
+    "285": {
+      "marked": 34,
+      "cleared": 32,
+      "highest": 2.4031
+    },
+    "303": {
+      "marked": 43,
+      "cleared": 41,
+      "highest": 2.3297
+    },
+    "315": {
+      "marked": 80,
+      "cleared": 80,
+      "highest": 2.3776
+    },
+    "344": {
+      "marked": 49,
+      "cleared": 49,
+      "highest": 2.4054
+    },
+    "362": {
+      "marked": 54,
+      "cleared": 53,
+      "highest": 2.2337
+    },
+    "425": {
+      "marked": 73,
+      "cleared": 73,
+      "highest": 2.4071
+    },
+    "452": {
+      "marked": 0,
+      "cleared": 0,
+      "highest": null
+    }
+  }
+}

@@ -1,0 +1,41 @@
+// Nile Echoes | display-referred scene, after temporal resolve.
+// The shared alpha channel protects the premultiplied Chinese HUD and photos.
+#include "/Engine/Public/Platform.ush"
+Texture2D NileScene;
+SamplerState SceneSampler;
+float4 PixelSize;
+float4 Settings;
+float luma(float3 c) { return dot(c,float3(0.2126,0.7152,0.0722)); }
+void MainPS(float4 Position:SV_POSITION, out float4 OutColor:SV_Target0)
+{
+    float2 uv = Position.xy * PixelSize.xy;
+    float4 c = NileScene.SampleLevel(SceneSampler,uv,0);
+    float3 rgb = c.rgb;
+    [branch] if (c.a>0.001 && Settings.x+Settings.y>0.001)
+    {
+        float2 dx=float2(PixelSize.z,0), dy=float2(0,PixelSize.w);
+        float4 a=NileScene.SampleLevel(SceneSampler,uv-dx,0);
+        float4 b=NileScene.SampleLevel(SceneSampler,uv+dx,0);
+        float4 d=NileScene.SampleLevel(SceneSampler,uv-dy,0);
+        float4 e=NileScene.SampleLevel(SceneSampler,uv+dy,0);
+        float hi=max(max(luma(a.rgb),luma(b.rgb)),max(luma(d.rgb),luma(e.rgb)));
+        float lo=min(min(luma(a.rgb),luma(b.rgb)),min(luma(d.rgb),luma(e.rgb)));
+        float protect=min(c.a,min(min(a.a,b.a),min(d.a,e.a)));
+        float Y=luma(rgb);
+        float local=Y-luma((a.rgb+b.rgb+d.rgb+e.rgb)*.25);
+        float mask=smoothstep(.012,.105,hi-lo)*(1-smoothstep(.26,.62,hi-lo));
+        // Limit the correction to avoid light halos and unstable cable edges.
+        float sharpen=clamp(local*mask*Settings.x,-.018,.018);
+        rgb+=sharpen*protect;
+        float night=saturate(Settings.z-1.0);
+        float dusk=1.0-abs(Settings.z-1.0);
+        float shoulder=smoothstep(.54,.94,Y);
+        float3 shadows=lerp(float3(-.011,.001,.008),float3(.008,.012,.022),night);
+        float3 lights=lerp(float3(.014,.004,-.008),float3(.009,-.001,-.012),dusk);
+        float3 tint=lerp(shadows,lights,shoulder);
+        float3 profile=rgb * (1.-rgb) * ((Y-.43)*.128+night*.102);
+        profile+=tint * (4.*Y*(1.-Y));
+        rgb+=profile*Settings.y*c.a;
+    }
+    OutColor=float4(saturate(rgb),1.);
+}

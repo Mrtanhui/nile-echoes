@@ -1,0 +1,72 @@
+{
+  "default": {
+    "trials": [
+      "crossing-onA",
+      "crossing-onB"
+    ],
+    "entryWidths": {
+      "crossing-onA": [
+        1536,
+        1536,
+        1536,
+        1536,
+        1536
+      ],
+      "crossing-onB": [
+        1536,
+        1536,
+        1536,
+        1536,
+        1536
+      ]
+    },
+    "transitions": 22,
+    "active_seconds": 215.9534,
+    "rate": 59.9018,
+    "skipped_entry": 19,
+    "skipped_steady": 0,
+    "mean_peak_ms": 28.195,
+    "median_peak_ms": 25.369,
+    "peak_p95_ms": 37.107,
+    "max_gap": 48.064,
+    "mean_city_gap_ms": 33.664,
+    "mean_dock_gap_ms": 23.637,
+    "render_intervals_over33": 11,
+    "full_pct_steady": 71.985
+  },
+  "0": {
+    "trials": [
+      "crossing-offA",
+      "crossing-offB"
+    ],
+    "entryWidths": {
+      "crossing-offB": [
+        1920,
+        1920,
+        1920,
+        1664,
+        1664
+      ],
+      "crossing-offA": [
+        1920,
+        1920,
+        1792,
+        1920,
+        1920
+      ]
+    },
+    "transitions": 22,
+    "active_seconds": 215.9301,
+    "rate": 59.8388,
+    "skipped_entry": 35,
+    "skipped_steady": 0,
+    "mean_peak_ms": 28.321,
+    "median_peak_ms": 23.562,
+    "peak_p95_ms": 39.686,
+    "max_gap": 40.462,
+    "mean_city_gap_ms": 35.005,
+    "mean_dock_gap_ms": 22.751,
+    "render_intervals_over33": 21,
+    "full_pct_steady": 47.93
+  }
+}

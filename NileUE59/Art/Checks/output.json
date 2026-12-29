@@ -1,0 +1,451 @@
+{
+  "render_seconds": 3109.328,
+  "total_seconds": 3140.379,
+  "frames": {
+    "street": {
+      "frame": "Frames/01-开罗商业街.png",
+      "master": "Scenes/01-开罗商业街.blend",
+      "preview": "Preview/street.jpg",
+      "scene_hash": "764ac5fd2ad6eb36c1c3a38ad87d1875da914592abc316cfac721596f3e19f2f",
+      "frame_hash": "6aa746705563cfe145876bf42c02c98f0e895acf4f82f14e62018a76517f4c1c",
+      "thumbnail_hash": "2a4372503a4c6de6ff43f105cfd54fcf54de6c63ece11f9c6a3b038e12d99016",
+      "size_ratio_to_older_cycles": [
+        2.0,
+        2.0
+      ],
+      "new": {
+        "size": [
+          3840,
+          2160
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.42028,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.01699,
+          0.09543,
+          0.44819,
+          0.75155,
+          0.87945
+        ],
+        "pure_black_ratio": 0.0002662,
+        "pure_white_ratio": 0.0001583,
+        "unique_green_levels": 63434
+      },
+      "older_cycles": {
+        "size": [
+          1920,
+          1080
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.39643,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.04118,
+          0.13361,
+          0.36553,
+          0.72225,
+          0.86591
+        ],
+        "pure_black_ratio": 2.363e-05,
+        "pure_white_ratio": 7.041e-05,
+        "unique_green_levels": 60733
+      },
+      "game_capture": {
+        "size": [
+          1728,
+          972
+        ],
+        "depth": 8,
+        "mean_display_luma": 0.44073,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.03297,
+          0.1005,
+          0.46256,
+          0.75888,
+          0.93034
+        ],
+        "pure_black_ratio": 3.691e-05,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 3141
+      },
+      "device": [
+        "Apple M2 Max (GPU - 30 cores)"
+      ],
+      "samples": 144,
+      "adaptive": 0.014000000432133675,
+      "render_seconds": 557.686,
+      "total_seconds": 566.111,
+      "camera_error": [
+        0.0,
+        1.8671101460071903e-07,
+        3.2880225830922427e-07
+      ],
+      "packed_layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        29,
+        30,
+        31,
+        32,
+        33,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51
+      ],
+      "packed_count": 78,
+      "linked_materials": 129,
+      "objects": 2256,
+      "max_reported_mb": 7939
+    },
+    "river": {
+      "frame": "Frames/02-尼罗河与吉萨.png",
+      "master": "Scenes/02-尼罗河与吉萨.blend",
+      "preview": "Preview/river.jpg",
+      "scene_hash": "09bf07de773b62c126ff42da722e667484cea48d294ce31329754c8986e37991",
+      "frame_hash": "936b2092fcc6811652fdcc9d700baffee7e1885b29ed4d418e79988477bf765c",
+      "thumbnail_hash": "f076ba61e717ebd8e51164ee1c3a3e8342f9e5aeb0f4ee12b9f60b87369b91c4",
+      "size_ratio_to_older_cycles": [
+        2.0,
+        2.0
+      ],
+      "new": {
+        "size": [
+          3840,
+          2160
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.60203,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.13472,
+          0.29387,
+          0.62099,
+          0.85236,
+          0.87057
+        ],
+        "pure_black_ratio": 7.2e-07,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 57534
+      },
+      "older_cycles": {
+        "size": [
+          1920,
+          1080
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.52591,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.18019,
+          0.24114,
+          0.51396,
+          0.82735,
+          0.93965
+        ],
+        "pure_black_ratio": 0.0,
+        "pure_white_ratio": 0.00503279,
+        "unique_green_levels": 59655
+      },
+      "game_capture": {
+        "size": [
+          1728,
+          972
+        ],
+        "depth": 8,
+        "mean_display_luma": 0.56286,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.09949,
+          0.24663,
+          0.55637,
+          0.8703,
+          0.88145
+        ],
+        "pure_black_ratio": 6e-07,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 2642
+      },
+      "device": [
+        "Apple M2 Max (GPU - 30 cores)"
+      ],
+      "samples": 160,
+      "adaptive": 0.013000000268220901,
+      "render_seconds": 122.268,
+      "total_seconds": 127.453,
+      "camera_error": [
+        0.0,
+        1.1151007970493857e-07,
+        1.6183705042749352e-07
+      ],
+      "packed_layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        17,
+        18,
+        19,
+        20,
+        21,
+        42,
+        43,
+        46,
+        47
+      ],
+      "packed_count": 41,
+      "linked_materials": 83,
+      "objects": 908,
+      "max_reported_mb": 7343
+    },
+    "hero": {
+      "frame": "Frames/03-集市人物近景.png",
+      "master": "Scenes/03-集市人物近景.blend",
+      "preview": "Preview/hero.jpg",
+      "scene_hash": "002a8724ab7f0fd5b7ab7bcd67decfd9e578223cb776f3f63d0ab093099c6487",
+      "frame_hash": "f96a999245a65f28dedd8898d661afdf58edf4241ffe7f3b7e25b78dde86bec7",
+      "thumbnail_hash": "4d7a85dfe8c1700dd38c486368de9c5c6217da234e0401128a8f72ba995af751",
+      "size_ratio_to_older_cycles": [
+        2.0,
+        2.0
+      ],
+      "new": {
+        "size": [
+          3840,
+          2160
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.36146,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.02819,
+          0.07513,
+          0.37948,
+          0.65457,
+          0.75061
+        ],
+        "pure_black_ratio": 0.00012117,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 58515
+      },
+      "older_cycles": {
+        "size": [
+          1920,
+          1080
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.36288,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.04553,
+          0.09203,
+          0.38971,
+          0.62929,
+          0.72151
+        ],
+        "pure_black_ratio": 0.00022425,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 51799
+      },
+      "game_capture": {
+        "size": [
+          1728,
+          972
+        ],
+        "depth": 8,
+        "mean_display_luma": 0.40749,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.05047,
+          0.09241,
+          0.3984,
+          0.77274,
+          0.86095
+        ],
+        "pure_black_ratio": 2.858e-05,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 3258
+      },
+      "device": [
+        "Apple M2 Max (GPU - 30 cores)"
+      ],
+      "samples": 192,
+      "adaptive": 0.012000000104308128,
+      "render_seconds": 944.84,
+      "total_seconds": 954.876,
+      "camera_error": [
+        0.0,
+        8.429369702178807e-08,
+        4.32827508234368e-06
+      ],
+      "packed_layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        29,
+        30,
+        31,
+        32,
+        33,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51
+      ],
+      "packed_count": 85,
+      "linked_materials": 114,
+      "objects": 1656,
+      "max_reported_mb": 7731
+    },
+    "night": {
+      "frame": "Frames/04-照相馆夜街.png",
+      "master": "Scenes/04-照相馆夜街.blend",
+      "preview": "Preview/night.jpg",
+      "scene_hash": "e271cc28b60871b948b02d013d97ecf5f81737e838886042efe4245caa2c5894",
+      "frame_hash": "f7f02374e005cd2c80e9336cced9688e2f8fbdb56cf1e2ebc0a6417d4b092fb0",
+      "thumbnail_hash": "a0450f90637a17c10b5d3cfbe3e24d3d8a6a9b6efecb583c09e85b4ec73f42a2",
+      "size_ratio_to_older_cycles": [
+        2.0,
+        2.0
+      ],
+      "new": {
+        "size": [
+          3840,
+          2160
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.29483,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.01238,
+          0.03295,
+          0.26823,
+          0.65827,
+          0.77477
+        ],
+        "pure_black_ratio": 0.00141083,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 63327
+      },
+      "older_cycles": {
+        "size": [
+          1920,
+          1080
+        ],
+        "depth": 16,
+        "mean_display_luma": 0.28914,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.01161,
+          0.03384,
+          0.26574,
+          0.64738,
+          0.76864
+        ],
+        "pure_black_ratio": 0.00030189,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 58686
+      },
+      "game_capture": {
+        "size": [
+          1728,
+          972
+        ],
+        "depth": 8,
+        "mean_display_luma": 0.17823,
+        "display_luma_p1_p5_p50_p95_p99": [
+          0.00391,
+          0.0134,
+          0.10705,
+          0.63519,
+          0.89328
+        ],
+        "pure_black_ratio": 0.00282148,
+        "pure_white_ratio": 0.0,
+        "unique_green_levels": 3305
+      },
+      "device": [
+        "Apple M2 Max (GPU - 30 cores)"
+      ],
+      "samples": 192,
+      "adaptive": 0.014000000432133675,
+      "render_seconds": 1484.534,
+      "total_seconds": 1491.939,
+      "camera_error": [
+        0.0,
+        6.664001874625056e-08,
+        3.2880225830922427e-07
+      ],
+      "packed_layers": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        32,
+        42,
+        43,
+        46,
+        48,
+        49,
+        50,
+        51
+      ],
+      "packed_count": 75,
+      "linked_materials": 97,
+      "objects": 1426,
+      "max_reported_mb": 7558
+    }
+  },
+  "notes": "时长取自同一次 Cycles 静帧渲染。原试玩和旧图仅作同机位参考，均未作为合成底图。亮度为显示编码值，不能作为质量分或游戏帧率。"
+}

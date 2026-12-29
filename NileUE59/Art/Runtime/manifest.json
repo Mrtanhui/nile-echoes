@@ -1,0 +1,1760 @@
+{
+  "version": "NE59-01",
+  "size": [
+    1024,
+    1024
+  ],
+  "layer_count": 57,
+  "format": "RGBA8_UNORM",
+  "channels": [
+    "normal.x * 0.5 + 0.5",
+    "normal.y * 0.5 + 0.5",
+    "roughness",
+    "ambient_occlusion"
+  ],
+  "row_zero": "V = 0, original game UV",
+  "source_sha256": "e14bbde4c54eae8ddfb3d6b5149a3e216c62fb76859b3eeefc256a07073e9cdb",
+  "patched_sha256": "187ea1e8546f933646e9e53ebc33e7706b719ae955a9531fa98a355ab870899e",
+  "layers": [
+    {
+      "index": 0,
+      "name": "sandy_gravel",
+      "profile": "silt and sand",
+      "file": "Layers/00-sandy_gravel.raw",
+      "sha256": "118ac10717cac157e299f029524b82ae28418364bfbbe085e52e9af79f740be1",
+      "source": {
+        "mean": [
+          127.44,
+          127.542,
+          222.162,
+          255.0
+        ],
+        "stdev": [
+          17.982,
+          18.421,
+          1.757,
+          0.0
+        ],
+        "minima": [
+          23,
+          28,
+          207,
+          255
+        ],
+        "maxima": [
+          231,
+          238,
+          229,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.435,
+          127.547,
+          209.1,
+          255.0
+        ],
+        "stdev": [
+          16.769,
+          17.116,
+          5.446,
+          0.0
+        ],
+        "minima": [
+          23,
+          37,
+          182,
+          255
+        ],
+        "maxima": [
+          227,
+          229,
+          237,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999884
+    },
+    {
+      "index": 1,
+      "name": "rocky_trail_02",
+      "profile": "rocky trail",
+      "file": "Layers/01-rocky_trail_02.raw",
+      "sha256": "7523d9184f4181ef26248605ba1a361e12bf5e746924361bddf5e7cb6f6ab047",
+      "source": {
+        "mean": [
+          128.324,
+          127.021,
+          201.469,
+          255.0
+        ],
+        "stdev": [
+          30.821,
+          33.023,
+          6.912,
+          0.0
+        ],
+        "minima": [
+          0,
+          3,
+          118,
+          255
+        ],
+        "maxima": [
+          251,
+          251,
+          233,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          128.366,
+          126.997,
+          204.0,
+          255.0
+        ],
+        "stdev": [
+          29.066,
+          30.971,
+          9.524,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          137,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.998758
+    },
+    {
+      "index": 2,
+      "name": "brown_mud_dry",
+      "profile": "clay and silt",
+      "file": "Layers/02-brown_mud_dry.raw",
+      "sha256": "d6a3e497548cea03bc4e789adbfe970dc60a9d60644398c98864f670ec1193c6",
+      "source": {
+        "mean": [
+          126.955,
+          126.998,
+          134.422,
+          255.0
+        ],
+        "stdev": [
+          19.414,
+          19.339,
+          11.919,
+          0.0
+        ],
+        "minima": [
+          12,
+          13,
+          105,
+          255
+        ],
+        "maxima": [
+          245,
+          243,
+          194,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.885,
+          126.933,
+          175.948,
+          255.0
+        ],
+        "stdev": [
+          21.558,
+          21.444,
+          15.424,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          121,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "name": "rough_linen",
+      "profile": "sailcloth threads",
+      "file": "Layers/03-rough_linen.raw",
+      "sha256": "95a1c58476b45e1aac6bf8852a50cfaa6fc0f74aa6fa95bad61eed0abb9b0c88",
+      "source": {
+        "mean": [
+          127.291,
+          126.142,
+          183.178,
+          255.0
+        ],
+        "stdev": [
+          54.084,
+          62.281,
+          24.269,
+          0.0
+        ],
+        "minima": [
+          6,
+          6,
+          52,
+          255
+        ],
+        "maxima": [
+          247,
+          250,
+          255,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.308,
+          126.251,
+          189.974,
+          255.0
+        ],
+        "stdev": [
+          43.549,
+          49.748,
+          19.961,
+          0.0
+        ],
+        "minima": [
+          21,
+          18,
+          83,
+          255
+        ],
+        "maxima": [
+          234,
+          238,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999991
+    },
+    {
+      "index": 4,
+      "name": "rough_wood",
+      "profile": "acacia grain",
+      "file": "Layers/04-rough_wood.raw",
+      "sha256": "690d741bd1db27b1104ddbcfcc5b46374044ff3140c5bc1c470bff480c23b776",
+      "source": {
+        "mean": [
+          127.136,
+          126.993,
+          129.925,
+          255.0
+        ],
+        "stdev": [
+          12.821,
+          5.735,
+          6.516,
+          0.0
+        ],
+        "minima": [
+          7,
+          19,
+          113,
+          255
+        ],
+        "maxima": [
+          238,
+          247,
+          193,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.032,
+          126.819,
+          138.975,
+          255.0
+        ],
+        "stdev": [
+          16.972,
+          7.521,
+          10.441,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          103,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          239,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.998906
+    },
+    {
+      "index": 5,
+      "name": "weathered_brown_planks",
+      "profile": "pier planks",
+      "file": "Layers/05-weathered_brown_planks.raw",
+      "sha256": "9889920db838478d820831b075f596de9b89153a1cbce997330e825f43bd79b2",
+      "source": {
+        "mean": [
+          127.003,
+          127.429,
+          166.799,
+          255.0
+        ],
+        "stdev": [
+          6.592,
+          33.064,
+          18.329,
+          0.0
+        ],
+        "minima": [
+          13,
+          5,
+          75,
+          255
+        ],
+        "maxima": [
+          239,
+          248,
+          249,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.916,
+          127.509,
+          160.65,
+          255.0
+        ],
+        "stdev": [
+          7.358,
+          36.508,
+          23.035,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          56,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.996889
+    },
+    {
+      "index": 6,
+      "name": "palm_bark",
+      "profile": "palm bark",
+      "file": "Layers/06-palm_bark.raw",
+      "sha256": "26ff281cbded7c69f5d4792aa7e683d1c20f8ba4651ff0e4514c49c4eac32a14",
+      "source": {
+        "mean": [
+          127.016,
+          126.949,
+          237.228,
+          255.0
+        ],
+        "stdev": [
+          21.253,
+          29.705,
+          0.954,
+          0.0
+        ],
+        "minima": [
+          10,
+          9,
+          231,
+          255
+        ],
+        "maxima": [
+          245,
+          247,
+          242,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.973,
+          126.899,
+          213.18,
+          255.0
+        ],
+        "stdev": [
+          21.642,
+          31.305,
+          6.407,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          189,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999977
+    },
+    {
+      "index": 7,
+      "name": "clay_plaster",
+      "profile": "limewash",
+      "file": "Layers/07-clay_plaster.raw",
+      "sha256": "bce97d7262867d0b7d68916155271a6421e7012d15b8d64372cb40c2ae01cd49",
+      "source": {
+        "mean": [
+          126.998,
+          127.026,
+          235.284,
+          255.0
+        ],
+        "stdev": [
+          16.6,
+          17.513,
+          3.075,
+          0.0
+        ],
+        "minima": [
+          19,
+          20,
+          209,
+          255
+        ],
+        "maxima": [
+          231,
+          237,
+          252,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.939,
+          126.968,
+          211.14,
+          255.0
+        ],
+        "stdev": [
+          17.983,
+          19.108,
+          7.072,
+          0.0
+        ],
+        "minima": [
+          22,
+          23,
+          180,
+          255
+        ],
+        "maxima": [
+          227,
+          234,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999982
+    },
+    {
+      "index": 8,
+      "name": "sandstone_cracks",
+      "profile": "limestone rind",
+      "file": "Layers/08-sandstone_cracks.raw",
+      "sha256": "3c39086b8337e05ac43fdd79396e564eaa3a5fea093839a508763561ad8208b1",
+      "source": {
+        "mean": [
+          127.036,
+          127.02,
+          231.508,
+          255.0
+        ],
+        "stdev": [
+          17.287,
+          15.988,
+          8.225,
+          0.0
+        ],
+        "minima": [
+          15,
+          25,
+          206,
+          255
+        ],
+        "maxima": [
+          230,
+          224,
+          255,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.967,
+          126.948,
+          206.033,
+          255.0
+        ],
+        "stdev": [
+          19.426,
+          17.953,
+          12.146,
+          0.0
+        ],
+        "minima": [
+          7,
+          12,
+          163,
+          255
+        ],
+        "maxima": [
+          244,
+          238,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999986
+    },
+    {
+      "index": 9,
+      "name": "white_sandstone_blocks_02",
+      "profile": "dressed limestone",
+      "file": "Layers/09-white_sandstone_blocks_02.raw",
+      "sha256": "ceb24e7cc78d19b64e48eaaca2a1702cbf495914aec16cfc3c67b27bb14bf528",
+      "source": {
+        "mean": [
+          127.006,
+          126.955,
+          176.904,
+          255.0
+        ],
+        "stdev": [
+          12.336,
+          16.273,
+          19.622,
+          0.0
+        ],
+        "minima": [
+          12,
+          11,
+          134,
+          255
+        ],
+        "maxima": [
+          239,
+          247,
+          255,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.932,
+          126.872,
+          187.977,
+          255.0
+        ],
+        "stdev": [
+          13.973,
+          18.565,
+          22.01,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          131,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.998556
+    },
+    {
+      "index": 10,
+      "name": "clay_floor_001",
+      "profile": "earthen floor",
+      "file": "Layers/10-clay_floor_001.raw",
+      "sha256": "9c3a52554f26acbedd024cfbe68d722d93b484c63b2cf7f6ac71fed07e43044a",
+      "source": {
+        "mean": [
+          126.999,
+          127.0,
+          174.969,
+          255.0
+        ],
+        "stdev": [
+          3.02,
+          3.081,
+          5.051,
+          0.0
+        ],
+        "minima": [
+          27,
+          30,
+          140,
+          255
+        ],
+        "maxima": [
+          219,
+          232,
+          249,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.889,
+          126.89,
+          177.735,
+          255.0
+        ],
+        "stdev": [
+          3.766,
+          3.817,
+          10.125,
+          0.0
+        ],
+        "minima": [
+          11,
+          18,
+          126,
+          255
+        ],
+        "maxima": [
+          232,
+          244,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.993846
+    },
+    {
+      "index": 11,
+      "name": "asphalt_02",
+      "profile": "asphalt aggregate",
+      "file": "Layers/11-asphalt_02.raw",
+      "sha256": "aebdeafe67bce84aade39fd4e31901545bf484c3db02fd8664b89cf0fd9e8bd2",
+      "source": {
+        "mean": [
+          127.03,
+          126.993,
+          196.431,
+          255.0
+        ],
+        "stdev": [
+          30.4,
+          32.347,
+          17.025,
+          0.0
+        ],
+        "minima": [
+          8,
+          11,
+          74,
+          255
+        ],
+        "maxima": [
+          244,
+          242,
+          254,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.983,
+          126.943,
+          178.725,
+          255.0
+        ],
+        "stdev": [
+          30.695,
+          32.692,
+          24.077,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          56,
+          255
+        ],
+        "maxima": [
+          248,
+          247,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999868
+    },
+    {
+      "index": 12,
+      "name": "concrete_floor_02",
+      "profile": "paving and thresholds",
+      "file": "Layers/12-concrete_floor_02.raw",
+      "sha256": "803f2804cf92c6f445d4c46029647681a3b02e47046d6c3ba9863fcbea91b0e2",
+      "source": {
+        "mean": [
+          126.998,
+          127.003,
+          131.871,
+          255.0
+        ],
+        "stdev": [
+          15.664,
+          14.997,
+          6.973,
+          0.0
+        ],
+        "minima": [
+          9,
+          7,
+          111,
+          255
+        ],
+        "maxima": [
+          245,
+          246,
+          193,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.903,
+          126.909,
+          139.761,
+          255.0
+        ],
+        "stdev": [
+          17.678,
+          16.898,
+          13.917,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          89,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          227,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.998834
+    },
+    {
+      "index": 13,
+      "name": "concrete_wall_004",
+      "profile": "scuffed concrete",
+      "file": "Layers/13-concrete_wall_004.raw",
+      "sha256": "e650c3c28565e5c2cb52b64db436387c98e2bc6063fd6dae60e68192f0af3b3e",
+      "source": {
+        "mean": [
+          127.019,
+          127.137,
+          195.892,
+          255.0
+        ],
+        "stdev": [
+          17.194,
+          26.529,
+          0.912,
+          0.0
+        ],
+        "minima": [
+          7,
+          3,
+          191,
+          255
+        ],
+        "maxima": [
+          244,
+          252,
+          206,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.972,
+          127.11,
+          194.055,
+          255.0
+        ],
+        "stdev": [
+          17.542,
+          27.364,
+          8.499,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          162,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          239,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.995191
+    },
+    {
+      "index": 14,
+      "name": "red_brick_plaster_patch_02",
+      "profile": "brickwork",
+      "file": "Layers/14-red_brick_plaster_patch_02.raw",
+      "sha256": "957ded9496982361712ba02a37f9f33234c7e4718d929a30f3d6b99591d0c5e9",
+      "source": {
+        "mean": [
+          126.963,
+          126.989,
+          132.031,
+          255.0
+        ],
+        "stdev": [
+          13.584,
+          17.902,
+          9.179,
+          0.0
+        ],
+        "minima": [
+          9,
+          3,
+          115,
+          255
+        ],
+        "maxima": [
+          247,
+          248,
+          192,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.914,
+          126.943,
+          160.14,
+          255.0
+        ],
+        "stdev": [
+          14.497,
+          19.241,
+          13.891,
+          0.0
+        ],
+        "minima": [
+          7,
+          7,
+          116,
+          255
+        ],
+        "maxima": [
+          248,
+          248,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999985
+    },
+    {
+      "index": 16,
+      "name": "rusty_metal_02",
+      "profile": "oxidized iron",
+      "file": "Layers/16-rusty_metal_02.raw",
+      "sha256": "beba2dca576a6af1d2c6c5c602c7ad5f98f0cdbdc7c5281080f3c20f97669fc6",
+      "source": {
+        "mean": [
+          127.002,
+          127.001,
+          107.768,
+          255.0
+        ],
+        "stdev": [
+          12.246,
+          10.811,
+          9.078,
+          0.0
+        ],
+        "minima": [
+          46,
+          45,
+          99,
+          255
+        ],
+        "maxima": [
+          212,
+          200,
+          170,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          126.962,
+          126.963,
+          123.42,
+          255.0
+        ],
+        "stdev": [
+          12.524,
+          11.005,
+          15.391,
+          0.0
+        ],
+        "minima": [
+          42,
+          44,
+          82,
+          255
+        ],
+        "maxima": [
+          218,
+          201,
+          224,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.996459
+    },
+    {
+      "index": 17,
+      "name": "old_sandstone_02",
+      "profile": "sandstone blocks",
+      "file": "Layers/17-old_sandstone_02.raw",
+      "sha256": "922017bf6b8d33d99082b593681d508a03809967cfb79035232d0ffd898278bd",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          177.213,
+          255.0
+        ],
+        "stdev": [
+          6.07,
+          6.714,
+          10.53,
+          0.0
+        ],
+        "minima": [
+          85,
+          87,
+          137,
+          255
+        ],
+        "maxima": [
+          170,
+          175,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999861
+    },
+    {
+      "index": 18,
+      "name": "rock_wall_13",
+      "profile": "rock shelf",
+      "file": "Layers/18-rock_wall_13.raw",
+      "sha256": "c13b14627fe21bccdb5d21a2b2413aef7323bdf2b8fee6618cfcfd972061af8c",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          188.742,
+          255.0
+        ],
+        "stdev": [
+          6.437,
+          6.395,
+          11.597,
+          0.0
+        ],
+        "minima": [
+          88,
+          89,
+          146,
+          255
+        ],
+        "maxima": [
+          166,
+          168,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999986
+    },
+    {
+      "index": 19,
+      "name": "aerial_sand",
+      "profile": "windblown dune",
+      "file": "Layers/19-aerial_sand.raw",
+      "sha256": "dd8e9c4610ce3403cc7bf58c2edda4e3e4251867ac05cbf17882d441be4dfaba",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          201.947,
+          255.0
+        ],
+        "stdev": [
+          2.97,
+          2.592,
+          6.217,
+          0.0
+        ],
+        "minima": [
+          111,
+          110,
+          179,
+          255
+        ],
+        "maxima": [
+          145,
+          146,
+          248,
+          255
+        ]
+      },
+      "changed_texel_fraction": 1.0
+    },
+    {
+      "index": 20,
+      "name": "large_sandstone_blocks",
+      "profile": "sandstone ashlar",
+      "file": "Layers/20-large_sandstone_blocks.raw",
+      "sha256": "013f4d7f27a1e83de8d180d0f90de2d886ae6573143d3f6a0439a5065f833eee",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.501,
+          182.054,
+          255.0
+        ],
+        "stdev": [
+          5.839,
+          6.014,
+          12.052,
+          0.0
+        ],
+        "minima": [
+          92,
+          83,
+          132,
+          255
+        ],
+        "maxima": [
+          164,
+          166,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999909
+    },
+    {
+      "index": 21,
+      "name": "sandstone_blocks_05",
+      "profile": "aged paving",
+      "file": "Layers/21-sandstone_blocks_05.raw",
+      "sha256": "0265c36feb71312633b1b2821cd99782a37714eb11e34079a026bd784b6ff2a6",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.501,
+          127.5,
+          175.898,
+          255.0
+        ],
+        "stdev": [
+          5.18,
+          5.667,
+          12.104,
+          0.0
+        ],
+        "minima": [
+          88,
+          90,
+          136,
+          255
+        ],
+        "maxima": [
+          164,
+          167,
+          249,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999726
+    },
+    {
+      "index": 42,
+      "name": "young_darkskinned_male_diffuse",
+      "profile": "pores",
+      "file": "Layers/42-young_darkskinned_male_diffuse.raw",
+      "sha256": "df0321d08c90ddeab6a3fec988c86471d7e2f29823dbd38956dca01ec15b8414",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          127.755,
+          255.0
+        ],
+        "stdev": [
+          1.835,
+          1.836,
+          4.115,
+          0.0
+        ],
+        "minima": [
+          115,
+          114,
+          108,
+          255
+        ],
+        "maxima": [
+          140,
+          138,
+          147,
+          255
+        ]
+      },
+      "changed_texel_fraction": 1.0
+    },
+    {
+      "index": 43,
+      "name": "young_darkskinned_female_diffuse",
+      "profile": "pores",
+      "file": "Layers/43-young_darkskinned_female_diffuse.raw",
+      "sha256": "1211de19967fa58766eef9f249922a1a3833baf2d2349a7049956abdf175865c",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          127.755,
+          255.0
+        ],
+        "stdev": [
+          1.829,
+          1.833,
+          4.095,
+          0.0
+        ],
+        "minima": [
+          116,
+          115,
+          109,
+          255
+        ],
+        "maxima": [
+          140,
+          139,
+          147,
+          255
+        ]
+      },
+      "changed_texel_fraction": 1.0
+    },
+    {
+      "index": 46,
+      "name": "middleage_darkskinned_male_diffuse",
+      "profile": "pores",
+      "file": "Layers/46-middleage_darkskinned_male_diffuse.raw",
+      "sha256": "a32c5dd6a541f4e1c028dcaa589c7bfb6bc741a63df566862081cbac9caa69b0",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          127.755,
+          255.0
+        ],
+        "stdev": [
+          1.837,
+          1.833,
+          4.105,
+          0.0
+        ],
+        "minima": [
+          116,
+          115,
+          102,
+          255
+        ],
+        "maxima": [
+          140,
+          139,
+          145,
+          255
+        ]
+      },
+      "changed_texel_fraction": 1.0
+    },
+    {
+      "index": 47,
+      "name": "middleage_darkskinned_female_diffuse",
+      "profile": "pores",
+      "file": "Layers/47-middleage_darkskinned_female_diffuse.raw",
+      "sha256": "48754041f5253e9423a0ba0caa96492412bdca2a3fa4981d526cb7f78f04300b",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          127.755,
+          255.0
+        ],
+        "stdev": [
+          1.832,
+          1.841,
+          4.129,
+          0.0
+        ],
+        "minima": [
+          116,
+          114,
+          107,
+          255
+        ],
+        "maxima": [
+          139,
+          140,
+          150,
+          255
+        ]
+      },
+      "changed_texel_fraction": 1.0
+    },
+    {
+      "index": 48,
+      "name": "female_casualsuit01_diffuse",
+      "profile": "cloth",
+      "file": "Layers/48-female_casualsuit01_diffuse.raw",
+      "sha256": "9573b1485794d8f2d531fa4aec0f91161e9852220dad65462303274ea9d8c665",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          174.929,
+          255.0
+        ],
+        "stdev": [
+          3.329,
+          3.549,
+          4.771,
+          0.0
+        ],
+        "minima": [
+          112,
+          111,
+          149,
+          255
+        ],
+        "maxima": [
+          143,
+          141,
+          197,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999804
+    },
+    {
+      "index": 49,
+      "name": "male_casualsuit01_diffuse",
+      "profile": "cloth",
+      "file": "Layers/49-male_casualsuit01_diffuse.raw",
+      "sha256": "06b0b4645f5ca359ad07bbf2cf0da298f8871d3565948dba364541b417fdb563",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          174.93,
+          255.0
+        ],
+        "stdev": [
+          3.329,
+          3.54,
+          4.762,
+          0.0
+        ],
+        "minima": [
+          113,
+          112,
+          152,
+          255
+        ],
+        "maxima": [
+          145,
+          145,
+          199,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999793
+    },
+    {
+      "index": 50,
+      "name": "male_casualsuit03_diffuse",
+      "profile": "cloth",
+      "file": "Layers/50-male_casualsuit03_diffuse.raw",
+      "sha256": "cb234073b1cf9a75d839d2e152627683f94ec956a864999d593499895be483d5",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          174.93,
+          255.0
+        ],
+        "stdev": [
+          3.314,
+          3.546,
+          4.754,
+          0.0
+        ],
+        "minima": [
+          113,
+          111,
+          152,
+          255
+        ],
+        "maxima": [
+          143,
+          141,
+          197,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999786
+    },
+    {
+      "index": 51,
+      "name": "male_casualsuit06_diffuse",
+      "profile": "cloth",
+      "file": "Layers/51-male_casualsuit06_diffuse.raw",
+      "sha256": "38c4153ceba7d44dd53844e7345be75f7e2df106acb127a938345755d3316e09",
+      "source": {
+        "mean": [
+          128.0,
+          128.0,
+          167.0,
+          255.0
+        ],
+        "stdev": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "minima": [
+          128,
+          128,
+          167,
+          255
+        ],
+        "maxima": [
+          128,
+          128,
+          167,
+          255
+        ]
+      },
+      "output": {
+        "mean": [
+          127.5,
+          127.5,
+          174.93,
+          255.0
+        ],
+        "stdev": [
+          3.323,
+          3.551,
+          4.75,
+          0.0
+        ],
+        "minima": [
+          112,
+          110,
+          150,
+          255
+        ],
+        "maxima": [
+          143,
+          142,
+          198,
+          255
+        ]
+      },
+      "changed_texel_fraction": 0.999811
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "frame": "Frames/02-尼罗河与吉萨.png",
+  "master": "Scenes/02-尼罗河与吉萨.blend",
+  "preview": "Preview/river.jpg",
+  "scene_hash": "09bf07de773b62c126ff42da722e667484cea48d294ce31329754c8986e37991",
+  "frame_hash": "936b2092fcc6811652fdcc9d700baffee7e1885b29ed4d418e79988477bf765c",
+  "thumbnail_hash": "f076ba61e717ebd8e51164ee1c3a3e8342f9e5aeb0f4ee12b9f60b87369b91c4",
+  "size_ratio_to_older_cycles": [
+    2.0,
+    2.0
+  ],
+  "new": {
+    "size": [
+      3840,
+      2160
+    ],
+    "depth": 16,
+    "mean_display_luma": 0.60203,
+    "display_luma_p1_p5_p50_p95_p99": [
+      0.13472,
+      0.29387,
+      0.62099,
+      0.85236,
+      0.87057
+    ],
+    "pure_black_ratio": 7.2e-07,
+    "pure_white_ratio": 0.0,
+    "unique_green_levels": 57534
+  },
+  "older_cycles": {
+    "size": [
+      1920,
+      1080
+    ],
+    "depth": 16,
+    "mean_display_luma": 0.52591,
+    "display_luma_p1_p5_p50_p95_p99": [
+      0.18019,
+      0.24114,
+      0.51396,
+      0.82735,
+      0.93965
+    ],
+    "pure_black_ratio": 0.0,
+    "pure_white_ratio": 0.00503279,
+    "unique_green_levels": 59655
+  },
+  "game_capture": {
+    "size": [
+      1728,
+      972
+    ],
+    "depth": 8,
+    "mean_display_luma": 0.56286,
+    "display_luma_p1_p5_p50_p95_p99": [
+      0.09949,
+      0.24663,
+      0.55637,
+      0.8703,
+      0.88145
+    ],
+    "pure_black_ratio": 6e-07,
+    "pure_white_ratio": 0.0,
+    "unique_green_levels": 2642
+  },
+  "device": [
+    "Apple M2 Max (GPU - 30 cores)"
+  ],
+  "samples": 160,
+  "adaptive": 0.013000000268220901,
+  "render_seconds": 122.268,
+  "total_seconds": 127.453,
+  "camera_error": [
+    0.0,
+    1.1151007970493857e-07,
+    1.6183705042749352e-07
+  ],
+  "packed_layers": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    17,
+    18,
+    19,
+    20,
+    21,
+    42,
+    43,
+    46,
+    47
+  ],
+  "packed_count": 41,
+  "linked_materials": 83,
+  "objects": 908,
+  "max_reported_mb": 7343
+}

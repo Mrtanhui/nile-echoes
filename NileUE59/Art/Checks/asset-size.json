@@ -1,0 +1,38 @@
+{
+  "Data/detail.raw": {
+    "source": 239075328,
+    "copy": 243269632,
+    "added": 4194304
+  },
+  "Data/paint.raw": {
+    "source": 239075328,
+    "copy": 243269632,
+    "added": 4194304
+  },
+  "Sky/West0.rgba16f": {
+    "source": 33554432,
+    "copy": 33554432,
+    "added": 0
+  },
+  "Sky/West1.rgba16f": {
+    "source": 33554432,
+    "copy": 33554432,
+    "added": 0
+  },
+  "Sky/West2.rgba16f": {
+    "source": 33554432,
+    "copy": 33554432,
+    "added": 0
+  },
+  "Detail-modern": {
+    "source": 639322,
+    "copy": 1860565,
+    "added": 1221243
+  },
+  "Detail-old": {
+    "source": 5562307,
+    "copy": 6734632,
+    "added": 1172325
+  },
+  "gallery_jpeg_bytes": 4853646
+}

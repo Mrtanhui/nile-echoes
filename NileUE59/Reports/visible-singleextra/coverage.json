@@ -1,0 +1,35 @@
+{
+  "complete": false,
+  "segments": {
+    "0": {
+      "trial": 7.983,
+      "visible": 7.983,
+      "timestamps": 480
+    },
+    "1": {
+      "trial": 7.983,
+      "visible": 7.983,
+      "timestamps": 480
+    },
+    "2": {
+      "trial": 7.983,
+      "visible": 7.983,
+      "timestamps": 480
+    },
+    "3": {
+      "trial": 7.983,
+      "visible": 7.983,
+      "timestamps": 480
+    },
+    "4": {
+      "trial": 7.983,
+      "visible": 0.0,
+      "timestamps": 0
+    },
+    "5": {
+      "trial": 7.999,
+      "visible": 0.0,
+      "timestamps": 0
+    }
+  }
+}

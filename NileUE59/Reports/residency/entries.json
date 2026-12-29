@@ -1,0 +1,1147 @@
+{
+  "summary": {
+    "without": {
+      "trials": [
+        "residency-coldA",
+        "residency-coldB"
+      ],
+      "crossing": {
+        "count": 30,
+        "mean": 56.697,
+        "median": 51.484,
+        "p95": 135.555,
+        "worst": 143.438,
+        "over50": 19,
+        "over100": 2
+      },
+      "within": {
+        "count": 16,
+        "mean": 31.322,
+        "median": 33.516,
+        "p95": 39.072,
+        "worst": 39.072,
+        "over50": 0,
+        "over100": 0
+      },
+      "first_scene_gpu": {
+        "count": 30,
+        "mean": 54.421,
+        "median": 52.228,
+        "p95": 129.606,
+        "worst": 129.92,
+        "over50": 17,
+        "over100": 2
+      },
+      "peak_gpu": {
+        "count": 30,
+        "mean": 54.421,
+        "median": 52.228,
+        "p95": 129.606,
+        "worst": 129.92,
+        "over50": 17,
+        "over100": 2
+      },
+      "peak_memory_mib": 6998.44,
+      "total_ue_over50": 19,
+      "entry_skips": 98,
+      "steady_skips": 1,
+      "avg_rate": 59.747
+    },
+    "with": {
+      "trials": [
+        "residency-warmA",
+        "residency-warmB"
+      ],
+      "crossing": {
+        "count": 30,
+        "mean": 26.706,
+        "median": 23.775,
+        "p95": 39.299,
+        "worst": 53.159,
+        "over50": 1,
+        "over100": 0
+      },
+      "within": {
+        "count": 16,
+        "mean": 29.873,
+        "median": 26.38,
+        "p95": 39.621,
+        "worst": 39.621,
+        "over50": 0,
+        "over100": 0
+      },
+      "first_scene_gpu": {
+        "count": 30,
+        "mean": 11.726,
+        "median": 9.634,
+        "p95": 25.699,
+        "worst": 40.024,
+        "over50": 0,
+        "over100": 0
+      },
+      "peak_gpu": {
+        "count": 30,
+        "mean": 21.163,
+        "median": 18.584,
+        "p95": 39.503,
+        "worst": 50.59,
+        "over50": 1,
+        "over100": 0
+      },
+      "peak_memory_mib": 7164.27,
+      "total_ue_over50": 1,
+      "entry_skips": 35,
+      "steady_skips": 0,
+      "avg_rate": 59.916
+    }
+  },
+  "traces": [
+    {
+      "name": "residency-coldA",
+      "hint": false,
+      "ue": {
+        "frames": 12905,
+        "seconds": 215.98239,
+        "rate": 59.746,
+        "low1_per_s": 34.429,
+        "p95": 20.019,
+        "p99": 22.493,
+        "max": 143.438,
+        "over33": 25,
+        "over50": 8,
+        "over100": 1
+      },
+      "warm_message": [],
+      "steady_fps": 59.989,
+      "full": 95.77,
+      "skips": {
+        "startup": 5,
+        "entry": 48,
+        "steady": 1
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 143.438,
+          "gpu_peak": 129.92,
+          "gpu_first": 129.92
+        },
+        {
+          "route": 2,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 33.56,
+          "gpu_peak": 14.874,
+          "gpu_first": 13.02
+        },
+        {
+          "route": 3,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 49.147,
+          "gpu_peak": 38.323,
+          "gpu_first": 38.323
+        },
+        {
+          "route": 4,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 72.575,
+          "gpu_peak": 62.457,
+          "gpu_first": 62.457
+        },
+        {
+          "route": 5,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 23.739,
+          "gpu_peak": 16.522,
+          "gpu_first": 13.595
+        },
+        {
+          "route": 6,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 79.529,
+          "gpu_peak": 59.262,
+          "gpu_first": 59.262
+        },
+        {
+          "route": 7,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 33.575,
+          "gpu_peak": 30.821,
+          "gpu_first": 30.821
+        },
+        {
+          "route": 8,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 39.072,
+          "gpu_peak": 40.647,
+          "gpu_first": 28.85
+        },
+        {
+          "route": 9,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 34.207,
+          "gpu_peak": 38.926,
+          "gpu_first": 38.926
+        },
+        {
+          "route": 10,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 51.242,
+          "gpu_peak": 55.946,
+          "gpu_first": 55.946
+        },
+        {
+          "route": 11,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 24.181,
+          "gpu_peak": 24.845,
+          "gpu_first": 16.374
+        },
+        {
+          "route": 12,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 74.624,
+          "gpu_peak": 57.524,
+          "gpu_first": 57.524
+        },
+        {
+          "route": 13,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 33.723,
+          "gpu_peak": 35.354,
+          "gpu_first": 35.354
+        },
+        {
+          "route": 14,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 33.779,
+          "gpu_peak": 40.428,
+          "gpu_first": 27.029
+        },
+        {
+          "route": 15,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 34.576,
+          "gpu_peak": 35.934,
+          "gpu_first": 35.934
+        },
+        {
+          "route": 16,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 68.294,
+          "gpu_peak": 64.056,
+          "gpu_first": 64.056
+        },
+        {
+          "route": 17,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 24.303,
+          "gpu_peak": 29.501,
+          "gpu_first": 18.833
+        },
+        {
+          "route": 18,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 51.937,
+          "gpu_peak": 53.551,
+          "gpu_first": 53.551
+        },
+        {
+          "route": 19,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 32.111,
+          "gpu_peak": 39.667,
+          "gpu_first": 39.667
+        },
+        {
+          "route": 20,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 35.519,
+          "gpu_peak": 40.746,
+          "gpu_first": 31.407
+        },
+        {
+          "route": 21,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 33.349,
+          "gpu_peak": 35.465,
+          "gpu_first": 35.465
+        },
+        {
+          "route": 22,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 69.284,
+          "gpu_peak": 64.453,
+          "gpu_first": 64.453
+        },
+        {
+          "route": 23,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 32.786,
+          "gpu_peak": 29.597,
+          "gpu_first": 22.07
+        }
+      ],
+      "over50": [
+        {
+          "ms": 143.438,
+          "age": 0.1488,
+          "route": 1
+        },
+        {
+          "ms": 72.575,
+          "age": 0.0821,
+          "route": 4
+        },
+        {
+          "ms": 79.529,
+          "age": 0.093,
+          "route": 6
+        },
+        {
+          "ms": 51.242,
+          "age": 0.0765,
+          "route": 10
+        },
+        {
+          "ms": 74.624,
+          "age": 0.0936,
+          "route": 12
+        },
+        {
+          "ms": 68.294,
+          "age": 0.0874,
+          "route": 16
+        },
+        {
+          "ms": 51.937,
+          "age": 0.0693,
+          "route": 18
+        },
+        {
+          "ms": 69.284,
+          "age": 0.0874,
+          "route": 22
+        }
+      ],
+      "memory": 6992.24
+    },
+    {
+      "name": "residency-warmA",
+      "hint": true,
+      "ue": {
+        "frames": 12940,
+        "seconds": 215.98423,
+        "rate": 59.907,
+        "low1_per_s": 39.637,
+        "p95": 20.041,
+        "p99": 22.576,
+        "max": 39.299,
+        "over33": 15,
+        "over50": 0,
+        "over100": 0
+      },
+      "warm_message": [
+        "NILE STREAM immutable=3362.56 MiB, allocations=35, current=5906.55 MiB, budget=25559.05 MiB"
+      ],
+      "steady_fps": 60.0,
+      "full": 79.36,
+      "skips": {
+        "startup": 5,
+        "entry": 20,
+        "steady": 0
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 23.377,
+          "gpu_peak": 10.381,
+          "gpu_first": 4.138
+        },
+        {
+          "route": 2,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 23.571,
+          "gpu_peak": 15.098,
+          "gpu_first": 14.801
+        },
+        {
+          "route": 3,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 29.972,
+          "gpu_peak": 17.513,
+          "gpu_first": 9.751
+        },
+        {
+          "route": 4,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 21.054,
+          "gpu_peak": 18.141,
+          "gpu_first": 9.093
+        },
+        {
+          "route": 5,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 26.138,
+          "gpu_peak": 28.253,
+          "gpu_first": 18.872
+        },
+        {
+          "route": 6,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 31.988,
+          "gpu_peak": 29.785,
+          "gpu_first": 23.017
+        },
+        {
+          "route": 7,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 22.823,
+          "gpu_peak": 17.315,
+          "gpu_first": 4.905
+        },
+        {
+          "route": 8,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 38.294,
+          "gpu_peak": 38.893,
+          "gpu_first": 29.483
+        },
+        {
+          "route": 9,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 24.11,
+          "gpu_peak": 21.351,
+          "gpu_first": 7.816
+        },
+        {
+          "route": 10,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 25.335,
+          "gpu_peak": 16.787,
+          "gpu_first": 9.576
+        },
+        {
+          "route": 11,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 24.489,
+          "gpu_peak": 26.573,
+          "gpu_first": 17.705
+        },
+        {
+          "route": 12,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 39.299,
+          "gpu_peak": 39.503,
+          "gpu_first": 25.699
+        },
+        {
+          "route": 13,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 23.122,
+          "gpu_peak": 16.302,
+          "gpu_first": 4.427
+        },
+        {
+          "route": 14,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 37.869,
+          "gpu_peak": 38.383,
+          "gpu_first": 29.854
+        },
+        {
+          "route": 15,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 22.754,
+          "gpu_peak": 18.844,
+          "gpu_first": 10.678
+        },
+        {
+          "route": 16,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 20.925,
+          "gpu_peak": 17.978,
+          "gpu_first": 9.942
+        },
+        {
+          "route": 17,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 25.455,
+          "gpu_peak": 27.951,
+          "gpu_first": 16.811
+        },
+        {
+          "route": 18,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 35.226,
+          "gpu_peak": 35.57,
+          "gpu_first": 24.722
+        },
+        {
+          "route": 19,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 23.135,
+          "gpu_peak": 19.239,
+          "gpu_first": 4.657
+        },
+        {
+          "route": 20,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 37.565,
+          "gpu_peak": 41.608,
+          "gpu_first": 29.267
+        },
+        {
+          "route": 21,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 23.579,
+          "gpu_peak": 17.963,
+          "gpu_first": 9.692
+        },
+        {
+          "route": 22,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 24.694,
+          "gpu_peak": 16.494,
+          "gpu_first": 7.794
+        },
+        {
+          "route": 23,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 26.001,
+          "gpu_peak": 27.358,
+          "gpu_first": 17.621
+        }
+      ],
+      "over50": [],
+      "memory": 7164.27
+    },
+    {
+      "name": "residency-warmB",
+      "hint": true,
+      "ue": {
+        "frames": 12944,
+        "seconds": 215.98494,
+        "rate": 59.925,
+        "low1_per_s": 40.503,
+        "p95": 20.0,
+        "p99": 22.451,
+        "max": 53.159,
+        "over33": 9,
+        "over50": 1,
+        "over100": 0
+      },
+      "warm_message": [
+        "NILE STREAM immutable=3362.56 MiB, allocations=35, current=5906.88 MiB, budget=25559.05 MiB"
+      ],
+      "steady_fps": 59.992,
+      "full": 89.59,
+      "skips": {
+        "startup": 4,
+        "entry": 15,
+        "steady": 0
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 35.246,
+          "gpu_peak": 7.974,
+          "gpu_first": 5.667
+        },
+        {
+          "route": 2,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 28.284,
+          "gpu_peak": 17.736,
+          "gpu_first": 15.525
+        },
+        {
+          "route": 3,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 27.098,
+          "gpu_peak": 18.839,
+          "gpu_first": 10.441
+        },
+        {
+          "route": 4,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 22.155,
+          "gpu_peak": 18.588,
+          "gpu_first": 13.877
+        },
+        {
+          "route": 5,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 24.641,
+          "gpu_peak": 21.31,
+          "gpu_first": 17.565
+        },
+        {
+          "route": 6,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 53.159,
+          "gpu_peak": 50.59,
+          "gpu_first": 40.024
+        },
+        {
+          "route": 7,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 23.796,
+          "gpu_peak": 19.871,
+          "gpu_first": 4.619
+        },
+        {
+          "route": 8,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 35.045,
+          "gpu_peak": 39.098,
+          "gpu_first": 28.471
+        },
+        {
+          "route": 9,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 22.949,
+          "gpu_peak": 20.495,
+          "gpu_first": 11.102
+        },
+        {
+          "route": 10,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 22.96,
+          "gpu_peak": 18.581,
+          "gpu_first": 12.605
+        },
+        {
+          "route": 11,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 22.917,
+          "gpu_peak": 27.026,
+          "gpu_first": 18.819
+        },
+        {
+          "route": 12,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 31.126,
+          "gpu_peak": 33.256,
+          "gpu_first": 22.558
+        },
+        {
+          "route": 13,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 23.754,
+          "gpu_peak": 16.638,
+          "gpu_first": 4.454
+        },
+        {
+          "route": 14,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 36.605,
+          "gpu_peak": 39.773,
+          "gpu_first": 31.975
+        },
+        {
+          "route": 15,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 25.757,
+          "gpu_peak": 23.014,
+          "gpu_first": 8.309
+        },
+        {
+          "route": 16,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 22.764,
+          "gpu_peak": 16.322,
+          "gpu_first": 8.255
+        },
+        {
+          "route": 17,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 26.622,
+          "gpu_peak": 29.23,
+          "gpu_first": 19.018
+        },
+        {
+          "route": 18,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 28.609,
+          "gpu_peak": 24.168,
+          "gpu_first": 20.747
+        },
+        {
+          "route": 19,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 23.706,
+          "gpu_peak": 19.121,
+          "gpu_first": 4.676
+        },
+        {
+          "route": 20,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 39.621,
+          "gpu_peak": 39.171,
+          "gpu_first": 27.147
+        },
+        {
+          "route": 21,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 21.853,
+          "gpu_peak": 17.869,
+          "gpu_first": 7.328
+        },
+        {
+          "route": 22,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 24.865,
+          "gpu_peak": 16.399,
+          "gpu_first": 11.197
+        },
+        {
+          "route": 23,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 24.853,
+          "gpu_peak": 19.61,
+          "gpu_first": 12.488
+        }
+      ],
+      "over50": [
+        {
+          "ms": 53.159,
+          "age": 0.0726,
+          "route": 6
+        }
+      ],
+      "memory": 7159.9
+    },
+    {
+      "name": "residency-coldB",
+      "hint": false,
+      "ue": {
+        "frames": 12906,
+        "seconds": 215.9868,
+        "rate": 59.749,
+        "low1_per_s": 34.615,
+        "p95": 20.079,
+        "p99": 22.524,
+        "max": 135.555,
+        "over33": 25,
+        "over50": 11,
+        "over100": 1
+      },
+      "warm_message": [],
+      "steady_fps": 59.993,
+      "full": 94.72,
+      "skips": {
+        "startup": 6,
+        "entry": 50,
+        "steady": 0
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 135.555,
+          "gpu_peak": 129.606,
+          "gpu_first": 129.606
+        },
+        {
+          "route": 2,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 32.863,
+          "gpu_peak": 20.013,
+          "gpu_first": 20.013
+        },
+        {
+          "route": 3,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 52.684,
+          "gpu_peak": 45.008,
+          "gpu_first": 45.008
+        },
+        {
+          "route": 4,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 51.933,
+          "gpu_peak": 58.532,
+          "gpu_first": 58.532
+        },
+        {
+          "route": 5,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 33.754,
+          "gpu_peak": 26.873,
+          "gpu_first": 19.262
+        },
+        {
+          "route": 6,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 72.544,
+          "gpu_peak": 57.652,
+          "gpu_first": 57.652
+        },
+        {
+          "route": 7,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 33.797,
+          "gpu_peak": 35.473,
+          "gpu_first": 35.473
+        },
+        {
+          "route": 8,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 38.759,
+          "gpu_peak": 41.222,
+          "gpu_first": 29.572
+        },
+        {
+          "route": 9,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 52.235,
+          "gpu_peak": 50.413,
+          "gpu_first": 50.413
+        },
+        {
+          "route": 10,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 51.323,
+          "gpu_peak": 57.843,
+          "gpu_first": 57.843
+        },
+        {
+          "route": 11,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 34.852,
+          "gpu_peak": 29.549,
+          "gpu_first": 19.207
+        },
+        {
+          "route": 12,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 50.153,
+          "gpu_peak": 50.905,
+          "gpu_first": 50.905
+        },
+        {
+          "route": 13,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 33.113,
+          "gpu_peak": 36.645,
+          "gpu_first": 36.645
+        },
+        {
+          "route": 14,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 33.472,
+          "gpu_peak": 40.038,
+          "gpu_first": 29.32
+        },
+        {
+          "route": 15,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 50.903,
+          "gpu_peak": 46.963,
+          "gpu_first": 46.963
+        },
+        {
+          "route": 16,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 51.645,
+          "gpu_peak": 58.971,
+          "gpu_first": 58.971
+        },
+        {
+          "route": 17,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 25.22,
+          "gpu_peak": 30.593,
+          "gpu_first": 17.873
+        },
+        {
+          "route": 18,
+          "label": "夜间驾驶舱",
+          "era": 1,
+          "change": true,
+          "peak": 70.507,
+          "gpu_peak": 55.905,
+          "gpu_first": 55.905
+        },
+        {
+          "route": 19,
+          "label": "沙地骑行",
+          "era": 0,
+          "change": true,
+          "peak": 32.854,
+          "gpu_peak": 42.687,
+          "gpu_first": 42.687
+        },
+        {
+          "route": 20,
+          "label": "运河马车",
+          "era": 0,
+          "change": false,
+          "peak": 33.884,
+          "gpu_peak": 41.032,
+          "gpu_first": 29.375
+        },
+        {
+          "route": 21,
+          "label": "店内环视",
+          "era": 1,
+          "change": true,
+          "peak": 33.088,
+          "gpu_peak": 43.332,
+          "gpu_first": 43.332
+        },
+        {
+          "route": 22,
+          "label": "吉萨近景",
+          "era": 0,
+          "change": true,
+          "peak": 66.966,
+          "gpu_peak": 61.026,
+          "gpu_first": 61.026
+        },
+        {
+          "route": 23,
+          "label": "夕照转桨",
+          "era": 0,
+          "change": false,
+          "peak": 21.407,
+          "gpu_peak": 23.501,
+          "gpu_first": 16.801
+        }
+      ],
+      "over50": [
+        {
+          "ms": 135.555,
+          "age": 0.1536,
+          "route": 1
+        },
+        {
+          "ms": 52.684,
+          "age": 0.0801,
+          "route": 3
+        },
+        {
+          "ms": 51.933,
+          "age": 0.0801,
+          "route": 4
+        },
+        {
+          "ms": 72.544,
+          "age": 0.0834,
+          "route": 6
+        },
+        {
+          "ms": 52.235,
+          "age": 0.0732,
+          "route": 9
+        },
+        {
+          "ms": 51.323,
+          "age": 0.0737,
+          "route": 10
+        },
+        {
+          "ms": 50.153,
+          "age": 0.0768,
+          "route": 12
+        },
+        {
+          "ms": 50.903,
+          "age": 0.0779,
+          "route": 15
+        },
+        {
+          "ms": 51.645,
+          "age": 0.0768,
+          "route": 16
+        },
+        {
+          "ms": 70.507,
+          "age": 0.0937,
+          "route": 18
+        },
+        {
+          "ms": 66.966,
+          "age": 0.0984,
+          "route": 22
+        }
+      ],
+      "memory": 6998.44
+    }
+  ]
+}

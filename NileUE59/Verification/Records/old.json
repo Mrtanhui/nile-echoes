@@ -1,0 +1,8971 @@
+{
+  "era": "old",
+  "name": "NileAncient",
+  "source": "river",
+  "revision": "1798201674489109943.1798133342606974853.1798133342732126696.1797697758000000000.1798185009560424979.1798204454678145539.1798264302874419695.1798264306097454261.1798264343927586994.1798264361222204634.1798264377949071463.1798264394235928681.1798264411862663796.1798264417536174882.1798264351501386129.1798264333272933647",
+  "instances": 3791,
+  "snapshot_instances": 3785,
+  "added": 6,
+  "chunks": [
+    {
+      "asset": "SM_Old_Lead_0000",
+      "group": "Lead",
+      "editable": -1,
+      "label": "西岸 · 08 · figure",
+      "pivot": [
+        36533.107,
+        22238.33,
+        116.506
+      ],
+      "vertices": 13740,
+      "triangles": 25192,
+      "instances": [
+        2789
+      ]
+    },
+    {
+      "asset": "SM_Old_Lead_0001",
+      "group": "Lead",
+      "editable": -1,
+      "label": "西岸 · 萨米尔 · 行走与表演",
+      "pivot": [
+        36199.637,
+        22452.348,
+        251.14
+      ],
+      "vertices": 46041,
+      "triangles": 58845,
+      "instances": [
+        2807
+      ]
+    },
+    {
+      "asset": "SM_Old_Lead_0002",
+      "group": "Lead",
+      "editable": -1,
+      "label": "西岸 · 09 · 1 · figure",
+      "pivot": [
+        35684.041,
+        24191.688,
+        257.789
+      ],
+      "vertices": 12532,
+      "triangles": 22824,
+      "instances": [
+        3020
+      ]
+    },
+    {
+      "asset": "SM_Old_Lead_0003",
+      "group": "Lead",
+      "editable": -1,
+      "label": "西岸 · 04 · 3 · figure",
+      "pivot": [
+        35734.92,
+        23987.24,
+        262.868
+      ],
+      "vertices": 52521,
+      "triangles": 100455,
+      "instances": [
+        3027
+      ]
+    },
+    {
+      "asset": "SM_Old_Lead_0004",
+      "group": "Lead",
+      "editable": -1,
+      "label": "西岸 · 04 · 3 · linen wrap · motion",
+      "pivot": [
+        35740.092,
+        23975.42,
+        250.33
+      ],
+      "vertices": 19787,
+      "triangles": 31368,
+      "instances": [
+        3032
+      ]
+    },
+    {
+      "asset": "SM_Old_Lead_0005",
+      "group": "Lead",
+      "editable": -1,
+      "label": "西岸 · 05 · 3 · figure",
+      "pivot": [
+        32831.105,
+        23577.334,
+        264.23
+      ],
+      "vertices": 13852,
+      "triangles": 25400,
+      "instances": [
+        3758
+      ]
+    },
+    {
+      "asset": "SM_Old_River_0006",
+      "group": "River",
+      "editable": -1,
+      "label": "Nile backwater  /  wind ripples",
+      "pivot": [
+        106000.0,
+        0.0,
+        -0.005
+      ],
+      "vertices": 91254,
+      "triangles": 176534,
+      "instances": [
+        792
+      ]
+    },
+    {
+      "asset": "SM_Old_Terrain_0007",
+      "group": "Terrain",
+      "editable": -1,
+      "label": "吉萨   /   石灰岩台地、采石谷与绿洲边界",
+      "pivot": [
+        -25856.969,
+        -46200.0,
+        7671.338
+      ],
+      "vertices": 185602,
+      "triangles": 362613,
+      "instances": [
+        0
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1267",
+      "group": "Adjust",
+      "editable": 1267,
+      "label": "WA • Rushes and papyrus 02",
+      "pivot": [
+        36004.305,
+        22875.474,
+        73.206
+      ],
+      "vertices": 4695,
+      "triangles": 3260,
+      "instances": [
+        1147
+      ]
+    },
+    {
+      "asset": "SM_Old_Blender_0009",
+      "group": "Blender",
+      "editable": -1,
+      "label": "渡口 | 双股绑缆 1",
+      "pivot": [
+        36081.527,
+        22060.001,
+        198.181
+      ],
+      "vertices": 9216,
+      "triangles": 3072,
+      "instances": [
+        3785
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0010",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32636.79,
+        23798.402,
+        432.179
+      ],
+      "vertices": 72726,
+      "triangles": 60871,
+      "instances": [
+        1658,
+        1651,
+        454,
+        1024,
+        442,
+        456,
+        525,
+        444,
+        459,
+        999,
+        473,
+        478,
+        457,
+        614,
+        613,
+        605,
+        612
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0011",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        35826.262,
+        23689.212,
+        194.6
+      ],
+      "vertices": 69562,
+      "triangles": 48234,
+      "instances": [
+        1002,
+        1146,
+        980,
+        2646,
+        2647,
+        1141,
+        2803,
+        2802,
+        1003,
+        1686,
+        2463,
+        1029,
+        1667,
+        1690,
+        1653,
+        3242,
+        1009
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0012",
+      "group": "Facades",
+      "editable": -1,
+      "label": "WA • Stall 01 • stitched flax and split wood",
+      "pivot": [
+        35620.422,
+        24226.685,
+        347.441
+      ],
+      "vertices": 10400,
+      "triangles": 10738,
+      "instances": [
+        979
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0013",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37059.715,
+        23820.073,
+        349.309
+      ],
+      "vertices": 54811,
+      "triangles": 38575,
+      "instances": [
+        78,
+        1275,
+        1403,
+        1151,
+        1150,
+        882,
+        1272,
+        1273,
+        1274,
+        883,
+        1321,
+        1405,
+        1318,
+        1319,
+        1320,
+        885,
+        1398,
+        1407,
+        1395,
+        1396,
+        1397,
+        886
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0014",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36064.838,
+        23836.487,
+        442.346
+      ],
+      "vertices": 78964,
+      "triangles": 59025,
+      "instances": [
+        890,
+        2640,
+        2641
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0015",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32637.07,
+        23526.453,
+        291.695
+      ],
+      "vertices": 18950,
+      "triangles": 19217,
+      "instances": [
+        3761,
+        3762,
+        3764,
+        3759,
+        3760,
+        3763,
+        3261,
+        3258,
+        3256,
+        3257
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0016",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36524.574,
+        22239.189,
+        134.119
+      ],
+      "vertices": 5651,
+      "triangles": 5947,
+      "instances": [
+        2792,
+        2790,
+        2791
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0017",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        35656.967,
+        23771.776,
+        263.436
+      ],
+      "vertices": 46633,
+      "triangles": 58906,
+      "instances": [
+        3035,
+        3030,
+        3029,
+        3028,
+        3031,
+        3036,
+        3022,
+        3021,
+        3033,
+        3034,
+        3026,
+        3023,
+        3025,
+        3024,
+        3296,
+        3298,
+        3294,
+        3291
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0018",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "VA_boat_body",
+      "pivot": [
+        35941.771,
+        22346.467,
+        32.409
+      ],
+      "vertices": 199646,
+      "triangles": 199148,
+      "instances": [
+        2801
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0019",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "WA • Bound papyrus • fishing basket and oars",
+      "pivot": [
+        36511.982,
+        22241.589,
+        38.147
+      ],
+      "vertices": 57710,
+      "triangles": 65656,
+      "instances": [
+        2788
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0020",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        35941.918,
+        22408.667,
+        55.108
+      ],
+      "vertices": 15152,
+      "triangles": 14110,
+      "instances": [
+        2799,
+        2800
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0021",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36774.299,
+        24758.1,
+        166.5
+      ],
+      "vertices": 13838,
+      "triangles": 23298,
+      "instances": [
+        863,
+        1152,
+        1153,
+        1316,
+        1393,
+        850,
+        864,
+        854,
+        1400
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1263",
+      "group": "Adjust",
+      "editable": 1263,
+      "label": "WA • Rushes and papyrus 00",
+      "pivot": [
+        37176.266,
+        22976.401,
+        82.841
+      ],
+      "vertices": 15086,
+      "triangles": 10320,
+      "instances": [
+        1143
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1269",
+      "group": "Adjust",
+      "editable": 1269,
+      "label": "WA • Rushes and papyrus 03",
+      "pivot": [
+        37559.092,
+        22990.428,
+        74.487
+      ],
+      "vertices": 3527,
+      "triangles": 2400,
+      "instances": [
+        1149
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1412",
+      "group": "Adjust",
+      "editable": 1412,
+      "label": "AR32 · Stalk mallet",
+      "pivot": [
+        36321.068,
+        24870.729,
+        239.958
+      ],
+      "vertices": 217,
+      "triangles": 230,
+      "instances": [
+        1290
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1420",
+      "group": "Adjust",
+      "editable": 1420,
+      "label": "AR32 · Wetting saucer",
+      "pivot": [
+        36346.295,
+        24782.564,
+        239.375
+      ],
+      "vertices": 555,
+      "triangles": 642,
+      "instances": [
+        1298
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1426",
+      "group": "Adjust",
+      "editable": 1426,
+      "label": "AR32 · Cut lengths 01",
+      "pivot": [
+        36037.414,
+        24813.868,
+        226.121
+      ],
+      "vertices": 1760,
+      "triangles": 2584,
+      "instances": [
+        1304
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1427",
+      "group": "Adjust",
+      "editable": 1427,
+      "label": "AR32 · Cut lengths 02",
+      "pivot": [
+        36037.51,
+        24814.852,
+        231.557
+      ],
+      "vertices": 1746,
+      "triangles": 2564,
+      "instances": [
+        1305
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1428",
+      "group": "Adjust",
+      "editable": 1428,
+      "label": "AR32 · Cut lengths 03",
+      "pivot": [
+        36036.406,
+        24812.932,
+        237.315
+      ],
+      "vertices": 1533,
+      "triangles": 2136,
+      "instances": [
+        1306
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1429",
+      "group": "Adjust",
+      "editable": 1429,
+      "label": "AR32 · Cut lengths 04",
+      "pivot": [
+        36037.748,
+        24816.924,
+        242.336
+      ],
+      "vertices": 1116,
+      "triangles": 1552,
+      "instances": [
+        1307
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1430",
+      "group": "Adjust",
+      "editable": 1430,
+      "label": "AR32 · Unbleached 01",
+      "pivot": [
+        36033.854,
+        24743.514,
+        225.865
+      ],
+      "vertices": 1557,
+      "triangles": 2172,
+      "instances": [
+        1308
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1431",
+      "group": "Adjust",
+      "editable": 1431,
+      "label": "AR32 · Unbleached 02",
+      "pivot": [
+        36034.518,
+        24743.489,
+        230.891
+      ],
+      "vertices": 1122,
+      "triangles": 1566,
+      "instances": [
+        1309
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1432",
+      "group": "Adjust",
+      "editable": 1432,
+      "label": "AR32 · Unbleached 03",
+      "pivot": [
+        36034.387,
+        24743.123,
+        235.086
+      ],
+      "vertices": 1084,
+      "triangles": 1496,
+      "instances": [
+        1310
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1435",
+      "group": "Adjust",
+      "editable": 1435,
+      "label": "AR32 · Rough bolt",
+      "pivot": [
+        36033.086,
+        24886.806,
+        231.233
+      ],
+      "vertices": 1798,
+      "triangles": 2456,
+      "instances": [
+        1313
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1436",
+      "group": "Adjust",
+      "editable": 1436,
+      "label": "AR32 · Fine bolt",
+      "pivot": [
+        36037.275,
+        24863.976,
+        229.46
+      ],
+      "vertices": 1362,
+      "triangles": 1676,
+      "instances": [
+        1314
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1481",
+      "group": "Adjust",
+      "editable": 1481,
+      "label": "AR31 · Large measure",
+      "pivot": [
+        36605.201,
+        24815.601,
+        232.348
+      ],
+      "vertices": 4504,
+      "triangles": 5006,
+      "instances": [
+        1359
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1482",
+      "group": "Adjust",
+      "editable": 1482,
+      "label": "AR31 · Small measure",
+      "pivot": [
+        36623.5,
+        24778.102,
+        230.165
+      ],
+      "vertices": 2258,
+      "triangles": 2486,
+      "instances": [
+        1360
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2264",
+      "group": "Adjust",
+      "editable": 2264,
+      "label": "屋顶旌旗 06",
+      "pivot": [
+        35885.949,
+        24699.95,
+        784.559
+      ],
+      "vertices": 363,
+      "triangles": 290,
+      "instances": [
+        1674
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2271",
+      "group": "Adjust",
+      "editable": 2271,
+      "label": "堤边绿丛 04",
+      "pivot": [
+        34349.842,
+        23353.895,
+        208.582
+      ],
+      "vertices": 571,
+      "triangles": 462,
+      "instances": [
+        1681
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2272",
+      "group": "Adjust",
+      "editable": 2272,
+      "label": "堤边绿丛 05",
+      "pivot": [
+        36990.441,
+        23342.296,
+        210.515
+      ],
+      "vertices": 569,
+      "triangles": 462,
+      "instances": [
+        1682
+      ]
+    },
+    {
+      "asset": "SM_Old_Blender_0040",
+      "group": "Blender",
+      "editable": -1,
+      "label": "浅滩 | 开花的纸莎草 1",
+      "pivot": [
+        35083.426,
+        22822.108,
+        102.389
+      ],
+      "vertices": 5850,
+      "triangles": 1950,
+      "instances": [
+        3787
+      ]
+    },
+    {
+      "asset": "SM_Old_Blender_0041",
+      "group": "Blender",
+      "editable": -1,
+      "label": "浅滩 | 开花的纸莎草 2",
+      "pivot": [
+        37308.514,
+        22828.47,
+        119.29
+      ],
+      "vertices": 5850,
+      "triangles": 1950,
+      "instances": [
+        3788
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0042",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33037.851,
+        23733.656,
+        249.972
+      ],
+      "vertices": 56847,
+      "triangles": 60486,
+      "instances": [
+        512,
+        606,
+        615,
+        575,
+        610,
+        611,
+        1007,
+        609
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0043",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32629.171,
+        23832.723,
+        337.489
+      ],
+      "vertices": 45915,
+      "triangles": 58964,
+      "instances": [
+        608,
+        781,
+        509,
+        485,
+        607,
+        573
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0044",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33086.197,
+        23859.921,
+        322.649
+      ],
+      "vertices": 47516,
+      "triangles": 57945,
+      "instances": [
+        572,
+        541,
+        1039,
+        657
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0045",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32607.27,
+        23599.153,
+        202.718
+      ],
+      "vertices": 37877,
+      "triangles": 39044,
+      "instances": [
+        658,
+        998,
+        574,
+        655,
+        534,
+        546,
+        1994
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0046",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32362.064,
+        23713.964,
+        228.872
+      ],
+      "vertices": 35889,
+      "triangles": 57332,
+      "instances": [
+        656,
+        649,
+        505,
+        646,
+        549,
+        641,
+        633,
+        644
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0047",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32344.521,
+        23722.285,
+        232.993
+      ],
+      "vertices": 33764,
+      "triangles": 54986,
+      "instances": [
+        636,
+        651,
+        638,
+        542,
+        628,
+        631,
+        639,
+        630,
+        643,
+        625,
+        652
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0048",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32539.101,
+        23828.988,
+        227.999
+      ],
+      "vertices": 42675,
+      "triangles": 56099,
+      "instances": [
+        624,
+        523,
+        626,
+        635,
+        483,
+        627,
+        647,
+        634,
+        659
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0049",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32967.994,
+        23710.381,
+        220.527
+      ],
+      "vertices": 27342,
+      "triangles": 44084,
+      "instances": [
+        629,
+        632,
+        640,
+        648,
+        642,
+        637,
+        650,
+        645,
+        462,
+        1000
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0050",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32335.994,
+        23847.895,
+        228.535
+      ],
+      "vertices": 45672,
+      "triangles": 55538,
+      "instances": [
+        772,
+        497,
+        685,
+        682,
+        623,
+        622
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0051",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32317.584,
+        24102.083,
+        234.439
+      ],
+      "vertices": 38566,
+      "triangles": 59963,
+      "instances": [
+        771,
+        522,
+        677,
+        687,
+        680,
+        669,
+        674,
+        672,
+        664,
+        666,
+        679,
+        667
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0052",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33575.638,
+        23683.517,
+        249.972
+      ],
+      "vertices": 36603,
+      "triangles": 56098,
+      "instances": [
+        661,
+        688,
+        660,
+        671,
+        1008,
+        662,
+        675,
+        663,
+        665
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0053",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32240.861,
+        23675.541,
+        190.306
+      ],
+      "vertices": 30157,
+      "triangles": 49013,
+      "instances": [
+        670,
+        501,
+        684,
+        683,
+        668,
+        676,
+        678,
+        673,
+        681,
+        686
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0054",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33549.566,
+        24115.584,
+        353.44
+      ],
+      "vertices": 62537,
+      "triangles": 58764,
+      "instances": [
+        690,
+        621,
+        616,
+        579,
+        653,
+        480,
+        520,
+        513,
+        577,
+        576,
+        1016,
+        775,
+        620,
+        619,
+        689,
+        476,
+        1670,
+        1769,
+        552,
+        1760
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0055",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33595.38,
+        24475.894,
+        387.795
+      ],
+      "vertices": 72914,
+      "triangles": 60764,
+      "instances": [
+        618,
+        617,
+        578,
+        1723,
+        654,
+        1001,
+        1037,
+        997,
+        494,
+        1038,
+        493,
+        1652,
+        466,
+        1129,
+        1709,
+        1768,
+        1762,
+        1759,
+        1107,
+        1125,
+        1712,
+        1722,
+        1105,
+        1106,
+        1767
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0056",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36200.127,
+        24246.996,
+        321.207
+      ],
+      "vertices": 64917,
+      "triangles": 40613,
+      "instances": [
+        1124,
+        1592,
+        1594,
+        2464,
+        1123
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0057",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        35787.516,
+        24817.372,
+        336.291
+      ],
+      "vertices": 52497,
+      "triangles": 53454,
+      "instances": [
+        1154,
+        1593,
+        1312,
+        1404,
+        1300,
+        1301,
+        1299,
+        1303
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0058",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36580.168,
+        24007.192,
+        191.639
+      ],
+      "vertices": 70140,
+      "triangles": 60486,
+      "instances": [
+        1041,
+        1302,
+        2471,
+        3249,
+        1028,
+        1311,
+        1142,
+        1606,
+        1604,
+        3248,
+        2490,
+        1294,
+        1292,
+        1291,
+        1295,
+        1293,
+        1296,
+        1297,
+        1287,
+        1288
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0059",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36638.389,
+        24226.145,
+        295.725
+      ],
+      "vertices": 55681,
+      "triangles": 60536,
+      "instances": [
+        1279,
+        1280,
+        1281,
+        1284,
+        1282,
+        1283,
+        1278,
+        1285,
+        1286,
+        2494,
+        1289,
+        1277,
+        1276,
+        1317,
+        1605,
+        1315,
+        1392,
+        1389,
+        1391,
+        1390,
+        1388,
+        1386,
+        1387,
+        1687
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0060",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37072.678,
+        23920.337,
+        170.781
+      ],
+      "vertices": 64374,
+      "triangles": 58610,
+      "instances": [
+        1654,
+        1371,
+        1369,
+        1370,
+        1363,
+        1364,
+        1997,
+        1362,
+        1148,
+        1406,
+        1358,
+        1374,
+        1372,
+        1373,
+        1361,
+        1377,
+        1375,
+        1376,
+        1366,
+        2493,
+        1367,
+        1365,
+        1004,
+        1368,
+        1380,
+        1381,
+        1378,
+        1382,
+        1379,
+        1383,
+        1384,
+        1385,
+        1603,
+        1601,
+        3222,
+        1332,
+        1354,
+        2469,
+        1333,
+        1334,
+        1335,
+        1352,
+        1339
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0061",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31933.361,
+        23351.183,
+        213.086
+      ],
+      "vertices": 7235,
+      "triangles": 9191,
+      "instances": [
+        535,
+        447,
+        528,
+        776,
+        548,
+        516,
+        468
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0062",
+      "group": "Details",
+      "editable": -1,
+      "label": "Ochre pebbles and loose husks",
+      "pivot": [
+        31801.951,
+        23742.909,
+        178.357
+      ],
+      "vertices": 275919,
+      "triangles": 122580,
+      "instances": [
+        440
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0063",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31758.848,
+        23820.865,
+        343.117
+      ],
+      "vertices": 65345,
+      "triangles": 60174,
+      "instances": [
+        533,
+        558,
+        496,
+        725,
+        726,
+        532,
+        464,
+        724,
+        472,
+        777,
+        539,
+        727,
+        691,
+        722,
+        723,
+        583,
+        581,
+        580,
+        718,
+        710
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0064",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31730.882,
+        23832.441,
+        299.98
+      ],
+      "vertices": 41421,
+      "triangles": 58358,
+      "instances": [
+        715,
+        720,
+        702,
+        707,
+        477,
+        705,
+        712,
+        713,
+        699,
+        697,
+        538,
+        700,
+        694,
+        721,
+        693,
+        695,
+        696,
+        704,
+        708,
+        717,
+        701,
+        503,
+        709,
+        698,
+        716,
+        703,
+        706,
+        711,
+        714,
+        719,
+        527,
+        582
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0065",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31208.611,
+        23542.524,
+        344.859
+      ],
+      "vertices": 49394,
+      "triangles": 60362,
+      "instances": [
+        692,
+        996,
+        452,
+        531,
+        540,
+        555,
+        1025,
+        530,
+        510,
+        728,
+        469,
+        584,
+        585,
+        791,
+        786,
+        475,
+        778,
+        556,
+        536,
+        448,
+        785,
+        784,
+        441,
+        537,
+        770,
+        783,
+        524,
+        550,
+        489,
+        782,
+        1006,
+        526,
+        495,
+        543
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0066",
+      "group": "Facades",
+      "editable": -1,
+      "label": "WA • House 13 · loam and palm beams",
+      "pivot": [
+        36174.359,
+        25046.67,
+        497.744
+      ],
+      "vertices": 11977,
+      "triangles": 7831,
+      "instances": [
+        884
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0067",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33361.047,
+        23930.003,
+        374.443
+      ],
+      "vertices": 31311,
+      "triangles": 20212,
+      "instances": [
+        793,
+        978,
+        77,
+        881,
+        880,
+        879
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0068",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32771.32,
+        23746.055,
+        472.209
+      ],
+      "vertices": 79604,
+      "triangles": 58880,
+      "instances": [
+        1993,
+        571,
+        2637
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0069",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33527.656,
+        23914.578,
+        524.256
+      ],
+      "vertices": 102881,
+      "triangles": 60745,
+      "instances": [
+        889,
+        2639,
+        559,
+        888,
+        1977
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0070",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        34003.73,
+        24165.049,
+        248.637
+      ],
+      "vertices": 27998,
+      "triangles": 17790,
+      "instances": [
+        2638,
+        1696,
+        1995,
+        1708,
+        1750,
+        1758,
+        1844
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0071",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37220.99,
+        24108.003,
+        467.175
+      ],
+      "vertices": 86368,
+      "triangles": 53813,
+      "instances": [
+        891,
+        1996,
+        2642,
+        892,
+        1692,
+        1981,
+        2643,
+        1727,
+        1983
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0072",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31613.474,
+        24164.311,
+        511.712
+      ],
+      "vertices": 73659,
+      "triangles": 43881,
+      "instances": [
+        561,
+        1992,
+        560,
+        1842
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0073",
+      "group": "Residents",
+      "editable": -1,
+      "label": "西岸 · 03 · figure",
+      "pivot": [
+        32411.257,
+        23457.498,
+        258.895
+      ],
+      "vertices": 52441,
+      "triangles": 100284,
+      "instances": [
+        3255
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0074",
+      "group": "Residents",
+      "editable": -1,
+      "label": "西岸 · 03 · linen wrap · motion",
+      "pivot": [
+        32411.039,
+        23439.201,
+        247.475
+      ],
+      "vertices": 20251,
+      "triangles": 31368,
+      "instances": [
+        3259
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0075",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33709.891,
+        23558.41,
+        302.446
+      ],
+      "vertices": 55519,
+      "triangles": 47706,
+      "instances": [
+        3260,
+        3050,
+        2827,
+        2823,
+        2821,
+        2822,
+        3048
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0076",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33689.447,
+        23575.677,
+        284.973
+      ],
+      "vertices": 56838,
+      "triangles": 56836,
+      "instances": [
+        2824,
+        2829,
+        3046,
+        2825,
+        3051,
+        3047
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0077",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32356.552,
+        23691.786,
+        263.682
+      ],
+      "vertices": 34052,
+      "triangles": 43562,
+      "instances": [
+        2826,
+        2820
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0078",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33708.019,
+        23684.501,
+        256.747
+      ],
+      "vertices": 20209,
+      "triangles": 36604,
+      "instances": [
+        3042,
+        3043,
+        3044,
+        3045,
+        2814,
+        2828
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0079",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33706.66,
+        23695.955,
+        260.119
+      ],
+      "vertices": 42073,
+      "triangles": 54072,
+      "instances": [
+        2808,
+        2813,
+        2815,
+        2816,
+        3049,
+        2818,
+        2819
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0080",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33085.299,
+        23747.483,
+        257.324
+      ],
+      "vertices": 39630,
+      "triangles": 60681,
+      "instances": [
+        2812,
+        2809,
+        2810,
+        2811,
+        2817,
+        3039,
+        3038,
+        3041,
+        3037,
+        3040,
+        3019,
+        3011,
+        3014,
+        3012,
+        3013,
+        3015,
+        3017
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0081",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32942.26,
+        24068.409,
+        258.386
+      ],
+      "vertices": 31715,
+      "triangles": 39160,
+      "instances": [
+        3016,
+        3018,
+        3005,
+        3006,
+        3010,
+        3009,
+        3007,
+        3008,
+        3004,
+        2845,
+        2843,
+        2840,
+        2844,
+        2847,
+        2839,
+        2841,
+        2842
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0082",
+      "group": "Residents",
+      "editable": -1,
+      "label": "西岸 · 04 · 2 · figure",
+      "pivot": [
+        32101.847,
+        24023.404,
+        254.475
+      ],
+      "vertices": 18738,
+      "triangles": 35167,
+      "instances": [
+        2838
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0083",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32166.963,
+        24172.647,
+        269.731
+      ],
+      "vertices": 45375,
+      "triangles": 60966,
+      "instances": [
+        2830,
+        2835,
+        2834,
+        2837
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0084",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33569.347,
+        24554.498,
+        259.339
+      ],
+      "vertices": 42053,
+      "triangles": 55511,
+      "instances": [
+        2832,
+        2831,
+        2833,
+        2836,
+        3107,
+        2846,
+        3104,
+        3103,
+        3105,
+        3106,
+        3108,
+        3102,
+        3002,
+        3001,
+        3000,
+        3003,
+        3318,
+        3322,
+        3321,
+        3323,
+        3324,
+        3320,
+        3319,
+        3342,
+        3339
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0085",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33003.258,
+        25021.494,
+        340.514
+      ],
+      "vertices": 50959,
+      "triangles": 38867,
+      "instances": [
+        3341,
+        3340,
+        3344
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0086",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33868.486,
+        25223.724,
+        264.642
+      ],
+      "vertices": 28703,
+      "triangles": 46624,
+      "instances": [
+        3335,
+        3337,
+        3336,
+        3338,
+        3343,
+        3314,
+        3313,
+        3316,
+        3317,
+        3312,
+        3315
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0087",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        35945.842,
+        24039.621,
+        266.083
+      ],
+      "vertices": 37537,
+      "triangles": 56870,
+      "instances": [
+        3295,
+        3292,
+        3293,
+        3297,
+        3237,
+        3239,
+        3238,
+        3240,
+        3241,
+        3069,
+        3072,
+        3063,
+        3068
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0088",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36545.902,
+        24269.358,
+        267.411
+      ],
+      "vertices": 51743,
+      "triangles": 54989,
+      "instances": [
+        3070,
+        3071,
+        3074,
+        3067,
+        3065,
+        3064,
+        3066,
+        3073,
+        3243,
+        3245,
+        3244,
+        3246,
+        3247,
+        3078,
+        3077,
+        3076,
+        3075,
+        3080,
+        3079,
+        3220
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0089",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31080.372,
+        23934.921,
+        261.568
+      ],
+      "vertices": 49505,
+      "triangles": 60714,
+      "instances": [
+        2861,
+        2857,
+        2856,
+        2859,
+        2855,
+        2862,
+        2858,
+        2860,
+        2848,
+        2851,
+        2852,
+        2854,
+        2849,
+        2850,
+        2853,
+        2872,
+        2869,
+        2873,
+        2870,
+        2871,
+        2874,
+        2876,
+        2875,
+        2878,
+        2880,
+        2877,
+        2879,
+        2865,
+        2864,
+        2866,
+        2863,
+        2868,
+        2867,
+        2886,
+        2884,
+        2881,
+        2885,
+        2882,
+        2883,
+        3054,
+        3053,
+        3052,
+        3055,
+        3057,
+        3058,
+        3062,
+        3061,
+        3059,
+        3060,
+        3056,
+        2939,
+        2935,
+        2934,
+        2915
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0090",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33425.0,
+        24758.1,
+        172.432
+      ],
+      "vertices": 14407,
+      "triangles": 24420,
+      "instances": [
+        862,
+        846,
+        842
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1445",
+      "group": "Adjust",
+      "editable": 1445,
+      "label": "AR31 · Blank working roll",
+      "pivot": [
+        36754.105,
+        24977.222,
+        225.138
+      ],
+      "vertices": 2192,
+      "triangles": 2924,
+      "instances": [
+        1323
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1446",
+      "group": "Adjust",
+      "editable": 1446,
+      "label": "AR31 · Shell with pigments",
+      "pivot": [
+        36801.182,
+        24977.219,
+        223.637
+      ],
+      "vertices": 1943,
+      "triangles": 2968,
+      "instances": [
+        1324
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2265",
+      "group": "Adjust",
+      "editable": 2265,
+      "label": "屋顶旌旗 07",
+      "pivot": [
+        37214.051,
+        24699.95,
+        632.025
+      ],
+      "vertices": 363,
+      "triangles": 290,
+      "instances": [
+        1675
+      ]
+    },
+    {
+      "asset": "SM_Old_Blender_0094",
+      "group": "Blender",
+      "editable": -1,
+      "label": "渡口 | 双股绑缆 2",
+      "pivot": [
+        34284.826,
+        22309.399,
+        216.711
+      ],
+      "vertices": 9216,
+      "triangles": 3072,
+      "instances": [
+        3786
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0095",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33917.348,
+        25549.147,
+        288.925
+      ],
+      "vertices": 4904,
+      "triangles": 4114,
+      "instances": [
+        1084,
+        1014,
+        1845,
+        1083
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0096",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32494.883,
+        26510.488,
+        384.251
+      ],
+      "vertices": 86696,
+      "triangles": 57765,
+      "instances": [
+        1137,
+        1843,
+        1119,
+        1052,
+        1098,
+        1099,
+        1127,
+        1721,
+        1822,
+        1015,
+        1707,
+        1698,
+        1027,
+        1136,
+        1013,
+        1135,
+        1120,
+        1108,
+        1821,
+        1819,
+        1757,
+        1706,
+        1720,
+        1112,
+        1111,
+        1110,
+        1109,
+        1030,
+        1104,
+        1023,
+        1705,
+        1719,
+        1018,
+        942,
+        2474,
+        2496,
+        1613
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0097",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37034.146,
+        24455.881,
+        391.224
+      ],
+      "vertices": 69778,
+      "triangles": 60390,
+      "instances": [
+        1602,
+        1336,
+        1338,
+        1353,
+        1337,
+        1340,
+        1351,
+        1343,
+        1322,
+        1350,
+        1326,
+        1325,
+        1342,
+        1341,
+        1348,
+        1347,
+        1349,
+        1829,
+        1327,
+        1330,
+        1329,
+        1346,
+        1344,
+        1345,
+        1331,
+        1328,
+        2470,
+        1356,
+        1357,
+        1355,
+        1394,
+        1738,
+        1659,
+        1087,
+        1849,
+        1671,
+        1729
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0098",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37885.154,
+        24909.297,
+        312.759
+      ],
+      "vertices": 50302,
+      "triangles": 34180,
+      "instances": [
+        1737,
+        1689,
+        1748,
+        1663,
+        1982,
+        1747,
+        1850,
+        2466,
+        3229,
+        3228,
+        1408,
+        1401,
+        1597,
+        1595,
+        1851,
+        1088
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0099",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36621.533,
+        27058.475,
+        384.913
+      ],
+      "vertices": 80630,
+      "triangles": 58768,
+      "instances": [
+        1847,
+        1085,
+        1846,
+        1086,
+        1017,
+        1848,
+        1139,
+        1131,
+        989,
+        1101,
+        1823,
+        1061,
+        1736,
+        1735,
+        1824,
+        2504,
+        1645,
+        1728,
+        1745,
+        2488,
+        1643,
+        1897,
+        1898,
+        1646,
+        1091,
+        2489,
+        1644,
+        1733,
+        1744,
+        1074,
+        1640,
+        1743,
+        1642,
+        1899
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0100",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        38711.611,
+        24013.822,
+        188.239
+      ],
+      "vertices": 69844,
+      "triangles": 59581,
+      "instances": [
+        1662,
+        1655,
+        1144,
+        1399,
+        2465,
+        1665,
+        1691,
+        1596,
+        2491
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0101",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30996.511,
+        23800.233,
+        253.274
+      ],
+      "vertices": 61985,
+      "triangles": 58957,
+      "instances": [
+        547,
+        479,
+        1117,
+        1026,
+        773,
+        490,
+        554,
+        995,
+        458,
+        529,
+        553,
+        1113,
+        491,
+        1130,
+        545,
+        1049,
+        449,
+        736,
+        737,
+        544,
+        557,
+        1118,
+        735,
+        551,
+        487,
+        787,
+        514,
+        1114,
+        453,
+        1116,
+        1115,
+        779,
+        734,
+        729
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0102",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30567.245,
+        24157.784,
+        253.587
+      ],
+      "vertices": 52473,
+      "triangles": 55605,
+      "instances": [
+        733,
+        589,
+        492,
+        443,
+        587,
+        586,
+        732,
+        731,
+        471,
+        519,
+        445,
+        481,
+        730,
+        588,
+        515,
+        1650,
+        446,
+        460,
+        1991,
+        484,
+        517,
+        745,
+        746,
+        744,
+        488,
+        1047,
+        738,
+        592,
+        742,
+        743,
+        591,
+        590,
+        1633,
+        499
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0103",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30522.518,
+        27162.709,
+        369.109
+      ],
+      "vertices": 78649,
+      "triangles": 56782,
+      "instances": [
+        1012,
+        1134,
+        1031,
+        1126,
+        987,
+        1100,
+        1057,
+        1818,
+        1011,
+        1102,
+        1817,
+        988,
+        1839,
+        1060,
+        1891,
+        1870,
+        1890,
+        1626,
+        1623,
+        2479,
+        2480,
+        1021,
+        1610,
+        2472
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0104",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33519.324,
+        27154.124,
+        524.696
+      ],
+      "vertices": 49782,
+      "triangles": 37353,
+      "instances": [
+        1092,
+        1053,
+        1093,
+        936,
+        935,
+        1402,
+        940,
+        937,
+        924,
+        939,
+        920,
+        923,
+        921,
+        922,
+        1097,
+        1096,
+        957,
+        1070,
+        956
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0105",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36816.602,
+        27193.096,
+        491.356
+      ],
+      "vertices": 34823,
+      "triangles": 24889,
+      "instances": [
+        1095,
+        927,
+        925,
+        926,
+        928,
+        1075,
+        960,
+        961,
+        1079
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0106",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30414.436,
+        23816.631,
+        325.468
+      ],
+      "vertices": 33221,
+      "triangles": 21112,
+      "instances": [
+        794,
+        76,
+        878,
+        1050,
+        795,
+        877,
+        1048,
+        796,
+        75,
+        797,
+        875,
+        1416,
+        1032
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0107",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33810.848,
+        27210.757,
+        539.045
+      ],
+      "vertices": 62970,
+      "triangles": 41230,
+      "instances": [
+        1805,
+        1820,
+        903,
+        1695,
+        1718,
+        1704,
+        1756,
+        1894,
+        1858,
+        1871,
+        1765,
+        897
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0108",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36446.596,
+        27168.756,
+        570.743
+      ],
+      "vertices": 94399,
+      "triangles": 58620,
+      "instances": [
+        1806,
+        904,
+        1984,
+        1746,
+        905,
+        1726,
+        1807,
+        1734,
+        1859,
+        1725,
+        906,
+        898,
+        1860
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0109",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33093.963,
+        21291.078,
+        145.956
+      ],
+      "vertices": 14705,
+      "triangles": 20320,
+      "instances": [
+        2712,
+        2711,
+        2710,
+        2713,
+        2725,
+        2718,
+        2721,
+        2720,
+        2719,
+        2726,
+        2722,
+        2723,
+        2724,
+        2717,
+        2715,
+        2716,
+        2714
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0110",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33836.465,
+        26296.443,
+        269.446
+      ],
+      "vertices": 50475,
+      "triangles": 58761,
+      "instances": [
+        3702,
+        3700,
+        3697,
+        3701,
+        3698,
+        3699,
+        3661,
+        3664,
+        3655,
+        3660,
+        3662,
+        3663,
+        3666,
+        3659,
+        3657,
+        3656,
+        3665,
+        3658,
+        3400,
+        3398,
+        3399,
+        3401,
+        3396,
+        3397,
+        3395,
+        3527,
+        3528,
+        3529,
+        3530,
+        3531,
+        2653,
+        3384,
+        3385,
+        3387,
+        3383,
+        3386,
+        3681,
+        3679,
+        3680,
+        3685,
+        3683,
+        3682,
+        3678
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0111",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37409.777,
+        24062.575,
+        262.225
+      ],
+      "vertices": 39753,
+      "triangles": 59645,
+      "instances": [
+        3213,
+        3216,
+        3215,
+        3214,
+        3217,
+        3218,
+        3219,
+        3221,
+        2648,
+        2649,
+        3273,
+        3274,
+        3276,
+        3277
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0112",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37775.096,
+        24522.765,
+        277.966
+      ],
+      "vertices": 35877,
+      "triangles": 39210,
+      "instances": [
+        3272,
+        3275,
+        3101,
+        3093,
+        3096,
+        3094,
+        3095,
+        3098,
+        3099,
+        3097,
+        3100,
+        2651,
+        2655,
+        3224,
+        3225,
+        3226,
+        3227,
+        3223
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0113",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36803.531,
+        26823.37,
+        267.225
+      ],
+      "vertices": 52904,
+      "triangles": 57363,
+      "instances": [
+        3525,
+        3523,
+        3520,
+        3524,
+        3522,
+        3521,
+        3526,
+        3405,
+        3402,
+        3406,
+        3403,
+        3404,
+        3130,
+        3129,
+        3128,
+        3132,
+        3127,
+        3131,
+        3512,
+        3508,
+        3507,
+        3510,
+        3506,
+        3513,
+        3509,
+        3511,
+        3138,
+        3135,
+        3134,
+        3139,
+        3137,
+        3133,
+        3136,
+        3713,
+        3712,
+        3711,
+        3714,
+        3715,
+        3716,
+        3122,
+        3123,
+        3125,
+        3121,
+        3124,
+        3126,
+        3271,
+        3155,
+        3152,
+        3154,
+        3153,
+        3157,
+        3150,
+        3149,
+        3151,
+        3148,
+        3156,
+        3168,
+        3161,
+        3159,
+        3160
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0114",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33101.174,
+        21293.72,
+        346.07
+      ],
+      "vertices": 25464,
+      "triangles": 21918,
+      "instances": [
+        2708,
+        2709
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0115",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30768.499,
+        25462.899,
+        168.573
+      ],
+      "vertices": 6403,
+      "triangles": 11810,
+      "instances": [
+        1051,
+        838
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1265",
+      "group": "Adjust",
+      "editable": 1265,
+      "label": "WA • Rushes and papyrus 01",
+      "pivot": [
+        38995.506,
+        23007.892,
+        93.524
+      ],
+      "vertices": 8723,
+      "triangles": 6020,
+      "instances": [
+        1145
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2263",
+      "group": "Adjust",
+      "editable": 2263,
+      "label": "屋顶旌旗 03",
+      "pivot": [
+        29853.851,
+        24699.938,
+        669.707
+      ],
+      "vertices": 393,
+      "triangles": 300,
+      "instances": [
+        1673
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2266",
+      "group": "Adjust",
+      "editable": 2266,
+      "label": "屋顶旌旗 08",
+      "pivot": [
+        38436.451,
+        24699.958,
+        643.02
+      ],
+      "vertices": 351,
+      "triangles": 286,
+      "instances": [
+        1676
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2273",
+      "group": "Adjust",
+      "editable": 2273,
+      "label": "堤边绿丛 06",
+      "pivot": [
+        38572.934,
+        23312.727,
+        202.795
+      ],
+      "vertices": 569,
+      "triangles": 462,
+      "instances": [
+        1683
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2709",
+      "group": "Adjust",
+      "editable": 2709,
+      "label": "水泽 · 香蒲与蓝睡莲 04",
+      "pivot": [
+        30488.898,
+        22914.6,
+        94.947
+      ],
+      "vertices": 3123,
+      "triangles": 1861,
+      "instances": [
+        1990
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0121",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39676.312,
+        24134.85,
+        253.753
+      ],
+      "vertices": 66164,
+      "triangles": 55244,
+      "instances": [
+        1043,
+        1261,
+        1233,
+        1410,
+        1229,
+        1270,
+        1231,
+        1230,
+        1232,
+        1223,
+        1269,
+        1224,
+        1228,
+        1227,
+        1226,
+        1853,
+        1235,
+        1234,
+        1660,
+        2467,
+        1271,
+        3236,
+        1218,
+        1207,
+        1206,
+        1600,
+        2468,
+        1598,
+        1219,
+        1209,
+        1208,
+        1599,
+        1238,
+        1237,
+        1220,
+        1210,
+        1211,
+        1199,
+        1198,
+        1260,
+        1241,
+        1242,
+        1239,
+        1240,
+        1259,
+        1266,
+        1246,
+        1245,
+        1213,
+        1212,
+        1236,
+        1243,
+        1244,
+        1267,
+        1258,
+        1215,
+        1214,
+        1221,
+        2492,
+        1247,
+        1248,
+        1222,
+        1216,
+        1217,
+        1255,
+        1254,
+        1256,
+        1257,
+        1252,
+        1253,
+        1250,
+        1251,
+        1268,
+        1854,
+        1791,
+        1656,
+        2001,
+        1790,
+        1672,
+        1789
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0122",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29977.67,
+        24418.038,
+        344.435
+      ],
+      "vertices": 70182,
+      "triangles": 59157,
+      "instances": [
+        2483,
+        2501,
+        741,
+        740,
+        450,
+        739,
+        508,
+        1634,
+        2482,
+        1631,
+        994,
+        463,
+        780,
+        455,
+        511,
+        474,
+        470,
+        1632,
+        486,
+        1046,
+        1649,
+        756,
+        755,
+        521,
+        465,
+        482,
+        753,
+        754,
+        461,
+        502,
+        1841,
+        518,
+        774,
+        752,
+        504,
+        498,
+        596,
+        747,
+        757,
+        594,
+        506,
+        593,
+        467,
+        507,
+        451,
+        758,
+        1005,
+        751,
+        750,
+        500,
+        595,
+        749,
+        748,
+        993,
+        1840
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0123",
+      "group": "Facades",
+      "editable": -1,
+      "label": "临街改造 995 · WA • House 06 · loam and palm beams",
+      "pivot": [
+        30366.523,
+        25078.915,
+        455.937
+      ],
+      "vertices": 17245,
+      "triangles": 12907,
+      "instances": [
+        876
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0124",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29884.943,
+        27154.521,
+        448.803
+      ],
+      "vertices": 35219,
+      "triangles": 25403,
+      "instances": [
+        1094,
+        1058,
+        934,
+        918,
+        919,
+        932,
+        933,
+        952,
+        916,
+        1066,
+        951,
+        948
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0125",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "Date palm   /  fronds 3",
+      "pivot": [
+        38072.248,
+        24497.588,
+        571.535
+      ],
+      "vertices": 33700,
+      "triangles": 20053,
+      "instances": [
+        893
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0126",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39720.736,
+        24128.918,
+        409.766
+      ],
+      "vertices": 36210,
+      "triangles": 23091,
+      "instances": [
+        1998,
+        2644,
+        1978,
+        1852,
+        1999,
+        894,
+        2000,
+        2645,
+        1802,
+        1779,
+        1800
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0127",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29757.738,
+        23887.433,
+        512.142
+      ],
+      "vertices": 56631,
+      "triangles": 31704,
+      "instances": [
+        563,
+        2636,
+        562,
+        565,
+        564,
+        2635,
+        567
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0128",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30767.876,
+        27343.622,
+        539.341
+      ],
+      "vertices": 52756,
+      "triangles": 31407,
+      "instances": [
+        902,
+        901,
+        1892,
+        896,
+        1857
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0129",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33435.365,
+        27607.096,
+        257.452
+      ],
+      "vertices": 41889,
+      "triangles": 48712,
+      "instances": [
+        3684,
+        3686,
+        3670,
+        3669,
+        3668,
+        3667,
+        3672,
+        3671,
+        3145,
+        3143,
+        3147,
+        3140,
+        3144,
+        3141,
+        3142,
+        3146,
+        3263,
+        3332,
+        3330,
+        3331,
+        3329,
+        3334,
+        3326,
+        3327,
+        3328,
+        3325,
+        3333,
+        3585,
+        3582,
+        3586,
+        3588,
+        3583,
+        3584,
+        3587,
+        3424,
+        3421,
+        3425,
+        3422,
+        3423,
+        3623,
+        3625,
+        3620,
+        3624,
+        3622,
+        3621,
+        2650,
+        3266
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0130",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39476.854,
+        24317.93,
+        267.847
+      ],
+      "vertices": 48713,
+      "triangles": 60001,
+      "instances": [
+        3086,
+        3084,
+        3081,
+        3085,
+        3082,
+        3083,
+        3087,
+        3284,
+        3281,
+        3279,
+        3280,
+        3278,
+        3285,
+        3282,
+        3283,
+        3757,
+        3753,
+        3754,
+        3755,
+        3756,
+        3089,
+        3090,
+        3092,
+        3088,
+        3091,
+        3230,
+        3233,
+        3231,
+        3232,
+        3234,
+        3235,
+        3747,
+        3750,
+        3746,
+        3741,
+        3748,
+        3749,
+        3752
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0131",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30108.743,
+        20789.108,
+        188.835
+      ],
+      "vertices": 15254,
+      "triangles": 20663,
+      "instances": [
+        2670,
+        2667,
+        2669,
+        2668,
+        2682,
+        2681,
+        2680,
+        2683,
+        2678,
+        2671,
+        2674,
+        2673,
+        2672,
+        2675,
+        2676,
+        2677,
+        2679,
+        2698
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0132",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30324.959,
+        24209.9,
+        277.533
+      ],
+      "vertices": 53505,
+      "triangles": 60953,
+      "instances": [
+        2937,
+        2933,
+        2912,
+        2936,
+        2940,
+        2916,
+        2913,
+        2914,
+        2938,
+        2898,
+        2900,
+        2899,
+        2902,
+        2901,
+        2903,
+        2887,
+        2890,
+        2891,
+        2924,
+        2888,
+        2889,
+        2922,
+        2919,
+        2920,
+        2918,
+        2917,
+        2926,
+        2921,
+        2923,
+        2892,
+        2925,
+        3268,
+        3778,
+        3782,
+        3776,
+        3777,
+        3784,
+        3779,
+        3780,
+        3781,
+        3775,
+        3783,
+        2895,
+        2894,
+        2896,
+        2893,
+        2897
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0133",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30235.676,
+        26867.091,
+        269.235
+      ],
+      "vertices": 55966,
+      "triangles": 60824,
+      "instances": [
+        3550,
+        3552,
+        3551,
+        3553,
+        3555,
+        3554,
+        3728,
+        3729,
+        3724,
+        3725,
+        3726,
+        3727,
+        2654,
+        3558,
+        3557,
+        3556,
+        3559,
+        3560,
+        3561,
+        3580,
+        3572,
+        3581,
+        3577,
+        3578,
+        3575,
+        3573,
+        3574,
+        3576,
+        3579,
+        3541,
+        3540,
+        3539,
+        3547,
+        3542,
+        3548,
+        3549,
+        3546,
+        3545,
+        3543,
+        3538,
+        3412,
+        3409,
+        3408,
+        3413
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0134",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "舟 17  /  弯曲船壳、索具与舵桨",
+      "pivot": [
+        38990.467,
+        20530.929,
+        75.779
+      ],
+      "vertices": 657,
+      "triangles": 394,
+      "instances": [
+        2769
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0135",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31550.378,
+        20811.784,
+        782.856
+      ],
+      "vertices": 4064,
+      "triangles": 2648,
+      "instances": [
+        2666,
+        2665
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0136",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33425.0,
+        27864.923,
+        271.674
+      ],
+      "vertices": 5651,
+      "triangles": 7910,
+      "instances": [
+        941,
+        847,
+        938,
+        843,
+        1072,
+        848,
+        844
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0137",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36967.0,
+        27840.429,
+        166.956
+      ],
+      "vertices": 2825,
+      "triangles": 4934,
+      "instances": [
+        1062,
+        851,
+        855,
+        1076,
+        852,
+        856
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0138",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39343.598,
+        24758.1,
+        169.033
+      ],
+      "vertices": 2408,
+      "triangles": 4208,
+      "instances": [
+        865,
+        1197,
+        866,
+        858
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1320",
+      "group": "Adjust",
+      "editable": 1320,
+      "label": "AR30 · Bedja 01",
+      "pivot": [
+        39127.051,
+        24989.331,
+        218.998
+      ],
+      "vertices": 685,
+      "triangles": 966,
+      "instances": [
+        1200
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1321",
+      "group": "Adjust",
+      "editable": 1321,
+      "label": "AR30 · Bedja 02",
+      "pivot": [
+        39169.195,
+        24990.734,
+        217.773
+      ],
+      "vertices": 682,
+      "triangles": 962,
+      "instances": [
+        1201
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1322",
+      "group": "Adjust",
+      "editable": 1322,
+      "label": "AR30 · Bedja 03",
+      "pivot": [
+        39205.059,
+        24987.282,
+        219.83
+      ],
+      "vertices": 732,
+      "triangles": 1046,
+      "instances": [
+        1202
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1323",
+      "group": "Adjust",
+      "editable": 1323,
+      "label": "AR30 · Bedja 04",
+      "pivot": [
+        39244.275,
+        24987.573,
+        218.48
+      ],
+      "vertices": 682,
+      "triangles": 962,
+      "instances": [
+        1203
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1324",
+      "group": "Adjust",
+      "editable": 1324,
+      "label": "AR30 · Bedja 05",
+      "pivot": [
+        39285.465,
+        24985.861,
+        219.359
+      ],
+      "vertices": 726,
+      "triangles": 1022,
+      "instances": [
+        1204
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1325",
+      "group": "Adjust",
+      "editable": 1325,
+      "label": "AR30 · Bedja 06",
+      "pivot": [
+        39312.854,
+        24989.163,
+        210.688
+      ],
+      "vertices": 584,
+      "triangles": 794,
+      "instances": [
+        1205
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1345",
+      "group": "Adjust",
+      "editable": 1345,
+      "label": "AR30 · Half raised jar",
+      "pivot": [
+        39087.889,
+        24789.246,
+        249.433
+      ],
+      "vertices": 2762,
+      "triangles": 3418,
+      "instances": [
+        1225
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1369",
+      "group": "Adjust",
+      "editable": 1369,
+      "label": "AR30 · Small saucer",
+      "pivot": [
+        39379.016,
+        24721.341,
+        247.442
+      ],
+      "vertices": 260,
+      "triangles": 276,
+      "instances": [
+        1249
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1384",
+      "group": "Adjust",
+      "editable": 1384,
+      "label": "AR30 · Trial sherd 01",
+      "pivot": [
+        39077.357,
+        24599.8,
+        181.935
+      ],
+      "vertices": 47,
+      "triangles": 34,
+      "instances": [
+        1262
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1385",
+      "group": "Adjust",
+      "editable": 1385,
+      "label": "AR30 · Trial sherd 02",
+      "pivot": [
+        39086.648,
+        24602.155,
+        181.906
+      ],
+      "vertices": 54,
+      "triangles": 40,
+      "instances": [
+        1263
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1386",
+      "group": "Adjust",
+      "editable": 1386,
+      "label": "AR30 · Trial sherd 03",
+      "pivot": [
+        39097.086,
+        24602.366,
+        181.931
+      ],
+      "vertices": 46,
+      "triangles": 32,
+      "instances": [
+        1264
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1387",
+      "group": "Adjust",
+      "editable": 1387,
+      "label": "AR30 · Trial sherd 04",
+      "pivot": [
+        39107.941,
+        24605.136,
+        181.933
+      ],
+      "vertices": 57,
+      "triangles": 40,
+      "instances": [
+        1265
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2270",
+      "group": "Adjust",
+      "editable": 2270,
+      "label": "堤边绿丛 03",
+      "pivot": [
+        29441.44,
+        23361.553,
+        205.883
+      ],
+      "vertices": 568,
+      "triangles": 462,
+      "instances": [
+        1680
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2274",
+      "group": "Adjust",
+      "editable": 2274,
+      "label": "堤边绿丛 07",
+      "pivot": [
+        39616.943,
+        23354.336,
+        208.969
+      ],
+      "vertices": 571,
+      "triangles": 462,
+      "instances": [
+        1684
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2708",
+      "group": "Adjust",
+      "editable": 2708,
+      "label": "水泽 · 香蒲与蓝睡莲 03",
+      "pivot": [
+        29326.45,
+        22879.175,
+        120.778
+      ],
+      "vertices": 7625,
+      "triangles": 4480,
+      "instances": [
+        1989
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0154",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32063.532,
+        27966.59,
+        383.162
+      ],
+      "vertices": 76430,
+      "triangles": 51433,
+      "instances": [
+        2473,
+        1611,
+        1614,
+        1896,
+        1766,
+        1612,
+        1138,
+        1895,
+        1090,
+        1020,
+        1893,
+        1089,
+        1121,
+        1717,
+        1103,
+        1019,
+        1703,
+        1071,
+        1716,
+        1755,
+        1069,
+        1122,
+        1624,
+        1702,
+        1073,
+        1751,
+        1754,
+        2499
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0155",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39471.004,
+        26679.889,
+        308.95
+      ],
+      "vertices": 79957,
+      "triangles": 60958,
+      "instances": [
+        1628,
+        1630,
+        1627,
+        2481,
+        2500,
+        1629,
+        1825,
+        1063,
+        1788,
+        2497,
+        1617,
+        1901,
+        2476,
+        1618,
+        2475,
+        1615,
+        1616,
+        1786,
+        1785,
+        1799
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0156",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29056.396,
+        24456.981,
+        340.045
+      ],
+      "vertices": 7783,
+      "triangles": 6422,
+      "instances": [
+        1661,
+        600,
+        759,
+        760,
+        597,
+        598,
+        1044,
+        599
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0157",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39402.986,
+        24954.172,
+        369.486
+      ],
+      "vertices": 3483,
+      "triangles": 1992,
+      "instances": [
+        1196,
+        1409,
+        1193,
+        1194,
+        1195,
+        887
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0158",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        40425.527,
+        27060.471,
+        340.229
+      ],
+      "vertices": 26925,
+      "triangles": 20296,
+      "instances": [
+        1808,
+        1787,
+        1861,
+        1778,
+        1784,
+        1827,
+        1904,
+        1877,
+        1879
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0159",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36556.309,
+        27855.209,
+        268.17
+      ],
+      "vertices": 52837,
+      "triangles": 59863,
+      "instances": [
+        3158,
+        3162,
+        3163,
+        3165,
+        3166,
+        3164,
+        3167,
+        3607,
+        3600,
+        3598,
+        3599,
+        3608,
+        3601,
+        3605,
+        3604,
+        3597,
+        3602,
+        3603,
+        3606,
+        2657,
+        3641,
+        3636,
+        3634,
+        3635,
+        3633,
+        3642,
+        3638,
+        3639
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0160",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        40771.211,
+        24482.9,
+        263.084
+      ],
+      "vertices": 51363,
+      "triangles": 57473,
+      "instances": [
+        3745,
+        3743,
+        3742,
+        3744,
+        3751,
+        3288,
+        3287,
+        3290,
+        3286,
+        3289,
+        3356,
+        3354,
+        3355,
+        3360,
+        3362,
+        3357,
+        3358,
+        3359,
+        3353,
+        3361,
+        2652,
+        3740,
+        3733,
+        3731,
+        3732,
+        3734,
+        3738,
+        3737,
+        3730,
+        3735,
+        3739,
+        3736,
+        3265
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0161",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39856.012,
+        26831.727,
+        255.688
+      ],
+      "vertices": 49601,
+      "triangles": 60644,
+      "instances": [
+        3516,
+        3515,
+        3518,
+        3514,
+        3517,
+        3519,
+        3267,
+        3115,
+        3118,
+        3114,
+        3109,
+        3116,
+        3117,
+        3120,
+        3113,
+        3111,
+        3110,
+        3112,
+        3119,
+        3170,
+        3171,
+        3173,
+        3169,
+        3174,
+        3172,
+        3264,
+        3534,
+        3533,
+        3536,
+        3532,
+        3537,
+        3535,
+        3614,
+        3618,
+        3617,
+        3615,
+        3616,
+        3619,
+        3429,
+        3426,
+        3430,
+        3427,
+        3428,
+        3594,
+        3596,
+        3592,
+        3589,
+        3593,
+        3590,
+        3591,
+        3595,
+        3439,
+        3431,
+        3437
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0162",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27704.715,
+        24067.715,
+        271.999
+      ],
+      "vertices": 55137,
+      "triangles": 60999,
+      "instances": [
+        2910,
+        2906,
+        2905,
+        2908,
+        2904,
+        2911,
+        2907,
+        2909,
+        2987,
+        2984,
+        2985,
+        2986,
+        2959,
+        2958,
+        2957,
+        2956,
+        2961,
+        2960,
+        3197,
+        3200,
+        3191,
+        3196,
+        3198,
+        3199,
+        3202,
+        3195,
+        3193,
+        3192,
+        3194,
+        3201,
+        3180,
+        3177,
+        3176,
+        3181,
+        3179,
+        3178,
+        3175,
+        2998,
+        2995,
+        2999,
+        2996,
+        2997,
+        3185,
+        3189,
+        3183,
+        3184,
+        3186,
+        3187,
+        3188,
+        3182
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0163",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29233.952,
+        23757.065,
+        269.337
+      ],
+      "vertices": 48532,
+      "triangles": 54254,
+      "instances": [
+        2953,
+        2952,
+        2930,
+        2932,
+        2948,
+        2955,
+        2951,
+        2927,
+        2954,
+        2931,
+        2928,
+        2929,
+        2974,
+        2973,
+        2944,
+        2943,
+        2942,
+        2941,
+        2946,
+        2945,
+        2976,
+        2950,
+        2947,
+        2969,
+        2971,
+        2970,
+        2972,
+        2949,
+        2975,
+        3768,
+        3772,
+        3766,
+        3767,
+        3774,
+        3769,
+        3770,
+        3771
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0164",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        28886.646,
+        24025.138,
+        267.158
+      ],
+      "vertices": 12117,
+      "triangles": 16408,
+      "instances": [
+        3765,
+        3773,
+        2962,
+        2965,
+        2966,
+        2968,
+        2963,
+        2964,
+        2967,
+        2992,
+        2993,
+        2991,
+        2994,
+        2988,
+        2989,
+        2990
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0165",
+      "group": "Streets",
+      "editable": -1,
+      "label": "Worn sand  /  sculpted footprints",
+      "pivot": [
+        29450.0,
+        23951.0,
+        179.767
+      ],
+      "vertices": 153460,
+      "triangles": 300468,
+      "instances": [
+        439
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0166",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        28997.499,
+        25462.899,
+        168.645
+      ],
+      "vertices": 607,
+      "triangles": 932,
+      "instances": [
+        1045,
+        834
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0167",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29883.0,
+        27842.287,
+        166.743
+      ],
+      "vertices": 2075,
+      "triangles": 3320,
+      "instances": [
+        1059,
+        839,
+        835,
+        840,
+        1067,
+        836
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2269",
+      "group": "Adjust",
+      "editable": 2269,
+      "label": "堤边绿丛 02",
+      "pivot": [
+        28397.839,
+        23324.402,
+        197.009
+      ],
+      "vertices": 569,
+      "triangles": 462,
+      "instances": [
+        1679
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2275",
+      "group": "Adjust",
+      "editable": 2275,
+      "label": "堤边绿丛 08",
+      "pivot": [
+        40799.287,
+        23326.101,
+        208.954
+      ],
+      "vertices": 563,
+      "triangles": 462,
+      "instances": [
+        1685
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2706",
+      "group": "Adjust",
+      "editable": 2706,
+      "label": "水泽 · 香蒲与蓝睡莲 02",
+      "pivot": [
+        28088.574,
+        22925.466,
+        86.235
+      ],
+      "vertices": 4842,
+      "triangles": 2823,
+      "instances": [
+        1987
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2707",
+      "group": "Adjust",
+      "editable": 2707,
+      "label": "埃及白鹭 · 02",
+      "pivot": [
+        28134.197,
+        22829.977,
+        51.802
+      ],
+      "vertices": 2414,
+      "triangles": 2436,
+      "instances": [
+        1988
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0172",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33773.098,
+        29851.572,
+        390.18
+      ],
+      "vertices": 31715,
+      "triangles": 22746,
+      "instances": [
+        1711,
+        1715,
+        1701,
+        1764,
+        1710,
+        1753,
+        1714,
+        1697,
+        1962,
+        1761,
+        1961,
+        1752,
+        1763,
+        1960,
+        1933,
+        1932,
+        1699,
+        1931,
+        1929
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0173",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36652.059,
+        29891.877,
+        302.294
+      ],
+      "vertices": 27041,
+      "triangles": 19322,
+      "instances": [
+        1731,
+        1964,
+        1965,
+        1730,
+        1966,
+        1967,
+        1968,
+        1969,
+        1934,
+        1935,
+        1937,
+        1938,
+        1939
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0174",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36706.543,
+        28540.659,
+        385.523
+      ],
+      "vertices": 31789,
+      "triangles": 21934,
+      "instances": [
+        1639,
+        2486,
+        2487,
+        2503,
+        1641,
+        1872,
+        1077,
+        1732,
+        1739,
+        1078,
+        1742
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0175",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        38544.949,
+        17881.088,
+        -153.014
+      ],
+      "vertices": 28689,
+      "triangles": 9563,
+      "instances": [
+        2806,
+        2805
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0176",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        40911.242,
+        24638.167,
+        379.423
+      ],
+      "vertices": 71750,
+      "triangles": 59142,
+      "instances": [
+        1666,
+        1793,
+        1801,
+        1622,
+        1619,
+        2477,
+        2478,
+        1620,
+        2498,
+        1621
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0177",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        28414.677,
+        21887.421,
+        128.398
+      ],
+      "vertices": 879,
+      "triangles": 886,
+      "instances": [
+        789,
+        790,
+        788
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0178",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27219.342,
+        24430.603,
+        382.524
+      ],
+      "vertices": 56925,
+      "triangles": 39806,
+      "instances": [
+        992,
+        1033,
+        769,
+        768,
+        421,
+        767,
+        604,
+        765,
+        766,
+        761,
+        602,
+        601,
+        764,
+        763,
+        603,
+        762,
+        1648,
+        1976,
+        1776,
+        991,
+        1657,
+        1036,
+        1133,
+        1835,
+        1669,
+        1834,
+        1647,
+        982,
+        983,
+        986,
+        1128,
+        981,
+        990,
+        1832,
+        1828
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0179",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27244.061,
+        26957.608,
+        388.106
+      ],
+      "vertices": 58027,
+      "triangles": 41322,
+      "instances": [
+        1082,
+        1010,
+        1809,
+        1772,
+        1775,
+        1140,
+        1837,
+        1771,
+        1774,
+        1081,
+        1054,
+        1636,
+        1889,
+        1635,
+        2484,
+        1638,
+        2485,
+        1637,
+        2502,
+        1888,
+        1814,
+        1881,
+        1887,
+        1867,
+        1056,
+        1064,
+        1813,
+        1880,
+        1886,
+        1812,
+        1866
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0180",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30574.611,
+        29801.246,
+        299.335
+      ],
+      "vertices": 34367,
+      "triangles": 27706,
+      "instances": [
+        1625,
+        1958,
+        1957,
+        1956,
+        1954,
+        1953,
+        1928,
+        1952,
+        1927,
+        1926,
+        1925
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0181",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33537.243,
+        30056.325,
+        446.082
+      ],
+      "vertices": 9925,
+      "triangles": 5488,
+      "instances": [
+        954,
+        955,
+        970,
+        969
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0182",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36947.299,
+        30093.496,
+        478.735
+      ],
+      "vertices": 8732,
+      "triangles": 4750,
+      "instances": [
+        958,
+        959,
+        962,
+        972,
+        971,
+        973
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0183",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39017.432,
+        26920.875,
+        349.778
+      ],
+      "vertices": 7416,
+      "triangles": 4284,
+      "instances": [
+        929,
+        930
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0184",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27225.501,
+        23822.474,
+        347.081
+      ],
+      "vertices": 38254,
+      "triangles": 25101,
+      "instances": [
+        74,
+        976,
+        874,
+        1415,
+        72,
+        1414,
+        873,
+        71,
+        977,
+        872,
+        1413,
+        70,
+        871,
+        975,
+        73
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0185",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27230.643,
+        27456.309,
+        488.743
+      ],
+      "vertices": 10302,
+      "triangles": 6157,
+      "instances": [
+        931,
+        917,
+        1055,
+        914,
+        915,
+        947,
+        913
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0186",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33848.107,
+        30106.953,
+        710.976
+      ],
+      "vertices": 22786,
+      "triangles": 16047,
+      "instances": [
+        1694,
+        1749,
+        1700,
+        1959,
+        1911,
+        1910,
+        1930,
+        909,
+        1713,
+        1693,
+        200
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0187",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        38325.354,
+        27975.311,
+        275.814
+      ],
+      "vertices": 4898,
+      "triangles": 3970,
+      "instances": [
+        1900,
+        1873
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0188",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27495.948,
+        24304.01,
+        576.244
+      ],
+      "vertices": 15127,
+      "triangles": 8659,
+      "instances": [
+        1770,
+        566,
+        1836,
+        568,
+        569,
+        1833
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0189",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27647.757,
+        27125.617,
+        579.319
+      ],
+      "vertices": 55917,
+      "triangles": 35478,
+      "instances": [
+        900,
+        1838,
+        1816,
+        899,
+        1815,
+        1773,
+        907,
+        1868,
+        895,
+        1804,
+        1856,
+        1885
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0190",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33718.718,
+        29797.932,
+        286.379
+      ],
+      "vertices": 57081,
+      "triangles": 56135,
+      "instances": [
+        3708,
+        3710,
+        3706,
+        3703,
+        3707,
+        3704,
+        3705,
+        3709,
+        3675,
+        3674,
+        3677,
+        3673,
+        3676,
+        3643,
+        3644,
+        3645,
+        3647,
+        3648,
+        3646,
+        3690,
+        3688,
+        3689,
+        3694,
+        3696,
+        3691,
+        3692,
+        3693,
+        3687,
+        3695,
+        3452,
+        3451,
+        3454,
+        3450,
+        3453,
+        3455,
+        3448,
+        3444,
+        3443,
+        3442,
+        3445,
+        3446,
+        3447
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0191",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36605.885,
+        28241.642,
+        256.114
+      ],
+      "vertices": 7383,
+      "triangles": 8920,
+      "instances": [
+        3637,
+        3640,
+        3270
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0192",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        28290.185,
+        21820.491,
+        166.417
+      ],
+      "vertices": 22308,
+      "triangles": 31313,
+      "instances": [
+        2695,
+        2696,
+        2697,
+        2706,
+        2702,
+        2701,
+        2700,
+        2699,
+        2703,
+        2704,
+        2705,
+        2707,
+        2694,
+        2686,
+        2689,
+        2687,
+        2688,
+        2690,
+        2692,
+        2691,
+        2693
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0193",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27474.745,
+        26783.053,
+        270.848
+      ],
+      "vertices": 44486,
+      "triangles": 51502,
+      "instances": [
+        3544,
+        3381,
+        3376,
+        3374,
+        3375,
+        3373,
+        3382,
+        3378,
+        3379,
+        3377,
+        3380,
+        3502,
+        3501,
+        3504,
+        3500,
+        3503,
+        3505,
+        2656,
+        3269,
+        3371,
+        3363,
+        3366,
+        3365,
+        3364,
+        3372,
+        3367,
+        3369,
+        3368,
+        3370
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0194",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30286.304,
+        27774.232,
+        257.627
+      ],
+      "vertices": 13008,
+      "triangles": 15301,
+      "instances": [
+        3411,
+        3410,
+        3407,
+        3631,
+        3629,
+        3630,
+        3626,
+        3627,
+        3628,
+        3632,
+        3262,
+        3609,
+        3610,
+        3611,
+        3612,
+        3613
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0195",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        28302.547,
+        21832.049,
+        434.991
+      ],
+      "vertices": 7429,
+      "triangles": 5701,
+      "instances": [
+        2685,
+        2684
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0196",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39623.5,
+        27897.399,
+        169.487
+      ],
+      "vertices": 792,
+      "triangles": 1336,
+      "instances": [
+        859,
+        860
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2267",
+      "group": "Adjust",
+      "editable": 2267,
+      "label": "屋顶旌旗 10",
+      "pivot": [
+        41283.949,
+        24699.942,
+        717.405
+      ],
+      "vertices": 381,
+      "triangles": 296,
+      "instances": [
+        1677
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2268",
+      "group": "Adjust",
+      "editable": 2268,
+      "label": "堤边绿丛 01",
+      "pivot": [
+        26910.043,
+        23347.747,
+        211.889
+      ],
+      "vertices": 578,
+      "triangles": 462,
+      "instances": [
+        1678
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2705",
+      "group": "Adjust",
+      "editable": 2705,
+      "label": "水泽 · 香蒲与蓝睡莲 01",
+      "pivot": [
+        26922.869,
+        22927.269,
+        92.897
+      ],
+      "vertices": 4745,
+      "triangles": 2794,
+      "instances": [
+        1986
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0200",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39568.891,
+        29777.042,
+        381.778
+      ],
+      "vertices": 21003,
+      "triangles": 14750,
+      "instances": [
+        1970,
+        1783,
+        1971,
+        1972,
+        1780,
+        1781,
+        1795,
+        1794,
+        1941,
+        1974,
+        1942
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0201",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        40014.309,
+        27127.51,
+        385.561
+      ],
+      "vertices": 14613,
+      "triangles": 10018,
+      "instances": [
+        1792,
+        1874,
+        1902,
+        1875,
+        1080,
+        1798,
+        1826,
+        1876,
+        1797,
+        1796,
+        1903,
+        1878
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0202",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        41920.154,
+        24371.194,
+        292.1
+      ],
+      "vertices": 21075,
+      "triangles": 15992,
+      "instances": [
+        1664,
+        1979,
+        1668,
+        1980
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0203",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29769.07,
+        27984.971,
+        308.7
+      ],
+      "vertices": 14636,
+      "triangles": 9214,
+      "instances": [
+        1607,
+        2495,
+        1609,
+        1065,
+        1068,
+        1608,
+        1869
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0204",
+      "group": "Facades",
+      "editable": -1,
+      "label": "WA • House 62 · loam and palm beams",
+      "pivot": [
+        39311.457,
+        28968.957,
+        438.17
+      ],
+      "vertices": 1312,
+      "triangles": 661,
+      "instances": [
+        963
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0205",
+      "group": "Facades",
+      "editable": -1,
+      "label": "舷梯   /   Finger quay 425",
+      "pivot": [
+        42499.982,
+        22740.129,
+        39.856
+      ],
+      "vertices": 3508,
+      "triangles": 2513,
+      "instances": [
+        79
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0206",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30833.443,
+        30038.02,
+        459.928
+      ],
+      "vertices": 29111,
+      "triangles": 21741,
+      "instances": [
+        953,
+        950,
+        949,
+        968
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0207",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36845.947,
+        29966.384,
+        619.02
+      ],
+      "vertices": 23577,
+      "triangles": 15410,
+      "instances": [
+        1741,
+        1724,
+        1963,
+        1740,
+        1912,
+        1913,
+        910,
+        1936
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0208",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        42335.268,
+        22860.699,
+        68.619
+      ],
+      "vertices": 7846,
+      "triangles": 4538,
+      "instances": [
+        2002,
+        2003
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0209",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37037.799,
+        30091.621,
+        266.727
+      ],
+      "vertices": 29098,
+      "triangles": 36175,
+      "instances": [
+        3649,
+        3653,
+        3654,
+        3650,
+        3651,
+        3652,
+        2658,
+        3494,
+        3492,
+        3491,
+        3490,
+        3495,
+        3487,
+        3488,
+        3489,
+        3486,
+        3493,
+        3722,
+        3719,
+        3718,
+        3723,
+        3721,
+        3720,
+        3717,
+        2659,
+        3461,
+        3458,
+        3457,
+        3462,
+        3460,
+        3456,
+        3459,
+        3468
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0210",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        42079.795,
+        24432.633,
+        240.48
+      ],
+      "vertices": 4456,
+      "triangles": 4610,
+      "instances": [
+        3299,
+        3300,
+        3301,
+        3303,
+        3304,
+        3302
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0211",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        26364.782,
+        23941.728,
+        276.547
+      ],
+      "vertices": 41059,
+      "triangles": 45113,
+      "instances": [
+        3190,
+        3310,
+        3311,
+        3308,
+        3309,
+        3306,
+        3307,
+        3305,
+        2982,
+        2981,
+        2977,
+        2979,
+        2978,
+        2980,
+        2983,
+        3206,
+        3204,
+        3205,
+        3210,
+        3212,
+        3207,
+        3208,
+        3209,
+        3203,
+        3211
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0212",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31982.112,
+        29861.817,
+        262.022
+      ],
+      "vertices": 3195,
+      "triangles": 4012,
+      "instances": [
+        3485,
+        3483,
+        3480,
+        3484,
+        3481,
+        3482
+      ]
+    },
+    {
+      "asset": "SM_Old_Riverbanks_0213",
+      "group": "Riverbanks",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        26187.316,
+        23397.175,
+        970.462
+      ],
+      "vertices": 634,
+      "triangles": 602,
+      "instances": [
+        431,
+        429
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0214",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "舟 16  /  弯曲船壳、索具与舵桨",
+      "pivot": [
+        26600.015,
+        22530.445,
+        54.519
+      ],
+      "vertices": 657,
+      "triangles": 394,
+      "instances": [
+        2768
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0215",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33425.0,
+        30331.899,
+        189.37
+      ],
+      "vertices": 784,
+      "triangles": 1320,
+      "instances": [
+        849,
+        845
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0216",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        36967.0,
+        30331.899,
+        189.401
+      ],
+      "vertices": 775,
+      "triangles": 1302,
+      "instances": [
+        853,
+        857
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0217",
+      "group": "Streets",
+      "editable": -1,
+      "label": "WA • Alley soil 1.0",
+      "pivot": [
+        27226.5,
+        25462.899,
+        172.517
+      ],
+      "vertices": 314,
+      "triangles": 504,
+      "instances": [
+        830
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_1104",
+      "group": "Adjust",
+      "editable": 1104,
+      "label": "WA • Kneading paddle on the rim",
+      "pivot": [
+        25638.656,
+        24683.837,
+        238.853
+      ],
+      "vertices": 258,
+      "triangles": 192,
+      "instances": [
+        985
+      ]
+    },
+    {
+      "asset": "SM_Old_Adjust_2704",
+      "group": "Adjust",
+      "editable": 2704,
+      "label": "水泽 · 香蒲与蓝睡莲 00",
+      "pivot": [
+        26229.34,
+        22878.952,
+        32.036
+      ],
+      "vertices": 3759,
+      "triangles": 2188,
+      "instances": [
+        1985
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0220",
+      "group": "Details",
+      "editable": -1,
+      "label": "城墙街 · 提篮 270",
+      "pivot": [
+        28620.92,
+        29686.855,
+        218.365
+      ],
+      "vertices": 3096,
+      "triangles": 2962,
+      "instances": [
+        1951
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0221",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        28001.883,
+        28958.578,
+        471.763
+      ],
+      "vertices": 4373,
+      "triangles": 2362,
+      "instances": [
+        946,
+        945
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0222",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39554.154,
+        29872.861,
+        343.267
+      ],
+      "vertices": 10938,
+      "triangles": 8074,
+      "instances": [
+        1782,
+        1777,
+        1973,
+        1940
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0223",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        30759.778,
+        30207.096,
+        574.577
+      ],
+      "vertices": 14656,
+      "triangles": 9579,
+      "instances": [
+        1955,
+        911,
+        1909,
+        1908
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0224",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32462.543,
+        30729.067,
+        289.96
+      ],
+      "vertices": 5015,
+      "triangles": 8758,
+      "instances": [
+        3441,
+        3449
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0225",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        39496.168,
+        29822.308,
+        259.563
+      ],
+      "vertices": 9455,
+      "triangles": 11055,
+      "instances": [
+        3499,
+        3496,
+        3497,
+        3498,
+        3351,
+        3347,
+        3346,
+        3349,
+        3345,
+        3352,
+        3348,
+        3350,
+        3465,
+        3464,
+        3469,
+        3467,
+        3466,
+        3463
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0226",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        41407.213,
+        27883.242,
+        258.214
+      ],
+      "vertices": 37824,
+      "triangles": 36871,
+      "instances": [
+        3436,
+        3440,
+        3435,
+        3432,
+        3433,
+        3434,
+        3438,
+        3566,
+        3568,
+        3567,
+        3571,
+        3562,
+        3569,
+        3570,
+        3564,
+        3563,
+        3565
+      ]
+    },
+    {
+      "asset": "SM_Old_Riverbanks_0227",
+      "group": "Riverbanks",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        26063.415,
+        21983.063,
+        1553.6
+      ],
+      "vertices": 950,
+      "triangles": 903,
+      "instances": [
+        430,
+        426,
+        424
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0228",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27226.5,
+        27897.399,
+        169.145
+      ],
+      "vertices": 794,
+      "triangles": 1340,
+      "instances": [
+        831,
+        832
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0229",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        29883.0,
+        30331.899,
+        189.488
+      ],
+      "vertices": 754,
+      "triangles": 1260,
+      "instances": [
+        841,
+        837
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0230",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        24058.595,
+        27576.258,
+        209.45
+      ],
+      "vertices": 66510,
+      "triangles": 50025,
+      "instances": [
+        2574,
+        1831,
+        1949,
+        1811,
+        1132,
+        1035,
+        2661,
+        2662,
+        1865,
+        1522,
+        2660,
+        1948,
+        2663,
+        1830,
+        1810,
+        1947,
+        1883,
+        1420,
+        1864,
+        2438,
+        1882,
+        1863,
+        1946,
+        1524,
+        1862,
+        1944,
+        1943,
+        2439,
+        1424,
+        2505
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0231",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        24356.604,
+        32184.185,
+        465.894
+      ],
+      "vertices": 21743,
+      "triangles": 16738,
+      "instances": [
+        1924,
+        1923,
+        1921,
+        1920,
+        1919,
+        1917,
+        1916,
+        1915,
+        1914,
+        1526,
+        2155,
+        2156,
+        1428,
+        2157,
+        1528,
+        2444
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0232",
+      "group": "Details",
+      "editable": -1,
+      "label": "城墙街 · 小门 294",
+      "pivot": [
+        41091.189,
+        29717.342,
+        274.002
+      ],
+      "vertices": 2180,
+      "triangles": 1164,
+      "instances": [
+        1975
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0233",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        25289.95,
+        24182.923,
+        371.05
+      ],
+      "vertices": 13385,
+      "triangles": 12743,
+      "instances": [
+        1022,
+        984,
+        2664,
+        1688
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0234",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        25232.242,
+        26569.204,
+        444.286
+      ],
+      "vertices": 7545,
+      "triangles": 3910,
+      "instances": [
+        1034,
+        870,
+        1521,
+        912,
+        1411,
+        944,
+        1523,
+        943
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0235",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        34680.088,
+        35663.852,
+        403.0
+      ],
+      "vertices": 3288,
+      "triangles": 1644,
+      "instances": [
+        974,
+        967,
+        54
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0236",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        25232.001,
+        24717.479,
+        319.305
+      ],
+      "vertices": 3407,
+      "triangles": 2297,
+      "instances": [
+        1412,
+        69
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0237",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        23071.376,
+        26873.865,
+        354.813
+      ],
+      "vertices": 33071,
+      "triangles": 24799,
+      "instances": [
+        1884,
+        1855,
+        1803,
+        570,
+        908,
+        1945,
+        2793
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0238",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        24799.874,
+        31727.736,
+        908.017
+      ],
+      "vertices": 20386,
+      "triangles": 11893,
+      "instances": [
+        1907,
+        1922,
+        201,
+        204,
+        203,
+        1906,
+        1918,
+        192,
+        198,
+        197,
+        194,
+        196,
+        190,
+        205,
+        1905,
+        193,
+        189,
+        390,
+        392,
+        391,
+        389,
+        386
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0239",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        34624.512,
+        34163.599,
+        863.201
+      ],
+      "vertices": 4117,
+      "triangles": 2150,
+      "instances": [
+        195,
+        206,
+        199,
+        191,
+        141
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0240",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "城墙街 · 干花 269",
+      "pivot": [
+        28308.133,
+        29675.458,
+        273.284
+      ],
+      "vertices": 3248,
+      "triangles": 2326,
+      "instances": [
+        1950
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0241",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        26004.025,
+        27681.129,
+        273.269
+      ],
+      "vertices": 31658,
+      "triangles": 32866,
+      "instances": [
+        3419,
+        3417,
+        3414,
+        3418,
+        3415,
+        3416,
+        3420,
+        3478,
+        3476,
+        3474,
+        3470,
+        3475,
+        3479,
+        3477,
+        3472,
+        3471,
+        3473,
+        3394,
+        3392,
+        3388,
+        3389,
+        3390,
+        3391,
+        3393
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0242",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        25189.454,
+        24104.881,
+        259.175
+      ],
+      "vertices": 2608,
+      "triangles": 3333,
+      "instances": [
+        3251,
+        3252,
+        3254,
+        3250,
+        3253
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0243",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        46098.008,
+        15937.07,
+        910.807
+      ],
+      "vertices": 5219,
+      "triangles": 3703,
+      "instances": [
+        2760,
+        2761,
+        2787,
+        2786,
+        2775,
+        2774
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0244",
+      "group": "Streets",
+      "editable": -1,
+      "label": "WA • Alley soil 8.3",
+      "pivot": [
+        39623.5,
+        30331.899,
+        189.545
+      ],
+      "vertices": 386,
+      "triangles": 648,
+      "instances": [
+        861
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0245",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        24670.28,
+        27612.858,
+        -23.867
+      ],
+      "vertices": 63945,
+      "triangles": 39190,
+      "instances": [
+        827,
+        1417,
+        1419,
+        1418,
+        828,
+        1423,
+        1421,
+        1422
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0246",
+      "group": "Streets",
+      "editable": -1,
+      "label": "WA • Alley soil 0.0",
+      "pivot": [
+        25455.5,
+        25462.899,
+        172.59
+      ],
+      "vertices": 314,
+      "triangles": 504,
+      "instances": [
+        826
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0247",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        21150.0,
+        36250.0,
+        576.426
+      ],
+      "vertices": 5469,
+      "triangles": 3352,
+      "instances": [
+        966,
+        965,
+        964,
+        1525,
+        53,
+        1527,
+        67
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0248",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        45862.32,
+        26030.494,
+        384.61
+      ],
+      "vertices": 37258,
+      "triangles": 27004,
+      "instances": [
+        80,
+        68,
+        867,
+        868,
+        869
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0249",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "海枣   /   Date palm.101",
+      "pivot": [
+        40662.496,
+        31187.946,
+        576.854
+      ],
+      "vertices": 816,
+      "triangles": 428,
+      "instances": [
+        202
+      ]
+    },
+    {
+      "asset": "SM_Old_Residents_0250",
+      "group": "Residents",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        26265.447,
+        16535.062,
+        160.255
+      ],
+      "vertices": 14726,
+      "triangles": 20320,
+      "instances": [
+        2739,
+        2738,
+        2737,
+        2734,
+        2735,
+        2736,
+        2733,
+        2741,
+        2740,
+        2745,
+        2742,
+        2743,
+        2744,
+        2731,
+        2730,
+        2729,
+        2732
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0251",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        37683.727,
+        11846.136,
+        770.973
+      ],
+      "vertices": 3483,
+      "triangles": 2477,
+      "instances": [
+        2758,
+        2759,
+        2779,
+        2778
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0252",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        23586.931,
+        31301.296,
+        89.074
+      ],
+      "vertices": 8865,
+      "triangles": 6430,
+      "instances": [
+        833,
+        829,
+        1427,
+        1426,
+        1425
+      ]
+    },
+    {
+      "asset": "SM_Old_Riverbanks_0253",
+      "group": "Riverbanks",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        23054.285,
+        20573.938,
+        2108.161
+      ],
+      "vertices": 1258,
+      "triangles": 1204,
+      "instances": [
+        423,
+        428,
+        427,
+        425
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0254",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        23404.043,
+        13314.409,
+        718.624
+      ],
+      "vertices": 5765,
+      "triangles": 3870,
+      "instances": [
+        2727,
+        2728,
+        2747,
+        2746
+      ]
+    },
+    {
+      "asset": "SM_Old_Riverbanks_0255",
+      "group": "Riverbanks",
+      "editable": -1,
+      "label": "水鸟   /   River bird 02",
+      "pivot": [
+        23622.691,
+        18797.836,
+        2005.301
+      ],
+      "vertices": 316,
+      "triangles": 301,
+      "instances": [
+        422
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0256",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        21534.655,
+        23697.863,
+        683.83
+      ],
+      "vertices": 1732,
+      "triangles": 1231,
+      "instances": [
+        2748,
+        2749
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0257",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        15881.494,
+        26365.904,
+        141.23
+      ],
+      "vertices": 40467,
+      "triangles": 14572,
+      "instances": [
+        2005,
+        2506,
+        2507
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0258",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        16279.491,
+        26976.488,
+        189.5
+      ],
+      "vertices": 29475,
+      "triangles": 20691,
+      "instances": [
+        2004,
+        2006,
+        2019,
+        2007,
+        2448,
+        2794,
+        2008
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0259",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        31530.437,
+        9648.294,
+        532.47
+      ],
+      "vertices": 1757,
+      "triangles": 1238,
+      "instances": [
+        2771,
+        2770
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0260",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        16111.184,
+        32747.729,
+        132.54
+      ],
+      "vertices": 10749,
+      "triangles": 4000,
+      "instances": [
+        2158,
+        2159,
+        2160,
+        1432,
+        1563,
+        2161,
+        2529,
+        1530
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0261",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        17663.967,
+        15033.407,
+        753.777
+      ],
+      "vertices": 4114,
+      "triangles": 3118,
+      "instances": [
+        2785,
+        2784,
+        2751,
+        2750
+      ]
+    },
+    {
+      "asset": "SM_Old_Blender_0262",
+      "group": "Blender",
+      "editable": -1,
+      "label": "浅滩 | 开花的纸莎草 4",
+      "pivot": [
+        37187.16,
+        6559.788,
+        160.39
+      ],
+      "vertices": 5850,
+      "triangles": 1950,
+      "instances": [
+        3790
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0263",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        19110.569,
+        33013.049,
+        787.743
+      ],
+      "vertices": 1634,
+      "triangles": 858,
+      "instances": [
+        387,
+        388
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0264",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        35202.98,
+        4074.055,
+        836.855
+      ],
+      "vertices": 75265,
+      "triangles": 36167,
+      "instances": [
+        212,
+        228,
+        214,
+        230,
+        259,
+        231,
+        243,
+        258,
+        238,
+        221,
+        241,
+        227,
+        255,
+        237,
+        222,
+        233,
+        256,
+        229,
+        245,
+        246,
+        240,
+        232,
+        225,
+        235,
+        218,
+        215,
+        239,
+        209,
+        244,
+        236,
+        234,
+        211,
+        250,
+        226,
+        253,
+        210,
+        216,
+        257,
+        2621,
+        419,
+        2618,
+        415,
+        416,
+        2617,
+        2630,
+        418,
+        2628,
+        2616,
+        2620,
+        414,
+        2629,
+        2627,
+        407,
+        2610,
+        2631,
+        2626,
+        2625,
+        2632,
+        411,
+        2614,
+        406,
+        2609,
+        2612,
+        409
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0265",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        41403.053,
+        4756.567,
+        792.509
+      ],
+      "vertices": 14856,
+      "triangles": 7208,
+      "instances": [
+        247,
+        249,
+        417,
+        2619,
+        2633,
+        2634
+      ]
+    },
+    {
+      "asset": "SM_Old_Blender_0266",
+      "group": "Blender",
+      "editable": -1,
+      "label": "浅滩 | 开花的纸莎草 3",
+      "pivot": [
+        30400.322,
+        6580.723,
+        156.486
+      ],
+      "vertices": 5850,
+      "triangles": 1950,
+      "instances": [
+        3789
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0267",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27627.929,
+        4976.46,
+        816.363
+      ],
+      "vertices": 24577,
+      "triangles": 11762,
+      "instances": [
+        242,
+        220,
+        207,
+        252,
+        248,
+        217,
+        254,
+        208,
+        224,
+        260,
+        223,
+        219,
+        251,
+        213,
+        408,
+        2611,
+        2624,
+        2623,
+        2622
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0268",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        52992.541,
+        20866.671,
+        748.084
+      ],
+      "vertices": 1715,
+      "triangles": 1232,
+      "instances": [
+        2773,
+        2772
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0269",
+      "group": "Facades",
+      "editable": -1,
+      "label": "东西街区   /   Courtyard houses 02",
+      "pivot": [
+        41896.02,
+        40634.818,
+        472.516
+      ],
+      "vertices": 1076,
+      "triangles": 952,
+      "instances": [
+        60
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0270",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        15067.569,
+        31842.072,
+        326.994
+      ],
+      "vertices": 888,
+      "triangles": 494,
+      "instances": [
+        1561,
+        1562,
+        1529
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0271",
+      "group": "Facades",
+      "editable": -1,
+      "label": "长屋组团   /   Gallery II",
+      "pivot": [
+        33444.999,
+        42815.0,
+        403.0
+      ],
+      "vertices": 1920,
+      "triangles": 960,
+      "instances": [
+        55
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0272",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        23621.019,
+        7285.221,
+        819.773
+      ],
+      "vertices": 1739,
+      "triangles": 1235,
+      "instances": [
+        2781,
+        2780
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0273",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        16769.761,
+        32298.086,
+        169.769
+      ],
+      "vertices": 4662,
+      "triangles": 3190,
+      "instances": [
+        1429,
+        1430,
+        1431,
+        1560
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0274",
+      "group": "Facades",
+      "editable": -1,
+      "label": "东西街区   /   Courtyard houses 00",
+      "pivot": [
+        23004.009,
+        41176.391,
+        483.325
+      ],
+      "vertices": 576,
+      "triangles": 475,
+      "instances": [
+        58
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0275",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        13094.508,
+        21732.57,
+        637.416
+      ],
+      "vertices": 4263,
+      "triangles": 3310,
+      "instances": [
+        2754,
+        2757,
+        2755,
+        2756
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0276",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        6193.067,
+        34658.299,
+        496.205
+      ],
+      "vertices": 150730,
+      "triangles": 56892,
+      "instances": [
+        2010,
+        2441,
+        2162,
+        2440,
+        1436,
+        2163,
+        2508,
+        2530,
+        2164,
+        2165,
+        2445,
+        2166,
+        1440,
+        2294,
+        2167,
+        1532,
+        2293,
+        2509,
+        2531,
+        2168,
+        2169,
+        2296,
+        2295,
+        2170,
+        2171,
+        1444,
+        1567,
+        2297,
+        2532,
+        2172,
+        2173,
+        2298,
+        1534,
+        2141,
+        2299,
+        2300,
+        2301,
+        2533
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0277",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        19341.966,
+        21425.69,
+        607.281
+      ],
+      "vertices": 84683,
+      "triangles": 51002,
+      "instances": [
+        2009,
+        412,
+        2615,
+        410,
+        2613,
+        344,
+        2582,
+        2795,
+        2011,
+        2592,
+        364,
+        331,
+        267,
+        269,
+        268,
+        286,
+        403,
+        274,
+        311,
+        2606,
+        265,
+        297,
+        278,
+        310,
+        292,
+        264,
+        302,
+        329,
+        316,
+        304,
+        276,
+        281,
+        2579,
+        340,
+        332,
+        319,
+        262,
+        126,
+        285,
+        2605,
+        402,
+        328,
+        296,
+        273,
+        330,
+        405,
+        307,
+        2608,
+        299,
+        279,
+        2594,
+        283,
+        300,
+        367,
+        334,
+        322,
+        320,
+        303,
+        325,
+        314,
+        284,
+        383,
+        385,
+        263,
+        324,
+        381,
+        158,
+        277,
+        294,
+        271,
+        2020,
+        308,
+        275,
+        309,
+        270,
+        282,
+        266,
+        382,
+        152,
+        291,
+        272,
+        384,
+        333,
+        298,
+        318,
+        289,
+        321,
+        305,
+        301,
+        280,
+        2453,
+        295,
+        288,
+        183,
+        327,
+        293,
+        177,
+        378,
+        261,
+        326,
+        143,
+        315,
+        290,
+        313,
+        380,
+        2012,
+        379,
+        147,
+        2796
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0278",
+      "group": "Facades",
+      "editable": -1,
+      "label": "东西街区   /   Courtyard houses 06",
+      "pivot": [
+        52556.957,
+        38106.5,
+        487.306
+      ],
+      "vertices": 594,
+      "triangles": 439,
+      "instances": [
+        64
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0279",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        8778.478,
+        18333.361,
+        -661.0
+      ],
+      "vertices": 65212,
+      "triangles": 34233,
+      "instances": [
+        62,
+        803,
+        800,
+        801,
+        802,
+        798,
+        799,
+        824,
+        805,
+        804,
+        806,
+        825,
+        1531,
+        812,
+        813,
+        48,
+        808,
+        807,
+        810,
+        809,
+        811,
+        1565,
+        1566,
+        814,
+        47,
+        815,
+        1533,
+        49
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0280",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        33027.322,
+        51880.191,
+        477.816
+      ],
+      "vertices": 9422,
+      "triangles": 5501,
+      "instances": [
+        56,
+        61,
+        57,
+        59
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0281",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        32743.269,
+        -2166.369,
+        1019.236
+      ],
+      "vertices": 89469,
+      "triangles": 60800,
+      "instances": [
+        349,
+        339,
+        2578,
+        357,
+        2577,
+        338,
+        374,
+        2599,
+        2601,
+        377,
+        376,
+        2600,
+        404,
+        2607,
+        2585,
+        347,
+        2595,
+        368,
+        2591,
+        360,
+        369,
+        341,
+        373,
+        2598,
+        2583,
+        345,
+        370,
+        2596,
+        399,
+        2602,
+        371,
+        2597,
+        352,
+        2581,
+        343,
+        375,
+        400,
+        335,
+        2603,
+        355,
+        336,
+        2575,
+        401,
+        2604,
+        354,
+        2588,
+        366,
+        2593,
+        2580,
+        2586,
+        342,
+        348,
+        358,
+        2590,
+        362,
+        361,
+        2589,
+        356,
+        2576,
+        337,
+        365,
+        372,
+        359,
+        353,
+        2587
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0282",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        57548.082,
+        12599.241,
+        699.344
+      ],
+      "vertices": 3484,
+      "triangles": 2467,
+      "instances": [
+        2767,
+        2766,
+        2777,
+        2776
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0283",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        7579.768,
+        33127.317,
+        323.902
+      ],
+      "vertices": 10781,
+      "triangles": 7626,
+      "instances": [
+        1435,
+        1433,
+        1434,
+        1439,
+        1437,
+        1438,
+        1442,
+        1441,
+        1564,
+        1443
+      ]
+    },
+    {
+      "asset": "SM_Old_Sailboats_0284",
+      "group": "Sailboats",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        13174.125,
+        15410.549,
+        877.322
+      ],
+      "vertices": 8323,
+      "triangles": 6384,
+      "instances": [
+        2762,
+        2763,
+        2783,
+        2782,
+        2765,
+        2764,
+        2752,
+        2753
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0285",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        22597.513,
+        -20476.433,
+        895.22
+      ],
+      "vertices": 30656,
+      "triangles": 23820,
+      "instances": [
+        346,
+        2584,
+        350,
+        363,
+        351,
+        317,
+        323,
+        312,
+        287,
+        306,
+        393,
+        396,
+        397,
+        398,
+        395,
+        394,
+        122,
+        118,
+        123,
+        121,
+        120,
+        119,
+        98,
+        99,
+        100,
+        97,
+        84,
+        87,
+        85,
+        88,
+        83,
+        90,
+        86,
+        89
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0286",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        6435.211,
+        35986.695,
+        742.511
+      ],
+      "vertices": 67593,
+      "triangles": 53882,
+      "instances": [
+        2028,
+        2022,
+        145,
+        156,
+        2035,
+        154,
+        2023,
+        2013,
+        2030,
+        2029
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0287",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        23343.682,
+        55626.715,
+        946.939
+      ],
+      "vertices": 66341,
+      "triangles": 60175,
+      "instances": [
+        157,
+        170,
+        146,
+        131,
+        135,
+        168,
+        134,
+        132,
+        163,
+        136,
+        127,
+        142,
+        178,
+        175,
+        162,
+        180,
+        128,
+        140,
+        171,
+        184,
+        176,
+        181,
+        159,
+        93,
+        172,
+        179,
+        169,
+        153,
+        160,
+        173,
+        91,
+        129,
+        125,
+        139,
+        92,
+        174,
+        144,
+        164,
+        188,
+        167,
+        166,
+        137,
+        95,
+        151,
+        186,
+        102,
+        138,
+        103,
+        149,
+        155,
+        94,
+        150,
+        185,
+        82,
+        104,
+        101,
+        130,
+        96,
+        81,
+        187,
+        133
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0288",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -4732.644,
+        28835.967,
+        710.975
+      ],
+      "vertices": 122903,
+      "triangles": 58802,
+      "instances": [
+        2510,
+        2015,
+        2047,
+        2174,
+        1448,
+        2175,
+        2511,
+        2302,
+        2142,
+        2176,
+        2303,
+        2177,
+        2304,
+        2178,
+        8,
+        1452,
+        2305,
+        2116,
+        2306,
+        2534,
+        2179,
+        1536,
+        2512,
+        2307,
+        2308,
+        2180,
+        2241,
+        2181,
+        2143,
+        2309
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0289",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        1621.666,
+        37368.732,
+        777.772
+      ],
+      "vertices": 20131,
+      "triangles": 15793,
+      "instances": [
+        2024,
+        2036
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0290",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -7547.957,
+        33501.189,
+        822.355
+      ],
+      "vertices": 76586,
+      "triangles": 59339,
+      "instances": [
+        2014,
+        2021,
+        2449,
+        2016,
+        2797,
+        2454,
+        2017,
+        2018,
+        2037,
+        2798,
+        2025,
+        2026
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0291",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        21460.414,
+        -14182.635,
+        1046.284
+      ],
+      "vertices": 25647,
+      "triangles": 12866,
+      "instances": [
+        816,
+        817,
+        819,
+        818,
+        821,
+        820,
+        822,
+        823,
+        66
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0292",
+      "group": "Facades",
+      "editable": -1,
+      "label": "东西街区   /   Courtyard houses 07",
+      "pivot": [
+        61884.279,
+        -3501.885,
+        473.56
+      ],
+      "vertices": 1090,
+      "triangles": 883,
+      "instances": [
+        65
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0293",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -22199.94,
+        33523.138,
+        1411.809
+      ],
+      "vertices": 39039,
+      "triangles": 27114,
+      "instances": [
+        1446,
+        1445,
+        1447,
+        1450,
+        1451,
+        1449,
+        1455,
+        1453,
+        1454,
+        1568,
+        1458,
+        1457,
+        1459,
+        1463,
+        1461,
+        1462,
+        1467,
+        1465,
+        1466,
+        1469,
+        1471,
+        1470,
+        1572,
+        1473,
+        1475,
+        1474,
+        1479,
+        1477,
+        1478,
+        1483,
+        1481,
+        1482,
+        1576
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0294",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        140.455,
+        -48.852,
+        225.837
+      ],
+      "vertices": 2179,
+      "triangles": 1314,
+      "instances": [
+        1042,
+        1040
+      ]
+    },
+    {
+      "asset": "SM_Old_Sphinx_0295",
+      "group": "Sphinx",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        57.812,
+        0.0,
+        2077.047
+      ],
+      "vertices": 21323,
+      "triangles": 17565,
+      "instances": [
+        1161,
+        1160,
+        1156,
+        1158,
+        1159,
+        1155
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0296",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -23812.998,
+        20726.572,
+        -14.627
+      ],
+      "vertices": 5322,
+      "triangles": 3410,
+      "instances": [
+        50,
+        1535,
+        1569,
+        1570,
+        34,
+        63,
+        1537,
+        37,
+        1539,
+        35,
+        1573,
+        1574,
+        1541,
+        1543,
+        1577,
+        1578
+      ]
+    },
+    {
+      "asset": "SM_Old_Sphinx_0297",
+      "group": "Sphinx",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -1099.008,
+        175.906,
+        1596.176
+      ],
+      "vertices": 102242,
+      "triangles": 56914,
+      "instances": [
+        1166,
+        1157,
+        1164
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0298",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -26028.201,
+        -25628.214,
+        3701.474
+      ],
+      "vertices": 4753,
+      "triangles": 3694,
+      "instances": [
+        52,
+        31,
+        32,
+        41,
+        30,
+        21,
+        20,
+        26,
+        19,
+        44,
+        33,
+        38
+      ]
+    },
+    {
+      "asset": "SM_Old_Sphinx_0299",
+      "group": "Sphinx",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -2156.865,
+        20.308,
+        1186.11
+      ],
+      "vertices": 37372,
+      "triangles": 23016,
+      "instances": [
+        1162,
+        1165
+      ]
+    },
+    {
+      "asset": "SM_Old_Sphinx_0300",
+      "group": "Sphinx",
+      "editable": -1,
+      "label": "WA • North paw and haunch",
+      "pivot": [
+        -1099.412,
+        -525.577,
+        936.023
+      ],
+      "vertices": 2242,
+      "triangles": 2842,
+      "instances": [
+        1163
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0301",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        16321.46,
+        63255.098,
+        702.844
+      ],
+      "vertices": 7052,
+      "triangles": 8519,
+      "instances": [
+        124,
+        165,
+        148,
+        182,
+        161
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0302",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -13643.504,
+        33118.853,
+        1394.796
+      ],
+      "vertices": 129403,
+      "triangles": 57949,
+      "instances": [
+        2128,
+        2310,
+        1456,
+        2535,
+        2243,
+        2242,
+        2182,
+        2183,
+        2311,
+        2130,
+        1571,
+        2244,
+        2513,
+        2312,
+        2184,
+        2245,
+        2185,
+        2313,
+        1538,
+        2536,
+        2314,
+        2186,
+        1460,
+        2187,
+        2315,
+        2065,
+        2316,
+        2048,
+        2246,
+        2188,
+        2514
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0303",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -21435.707,
+        -28597.022,
+        2227.029
+      ],
+      "vertices": 3900,
+      "triangles": 5055,
+      "instances": [
+        9,
+        14,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "asset": "SM_Old_Riverbanks_0304",
+      "group": "Riverbanks",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -7743.975,
+        4298.752,
+        4069.955
+      ],
+      "vertices": 931,
+      "triangles": 903,
+      "instances": [
+        434,
+        433,
+        432
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0305",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -19979.773,
+        33848.271,
+        1576.884
+      ],
+      "vertices": 71915,
+      "triangles": 60128,
+      "instances": [
+        2038,
+        2032,
+        2031,
+        2027,
+        2039,
+        2450,
+        2040
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0306",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -19808.068,
+        34076.947,
+        1888.591
+      ],
+      "vertices": 119148,
+      "triangles": 60099,
+      "instances": [
+        2144,
+        2317,
+        2131,
+        2318,
+        2247,
+        2189,
+        2537,
+        2248,
+        1464,
+        2056,
+        2319,
+        2320,
+        2190,
+        2250,
+        2249,
+        2191,
+        2120,
+        2515,
+        2321,
+        2446,
+        2322,
+        1540,
+        2192,
+        2145,
+        2193,
+        2251,
+        2252,
+        2538,
+        1468,
+        2323,
+        2324
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0307",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -30114.434,
+        46356.332,
+        4088.474
+      ],
+      "vertices": 5439,
+      "triangles": 3252,
+      "instances": [
+        15,
+        2146,
+        5
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0308",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -30976.256,
+        24440.207,
+        2135.27
+      ],
+      "vertices": 112263,
+      "triangles": 56868,
+      "instances": [
+        2118,
+        2194,
+        2049,
+        2254,
+        2253,
+        2195,
+        2325,
+        2516,
+        2326,
+        2196,
+        2255,
+        2197,
+        2539,
+        2327,
+        1472,
+        1575,
+        2328,
+        2256,
+        2198,
+        2050,
+        2057,
+        2329,
+        1542,
+        4,
+        2517,
+        2199,
+        2257,
+        2200,
+        2330,
+        2149,
+        2258
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0309",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "水滨   /   Reedbeds along the branch",
+      "pivot": [
+        87776.85,
+        -6408.68,
+        175.783
+      ],
+      "vertices": 14107,
+      "triangles": 5213,
+      "instances": [
+        420
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0310",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -35229.429,
+        33147.41,
+        1741.393
+      ],
+      "vertices": 113168,
+      "triangles": 60682,
+      "instances": [
+        2540,
+        2331,
+        1476,
+        2259,
+        2201,
+        2332,
+        2202,
+        2260,
+        2333,
+        2121,
+        2518,
+        2204,
+        2203,
+        2261,
+        2334,
+        2262,
+        2051,
+        2541,
+        2335,
+        2336,
+        1480,
+        2264,
+        2205,
+        2263,
+        2206,
+        2119,
+        2337,
+        1544,
+        2207,
+        2338,
+        2208
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0311",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -34428.602,
+        32253.149,
+        1844.705
+      ],
+      "vertices": 13464,
+      "triangles": 10074,
+      "instances": [
+        2455,
+        2033
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0312",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        27341.985,
+        -51513.053,
+        995.295
+      ],
+      "vertices": 12586,
+      "triangles": 9797,
+      "instances": [
+        113,
+        115,
+        114,
+        116,
+        117,
+        106,
+        112,
+        107,
+        110,
+        109,
+        111,
+        108,
+        105
+      ]
+    },
+    {
+      "asset": "SM_Old_Pyramids_0313",
+      "group": "Pyramids",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -30340.73,
+        -42040.73,
+        11870.0
+      ],
+      "vertices": 24980,
+      "triangles": 11806,
+      "instances": [
+        1187,
+        1186,
+        1192,
+        1185,
+        1167,
+        1170,
+        16,
+        1179,
+        1180,
+        1169
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0314",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -42701.988,
+        33896.297,
+        2162.865
+      ],
+      "vertices": 92781,
+      "triangles": 39526,
+      "instances": [
+        2519,
+        2265,
+        2266,
+        2542,
+        2129,
+        2060,
+        2339,
+        2268,
+        2209,
+        2210,
+        1484,
+        2267,
+        2340,
+        2058,
+        1579,
+        2147,
+        2342,
+        2211,
+        2341,
+        2212,
+        2543
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0315",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -49017.436,
+        32033.743,
+        3228.923
+      ],
+      "vertices": 117519,
+      "triangles": 57914,
+      "instances": [
+        2269,
+        2270,
+        2520,
+        2344,
+        2213,
+        2343,
+        2214,
+        2271,
+        1488,
+        2052,
+        1546,
+        2346,
+        2215,
+        2151,
+        2345,
+        2272,
+        2216,
+        2273,
+        2521,
+        2544,
+        2148,
+        2132,
+        2218,
+        2217,
+        2347,
+        2274,
+        2275,
+        2348,
+        2117,
+        1492,
+        2150,
+        2349,
+        2219,
+        2276,
+        2350,
+        2220
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0316",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        8792.048,
+        -52108.518,
+        931.437
+      ],
+      "vertices": 588,
+      "triangles": 603,
+      "instances": [
+        42,
+        51
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0317",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -47945.465,
+        22737.721,
+        3625.636
+      ],
+      "vertices": 4800,
+      "triangles": 2766,
+      "instances": [
+        43,
+        1545,
+        1547,
+        1581,
+        1582,
+        1549,
+        22,
+        36,
+        1551,
+        1585,
+        1586,
+        46,
+        1553,
+        1589,
+        1590,
+        1555,
+        1557,
+        1558
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0318",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -60434.008,
+        24477.405,
+        4324.038
+      ],
+      "vertices": 69551,
+      "triangles": 56992,
+      "instances": [
+        2041,
+        2034,
+        2042,
+        2456,
+        2457,
+        2451,
+        2458,
+        2452,
+        2043
+      ]
+    },
+    {
+      "asset": "SM_Old_Streets_0319",
+      "group": "Streets",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -65376.025,
+        34071.41,
+        4041.233
+      ],
+      "vertices": 34172,
+      "triangles": 22980,
+      "instances": [
+        1487,
+        1485,
+        1486,
+        1491,
+        1489,
+        1490,
+        1495,
+        1493,
+        1494,
+        1580,
+        1499,
+        1497,
+        1498,
+        1501,
+        1502,
+        1503,
+        1507,
+        1505,
+        1506,
+        1510,
+        1509,
+        1511,
+        1584,
+        1514,
+        1515,
+        1513,
+        1588,
+        1519,
+        1518,
+        1517
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0320",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -55579.393,
+        32296.325,
+        3556.741
+      ],
+      "vertices": 88855,
+      "triangles": 56599,
+      "instances": [
+        2061,
+        2522,
+        2545,
+        2221,
+        2443,
+        2352,
+        2222,
+        2351,
+        2277,
+        2442,
+        2278,
+        1548,
+        1496,
+        2067,
+        2353,
+        2068,
+        2223,
+        2354,
+        2069,
+        2224,
+        2280,
+        2070,
+        2279,
+        2059,
+        2355,
+        2071,
+        2072
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0321",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -62265.0,
+        -14910.564,
+        4278.314
+      ],
+      "vertices": 1018,
+      "triangles": 750,
+      "instances": [
+        45,
+        39,
+        28
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0322",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -60221.033,
+        27626.718,
+        4023.913
+      ],
+      "vertices": 123299,
+      "triangles": 59187,
+      "instances": [
+        2523,
+        2546,
+        1583,
+        2073,
+        2074,
+        2225,
+        2281,
+        2356,
+        2282,
+        2549,
+        2053,
+        2360,
+        2358,
+        1500,
+        2547,
+        2226,
+        2357,
+        2283,
+        2284,
+        2361,
+        2362,
+        2359,
+        2077,
+        2548,
+        2364,
+        2075,
+        2550,
+        2366
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0323",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -51553.764,
+        -24961.551,
+        5320.751
+      ],
+      "vertices": 76910,
+      "triangles": 60638,
+      "instances": [
+        2436,
+        2140,
+        2569,
+        2434,
+        2437,
+        2432,
+        2127,
+        2568,
+        2435,
+        2462,
+        2107,
+        2064,
+        2433,
+        2430,
+        2105,
+        2108,
+        2431,
+        2103,
+        2106,
+        2428
+      ]
+    },
+    {
+      "asset": "SM_Old_Pyramids_0324",
+      "group": "Pyramids",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -67400.0,
+        -8000.0,
+        12720.0
+      ],
+      "vertices": 22925,
+      "triangles": 11175,
+      "instances": [
+        1171,
+        435,
+        438,
+        17,
+        1181,
+        1182,
+        436,
+        1172,
+        437,
+        1173
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0325",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "泛滥平原   /   Cultivation, earthen ridges and wet soil",
+      "pivot": [
+        128785.671,
+        -2134.883,
+        208.248
+      ],
+      "vertices": 6832,
+      "triangles": 3416,
+      "instances": [
+        413
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0326",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -64387.775,
+        23276.632,
+        4473.312
+      ],
+      "vertices": 86560,
+      "triangles": 58794,
+      "instances": [
+        2079,
+        2081,
+        2122,
+        2083,
+        2368,
+        2286,
+        2227,
+        2524,
+        2228,
+        2551,
+        2085,
+        2285,
+        2363,
+        2076,
+        2365,
+        2078,
+        2367
+      ]
+    },
+    {
+      "asset": "SM_Old_Gardens_0327",
+      "group": "Gardens",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -67136.602,
+        -13582.26,
+        5677.4
+      ],
+      "vertices": 35718,
+      "triangles": 29704,
+      "instances": [
+        2046,
+        2044,
+        2045
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0328",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -67189.912,
+        7411.824,
+        3607.416
+      ],
+      "vertices": 95678,
+      "triangles": 57338,
+      "instances": [
+        2080,
+        2370,
+        2082,
+        2084,
+        2369,
+        2086,
+        2134,
+        2288,
+        1504,
+        1550,
+        2229,
+        2552,
+        2287,
+        2371,
+        2133,
+        2290,
+        12,
+        2372,
+        2373,
+        2231,
+        13,
+        2525,
+        2230,
+        2054,
+        2292,
+        2289,
+        10
+      ]
+    },
+    {
+      "asset": "SM_Old_Pyramids_0329",
+      "group": "Pyramids",
+      "editable": -1,
+      "label": "WA • Khufu • facing / N",
+      "pivot": [
+        -33999.923,
+        -51804.752,
+        8485.47
+      ],
+      "vertices": 6377,
+      "triangles": 2819,
+      "instances": [
+        1168
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0330",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -57897.623,
+        -23780.142,
+        6261.345
+      ],
+      "vertices": 94611,
+      "triangles": 60744,
+      "instances": [
+        2567,
+        2104,
+        2429,
+        2066,
+        2138,
+        2139,
+        2427,
+        2101,
+        2102,
+        2099,
+        2425,
+        2100,
+        2097,
+        2566,
+        2426
+      ]
+    },
+    {
+      "asset": "SM_Old_Pyramids_0331",
+      "group": "Pyramids",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -72119.1,
+        19229.272,
+        6605.0
+      ],
+      "vertices": 31203,
+      "triangles": 13183,
+      "instances": [
+        1188,
+        1174,
+        1175
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0332",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -68937.674,
+        6272.191,
+        3669.991
+      ],
+      "vertices": 120049,
+      "triangles": 59278,
+      "instances": [
+        2123,
+        2291,
+        2526,
+        11,
+        2553,
+        1508,
+        2375,
+        2374,
+        2232,
+        2527,
+        2447,
+        2459,
+        2376,
+        2377,
+        2233,
+        1552,
+        2528,
+        2554,
+        1512,
+        2234,
+        1587,
+        2378,
+        2235,
+        2109
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0333",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -71215.09,
+        -13022.059,
+        6132.979
+      ],
+      "vertices": 106208,
+      "triangles": 55386,
+      "instances": [
+        2098,
+        2095,
+        2423,
+        2096,
+        2424,
+        2565,
+        2422,
+        2420,
+        2461,
+        2154,
+        2421,
+        2418,
+        2419,
+        2063,
+        2564,
+        2137,
+        2416,
+        2417,
+        2415,
+        2563,
+        2388
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0334",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -79335.172,
+        19479.067,
+        5932.141
+      ],
+      "vertices": 71974,
+      "triangles": 57232,
+      "instances": [
+        2110,
+        2379,
+        2111,
+        2380,
+        2236,
+        2055,
+        2135,
+        2237,
+        2112,
+        2113,
+        2555,
+        2381,
+        2114,
+        1516,
+        2115,
+        2382,
+        2238,
+        2383,
+        2087,
+        2385,
+        2384,
+        1554,
+        2089,
+        1591,
+        2091
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0335",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -82970.953,
+        18429.754,
+        5798.425
+      ],
+      "vertices": 72235,
+      "triangles": 50602,
+      "instances": [
+        2556,
+        2239,
+        2088,
+        2386,
+        2240,
+        2093,
+        2090,
+        1556,
+        1520,
+        2092,
+        2094,
+        1559,
+        2387,
+        2804,
+        2124,
+        2573,
+        2572,
+        2571,
+        2570
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0336",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -79083.859,
+        -11790.505,
+        5778.386
+      ],
+      "vertices": 106997,
+      "triangles": 57752,
+      "instances": [
+        2126,
+        2414,
+        2390,
+        2557,
+        2392,
+        2412,
+        2389,
+        2394,
+        2413,
+        2410,
+        2558,
+        2396,
+        2391,
+        2562,
+        2393,
+        2460,
+        2398,
+        2400,
+        2408,
+        2125,
+        2402
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0337",
+      "group": "Details",
+      "editable": -1,
+      "label": "岩层   /   Limestone ledges 06",
+      "pivot": [
+        -45709.13,
+        -65476.125,
+        3798.741
+      ],
+      "vertices": 301,
+      "triangles": 642,
+      "instances": [
+        7
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0338",
+      "group": "Details",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -82748.637,
+        -12969.033,
+        6048.215
+      ],
+      "vertices": 93661,
+      "triangles": 38792,
+      "instances": [
+        2559,
+        2411,
+        2404,
+        2406,
+        2395,
+        2397,
+        2062,
+        2560,
+        2561,
+        2399,
+        2403,
+        2401,
+        2152,
+        2405,
+        2407,
+        2409,
+        2136,
+        2153
+      ]
+    },
+    {
+      "asset": "SM_Old_Details_0339",
+      "group": "Details",
+      "editable": -1,
+      "label": "岩层   /   Limestone ledges 05",
+      "pivot": [
+        -86779.645,
+        47350.006,
+        4972.95
+      ],
+      "vertices": 603,
+      "triangles": 1204,
+      "instances": [
+        6
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0340",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -68793.275,
+        -48184.404,
+        5066.567
+      ],
+      "vertices": 2485,
+      "triangles": 2303,
+      "instances": [
+        27,
+        29
+      ]
+    },
+    {
+      "asset": "SM_Old_Facades_0341",
+      "group": "Facades",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -93368.0,
+        33243.0,
+        7063.731
+      ],
+      "vertices": 456,
+      "triangles": 228,
+      "instances": [
+        40,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "asset": "SM_Old_Pyramids_0342",
+      "group": "Pyramids",
+      "editable": -1,
+      "label": "",
+      "pivot": [
+        -93298.016,
+        32864.004,
+        9125.0
+      ],
+      "vertices": 93593,
+      "triangles": 39645,
+      "instances": [
+        1176,
+        18,
+        1183,
+        1184,
+        1178,
+        1189,
+        1177,
+        1190,
+        1191
+      ]
+    }
+  ],
+  "skipped": [],
+  "source_lods": {
+    "1": 706,
+    "2": 2827,
+    "0": 258
+  },
+  "triangles": 9349851,
+  "vertices": 10849997,
+  "groups": {
+    "Lead": 6,
+    "River": 1,
+    "Terrain": 1,
+    "Adjust": 51,
+    "Blender": 6,
+    "Details": 85,
+    "Facades": 40,
+    "Gardens": 46,
+    "Residents": 51,
+    "Sailboats": 19,
+    "Streets": 23,
+    "Riverbanks": 5,
+    "Sphinx": 4,
+    "Pyramids": 5
+  }
+}

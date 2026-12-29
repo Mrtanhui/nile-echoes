@@ -1,0 +1,59 @@
+{
+  "run": "1798404960-88746",
+  "engine": "5.9.0-61469031+++UE5+Release-5.9",
+  "maps": {
+    "/Game/NileWorkshop/Maps/NileModern": {
+      "meshes": 392,
+      "cameras": 10,
+      "offset_objects": 50,
+      "material_groups": {
+        "glass": 71,
+        "photos": 29
+      },
+      "actor_tags": {
+        "NileWorkshop": 661,
+        "NileLight": 259,
+        "NileCamera": 10,
+        "NileGeometry": 342,
+        "NileCast": 1,
+        "NileOffset": 50
+      },
+      "max_pivot_error_cm": 1.0289757937229989e-11,
+      "mesh_triangle_queries": 392,
+      "editor_triangles": 9769096
+    },
+    "/Game/NileWorkshop/Maps/NileAncient": {
+      "meshes": 343,
+      "cameras": 10,
+      "offset_objects": 51,
+      "material_groups": {
+        "glass": 0,
+        "photos": 0
+      },
+      "actor_tags": {
+        "NileWorkshop": 460,
+        "NileLight": 107,
+        "NileCamera": 10,
+        "NileGeometry": 292,
+        "NileOffset": 51
+      },
+      "max_pivot_error_cm": 1.0289757937229989e-11,
+      "mesh_triangle_queries": 343,
+      "editor_triangles": 9348698
+    },
+    "/Game/NileGame/Maps/TwoStars": {
+      "source": 20,
+      "lights": 15,
+      "cameras": 4,
+      "player_starts": 1,
+      "max_position_error_cm": 0.0
+    }
+  },
+  "ok": true,
+  "maps_sha256": {
+    "NileWorkshop/Maps/NileModern.umap": "2286b06effdccd7b9f557d4c795c7d16ef0a40cf1ad29598e7d57810416f21ae",
+    "NileWorkshop/Maps/NileAncient.umap": "3eb43f6e23850de0a2491df538779dc0e7a13087af452736205d924fb261248d",
+    "NileGame/Maps/TwoStars.umap": "7de8acfa08172a72a1cab3ec4d7a149334fb3d286b38c0d265bc8d08403b019d"
+  },
+  "additional_poses": 2
+}

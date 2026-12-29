@@ -1,0 +1,60 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "Nile Echoes | Offline environment editor and migration tools",
+  "Modules": [
+    {
+      "Name": "NileWorkshopHost",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true
+    },
+    {
+      "Name": "AndroidFileServer",
+      "Enabled": false
+    },
+    {
+      "Name": "Fab",
+      "Enabled": false
+    },
+    {
+      "Name": "ModelContextProtocol",
+      "Enabled": false
+    },
+    {
+      "Name": "ContentBrowserAssetDataSource",
+      "Enabled": true
+    },
+    {
+      "Name": "ContentBrowserClassDataSource",
+      "Enabled": true
+    },
+    {
+      "Name": "ContentBrowserFileDataSource",
+      "Enabled": true
+    },
+    {
+      "Name": "Cascade",
+      "Enabled": true
+    },
+    {
+      "Name": "ACLPlugin",
+      "Enabled": true
+    },
+    {
+      "Name": "SequencerScripting",
+      "Enabled": true
+    }
+  ],
+  "DisableEnginePluginsByDefault": true
+}

@@ -1,0 +1,323 @@
+{
+  "level": "/Game/NileGame/Maps/TwoStars",
+  "engine": "5.9.0-61469031+++UE5+Release-5.9",
+  "lights": [
+    {
+      "label": "Lamp · Atelier",
+      "era": 1,
+      "radius_m": 4.65,
+      "intensity": 850,
+      "position": [
+        368.015,
+        -221.2,
+        4.39
+      ],
+      "rgb": [
+        1.0,
+        0.436,
+        0.151
+      ]
+    },
+    {
+      "label": "Display · Negatives",
+      "era": 1,
+      "radius_m": 3.15,
+      "intensity": 430,
+      "position": [
+        364.48,
+        -222.04,
+        3.92
+      ],
+      "rgb": [
+        0.53,
+        0.793,
+        1.0
+      ]
+    },
+    {
+      "label": "Window · Street cafe",
+      "era": 1,
+      "radius_m": 4.25,
+      "intensity": 660,
+      "position": [
+        371.72,
+        -221.2,
+        3.83
+      ],
+      "rgb": [
+        1.0,
+        0.48,
+        0.194
+      ]
+    },
+    {
+      "label": "Barber · Blue glass",
+      "era": 1,
+      "radius_m": 3.65,
+      "intensity": 610,
+      "position": [
+        354.8,
+        -221.33,
+        4.11
+      ],
+      "rgb": [
+        0.165,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "label": "Tray · Brass and linen",
+      "era": 1,
+      "radius_m": 3.54,
+      "intensity": 580,
+      "position": [
+        354.6,
+        -241.45,
+        4.36
+      ],
+      "rgb": [
+        1.0,
+        0.392,
+        0.153
+      ]
+    },
+    {
+      "label": "Bakery · Pots and bread",
+      "era": 1,
+      "radius_m": 4.3,
+      "intensity": 510,
+      "position": [
+        385.35,
+        -221.28,
+        4.07
+      ],
+      "rgb": [
+        1.0,
+        0.493,
+        0.183
+      ]
+    },
+    {
+      "label": "Garland · East corner",
+      "era": 1,
+      "radius_m": 5.1,
+      "intensity": 850,
+      "position": [
+        338.61,
+        -224.33,
+        4.89
+      ],
+      "rgb": [
+        1.0,
+        0.55,
+        0.272
+      ]
+    },
+    {
+      "label": "Garland · West corner",
+      "era": 1,
+      "radius_m": 4.85,
+      "intensity": 730,
+      "position": [
+        384.78,
+        -239.37,
+        4.9
+      ],
+      "rgb": [
+        1.0,
+        0.45,
+        0.226
+      ]
+    },
+    {
+      "label": "Wick · Mooring",
+      "era": 0,
+      "radius_m": 4.24,
+      "intensity": 308,
+      "position": [
+        360.86,
+        -220.62,
+        2.48
+      ],
+      "rgb": [
+        1.0,
+        0.355,
+        0.088
+      ]
+    },
+    {
+      "label": "Wick · Launch",
+      "era": 0,
+      "radius_m": 4.18,
+      "intensity": 260,
+      "position": [
+        342.84,
+        -223.06,
+        2.42
+      ],
+      "rgb": [
+        1.0,
+        0.341,
+        0.113
+      ]
+    },
+    {
+      "label": "Basket · Bakers",
+      "era": 0,
+      "radius_m": 4.1,
+      "intensity": 487,
+      "position": [
+        383.58,
+        -244.54,
+        3.22
+      ],
+      "rgb": [
+        1.0,
+        0.428,
+        0.117
+      ]
+    },
+    {
+      "label": "Kiln · Old pots",
+      "era": 0,
+      "radius_m": 4.52,
+      "intensity": 446,
+      "position": [
+        392.26,
+        -244.3,
+        3.11
+      ],
+      "rgb": [
+        1.0,
+        0.285,
+        0.096
+      ]
+    },
+    {
+      "label": "Oil · Registry",
+      "era": 0,
+      "radius_m": 3.61,
+      "intensity": 398,
+      "position": [
+        367.53,
+        -244.65,
+        3.31
+      ],
+      "rgb": [
+        1.0,
+        0.503,
+        0.179
+      ]
+    },
+    {
+      "label": "Loom · Front",
+      "era": 0,
+      "radius_m": 4.1,
+      "intensity": 386,
+      "position": [
+        361.85,
+        -244.57,
+        3.19
+      ],
+      "rgb": [
+        1.0,
+        0.393,
+        0.106
+      ]
+    },
+    {
+      "label": "Wick · Old house",
+      "era": 0,
+      "radius_m": 4.04,
+      "intensity": 360,
+      "position": [
+        354.63,
+        -244.46,
+        3.05
+      ],
+      "rgb": [
+        1.0,
+        0.331,
+        0.118
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "index": 0,
+      "name": "street",
+      "era": 1,
+      "day": 0,
+      "eye": [
+        336.21759033203125,
+        -231.53660583496094,
+        4.2356977462768555
+      ],
+      "target": [
+        345.75396728515625,
+        -229.40408325195312,
+        2.1119942665100098
+      ],
+      "fov": 70
+    },
+    {
+      "index": 1,
+      "name": "river",
+      "era": 0,
+      "day": 0,
+      "eye": [
+        358,
+        -228,
+        3.4000000953674316
+      ],
+      "target": [
+        355.2288818359375,
+        -218.57821655273438,
+        1.5156421661376953
+      ],
+      "fov": 76
+    },
+    {
+      "index": 2,
+      "name": "hero",
+      "era": 1,
+      "day": 0,
+      "eye": [
+        341.2677917480469,
+        -228.9962921142578,
+        3.88100004196167
+      ],
+      "target": [
+        334.9265441894531,
+        -236.56051635742188,
+        2.2775447368621826
+      ],
+      "fov": 49
+    },
+    {
+      "index": 3,
+      "name": "night",
+      "era": 1,
+      "day": 2,
+      "eye": [
+        368.0670166015625,
+        -229.76283264160156,
+        4.413047790527344
+      ],
+      "target": [
+        368.0670166015625,
+        -219.99093627929688,
+        2.289344310760498
+      ],
+      "fov": 70
+    }
+  ],
+  "reopened": "/Game/NileGame/Maps/TwoStars.TwoStars",
+  "readback": {
+    "lights": 15,
+    "cameras": 4,
+    "source": 20
+  },
+  "ok": true
+}

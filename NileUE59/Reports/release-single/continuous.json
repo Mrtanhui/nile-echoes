@@ -1,0 +1,132 @@
+{
+  "source": "release-single",
+  "note": "All actions after 1.25s pre-roll, including the first second of every segment. Maximum intervals use unrounded frame times.",
+  "skipped": {
+    "startup": 4,
+    "entry": 1,
+    "steady": 0
+  },
+  "ue": {
+    "total": {
+      "frames": 3238,
+      "seconds": 53.9747,
+      "rate": 59.973,
+      "low1_per_s": 43.933,
+      "p95": 19.441,
+      "p99": 20.725,
+      "max": 33.985,
+      "over33": 1,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "黄昏驾车",
+        "max": 33.985
+      },
+      {
+        "route": 2,
+        "label": "夜街转头",
+        "max": 26.625
+      },
+      {
+        "route": 3,
+        "label": "码头环视",
+        "max": 25.475
+      },
+      {
+        "route": 4,
+        "label": "日落行船",
+        "max": 26.42
+      },
+      {
+        "route": 5,
+        "label": "夜航第一人称",
+        "max": 20.984
+      }
+    ]
+  },
+  "scene": {
+    "total": {
+      "frames": 3238,
+      "seconds": 53.971,
+      "rate": 59.977,
+      "low1_per_s": 40.648,
+      "p95": 20.305,
+      "p99": 22.658,
+      "max": 38.838,
+      "over33": 1,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "黄昏驾车",
+        "max": 38.838
+      },
+      {
+        "route": 2,
+        "label": "夜街转头",
+        "max": 26.444
+      },
+      {
+        "route": 3,
+        "label": "码头环视",
+        "max": 21.198
+      },
+      {
+        "route": 4,
+        "label": "日落行船",
+        "max": 26.847
+      },
+      {
+        "route": 5,
+        "label": "夜航第一人称",
+        "max": 21.847
+      }
+    ]
+  },
+  "screen": {
+    "total": {
+      "frames": 3237,
+      "seconds": 53.95433,
+      "rate": 59.977,
+      "low1_per_s": 37.353,
+      "p95": 25.0,
+      "p99": 25.003,
+      "max": 41.669,
+      "over33": 1,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "黄昏驾车",
+        "max": 41.669
+      },
+      {
+        "route": 2,
+        "label": "夜街转头",
+        "max": 25.001
+      },
+      {
+        "route": 3,
+        "label": "码头环视",
+        "max": 25.0
+      },
+      {
+        "route": 4,
+        "label": "日落行船",
+        "max": 33.333
+      },
+      {
+        "route": 5,
+        "label": "夜航第一人称",
+        "max": 25.0
+      }
+    ]
+  }
+}

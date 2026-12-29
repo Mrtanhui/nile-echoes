@@ -1,0 +1,58 @@
+[
+  {
+    "lead": "卡里姆",
+    "name": "01-卡里姆-雨后车站",
+    "file": "Nile-光影试玩-01/Blender-四位旅人/成图/01-卡里姆-雨后车站.png",
+    "game": "Game/Content/River/Cinema/Gallery/person0.jpg",
+    "samples": 128,
+    "eye": [
+      0.332965,
+      0.639565,
+      1.123099
+    ],
+    "art_digest": "9e17b14395ea50afbc4855f0fb4403fe2abd2926922c6806feb74438f022048b",
+    "game_digest": "f64c59315d9920df7f2061ddd2aa80ee54d4515488fb025ba13b952c431342d9"
+  },
+  {
+    "lead": "努尔",
+    "name": "02-努尔-相馆灯火",
+    "file": "Nile-光影试玩-01/Blender-四位旅人/成图/02-努尔-相馆灯火.png",
+    "game": "Game/Content/River/Cinema/Gallery/person1.jpg",
+    "samples": 128,
+    "eye": [
+      0.617805,
+      0.604993,
+      1.067176
+    ],
+    "art_digest": "a2aed2eaafeb958396690a3a301c4109cb03d867057cbdffc933ff7a81ae0048",
+    "game_digest": "a6884f60819185b6a770422a1dad1d8cf1a42c6bd0e72916d94a9af583f8ee63"
+  },
+  {
+    "lead": "萨米尔",
+    "name": "03-萨米尔-渡口晚风",
+    "file": "Nile-光影试玩-01/Blender-四位旅人/成图/03-萨米尔-渡口晚风.png",
+    "game": "Game/Content/River/Cinema/Gallery/person2.jpg",
+    "samples": 128,
+    "eye": [
+      0.596797,
+      0.649635,
+      1.177023
+    ],
+    "art_digest": "c9c1bc0cba551bd2f969af48c8c57ef0f3c57321cee13e1cebf797775a60ddce",
+    "game_digest": "1f2b549af0b8a9e0185e470692449ec2531ca36dd3297599050884a87de0f123"
+  },
+  {
+    "lead": "玛雅",
+    "name": "04-玛雅-集市回望",
+    "file": "Nile-光影试玩-01/Blender-四位旅人/成图/04-玛雅-集市回望.png",
+    "game": "Game/Content/River/Cinema/Gallery/person3.jpg",
+    "samples": 128,
+    "eye": [
+      0.652905,
+      0.63192,
+      0.975931
+    ],
+    "art_digest": "030daa6188a3df43db2ccefc8d72b978d9443db07d74de042614a4436e061565",
+    "game_digest": "226245e96643f7bb968790404fc2cf8715a35d06f87b9461f3bc2e149e2c9a18"
+  }
+]

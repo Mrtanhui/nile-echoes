@@ -1,0 +1,32 @@
+{
+  "application": {
+    "name": "尼罗河回声.app",
+    "version": "4.0.0",
+    "architecture": "arm64",
+    "bytes": 5975224812,
+    "signature": "local ad hoc, strict deep verified",
+    "uuid": "9C58284A-FDED-315A-B205-425E6A74E630"
+  },
+  "blender": {
+    "files": 193,
+    "bytes": 2017412457,
+    "list_sha256": "472f66c9aeaa7eece56d4e6205a51faec3cd9c4c4fdd0041b1746477615231fc"
+  },
+  "workshop": {
+    "files": 752,
+    "bytes": 800513723,
+    "list_sha256": "ce136c14d38c544865a0045ca96f8b8e4a7f1af8051f5f8225cc46f40ff6cac6"
+  },
+  "assets": {
+    "files": 774,
+    "bytes": 5185079757,
+    "list_sha256": "7cc2a36cac084d6a26d4792ee0e23a99a519cb7057719bee85b7321dbe9423a9",
+    "data_verified": true
+  },
+  "map": {
+    "name": "TwoStars",
+    "verified": true,
+    "sha256": "7de8acfa08172a72a1cab3ec4d7a149334fb3d286b38c0d265bc8d08403b019d"
+  },
+  "ok": true
+}

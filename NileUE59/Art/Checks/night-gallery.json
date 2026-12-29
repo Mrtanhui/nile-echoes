@@ -1,0 +1,23 @@
+{
+  "key": "night",
+  "source": "04-照相馆夜街.png",
+  "source_sha256": "f7f02374e005cd2c80e9336cced9688e2f8fbdb56cf1e2ebc0a6417d4b092fb0",
+  "output": "night.jpg",
+  "bytes": 1363067,
+  "sha256": "e6da20b581b67787ffb0614e0454de41f19c0a43c26e50c10afea9e0fc5d0d83",
+  "quality": 96,
+  "sips": {
+    "pixelWidth": "2560",
+    "pixelHeight": "1440",
+    "typeIdentifier": "public.jpeg",
+    "format": "jpeg",
+    "formatOptions": "default",
+    "dpiWidth": "72.000",
+    "dpiHeight": "72.000",
+    "samplesPerPixel": "3",
+    "bitsPerSample": "8",
+    "hasAlpha": "no",
+    "space": "RGB",
+    "profile": "sRGB IEC61966-2.1"
+  }
+}

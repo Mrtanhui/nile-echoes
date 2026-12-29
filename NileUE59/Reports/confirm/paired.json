@@ -1,0 +1,409 @@
+{
+  "method": "1920 × 1080, q1, fixed 60 Hz camera path, scene command buffer, ABBA",
+  "source": "confirm",
+  "perBuild": 6480,
+  "eyeMax": 0.0,
+  "directionMax": 0.0,
+  "before": {
+    "overall": {
+      "name": "all",
+      "label": "合计",
+      "frames": 5760,
+      "gpu_mean": 10.1403,
+      "gpu_p50": 9.96258,
+      "gpu_p95": 13.55062,
+      "gpu_p99": 14.91487,
+      "cpu_mean": 0.4665,
+      "cpu_p95": 0.62529,
+      "exceed16": 4,
+      "triangles": 7444992,
+      "draws": 3368
+    },
+    "scenes": [
+      {
+        "name": "street",
+        "label": "商业街步行",
+        "frames": 960,
+        "gpu_mean": 10.3879,
+        "gpu_p50": 10.22225,
+        "gpu_p95": 12.0935,
+        "gpu_p99": 13.3315,
+        "cpu_mean": 0.5671,
+        "cpu_p95": 0.61121,
+        "exceed16": 0,
+        "triangles": 8984085,
+        "draws": 4478,
+        "positionChange": 3.601,
+        "maxSpeed": 3.02,
+        "modes": [
+          0
+        ]
+      },
+      {
+        "name": "drive",
+        "label": "黄昏驾车",
+        "frames": 960,
+        "gpu_mean": 12.3318,
+        "gpu_p50": 12.18021,
+        "gpu_p95": 14.34837,
+        "gpu_p99": 15.72138,
+        "cpu_mean": 0.6074,
+        "cpu_p95": 0.65758,
+        "exceed16": 3,
+        "triangles": 10724310,
+        "draws": 5335,
+        "positionChange": 10.4731,
+        "maxSpeed": 12.16,
+        "modes": [
+          1
+        ]
+      },
+      {
+        "name": "night",
+        "label": "夜街转头",
+        "frames": 960,
+        "gpu_mean": 10.3835,
+        "gpu_p50": 10.28067,
+        "gpu_p95": 12.59854,
+        "gpu_p99": 13.5655,
+        "cpu_mean": 0.5742,
+        "cpu_p95": 0.62992,
+        "exceed16": 1,
+        "triangles": 9153257,
+        "draws": 4522,
+        "positionChange": 0.0,
+        "maxSpeed": 0.0,
+        "modes": [
+          0
+        ]
+      },
+      {
+        "name": "quay",
+        "label": "码头环视",
+        "frames": 960,
+        "gpu_mean": 11.2124,
+        "gpu_p50": 10.96187,
+        "gpu_p95": 14.64396,
+        "gpu_p99": 15.2405,
+        "cpu_mean": 0.3867,
+        "cpu_p95": 0.46004,
+        "exceed16": 0,
+        "triangles": 6427696,
+        "draws": 2402,
+        "positionChange": 0.0,
+        "maxSpeed": 0.0,
+        "modes": [
+          0
+        ]
+      },
+      {
+        "name": "sail",
+        "label": "日落行船",
+        "frames": 960,
+        "gpu_mean": 8.9641,
+        "gpu_p50": 8.93288,
+        "gpu_p95": 9.4685,
+        "gpu_p99": 9.99487,
+        "cpu_mean": 0.33,
+        "cpu_p95": 0.37667,
+        "exceed16": 0,
+        "triangles": 4785765,
+        "draws": 1736,
+        "positionChange": 38.1954,
+        "maxSpeed": 5.45,
+        "modes": [
+          3
+        ]
+      },
+      {
+        "name": "moon",
+        "label": "夜航第一人称",
+        "frames": 960,
+        "gpu_mean": 7.5622,
+        "gpu_p50": 7.60933,
+        "gpu_p95": 8.29517,
+        "gpu_p99": 8.60013,
+        "cpu_mean": 0.3337,
+        "cpu_p95": 0.38675,
+        "exceed16": 0,
+        "triangles": 4594840,
+        "draws": 1737,
+        "positionChange": 38.1954,
+        "maxSpeed": 5.45,
+        "modes": [
+          3
+        ]
+      }
+    ],
+    "individual": [
+      {
+        "name": "all",
+        "label": "合计",
+        "frames": 2880,
+        "gpu_mean": 10.1051,
+        "gpu_p50": 9.90125,
+        "gpu_p95": 13.517,
+        "gpu_p99": 14.94904,
+        "cpu_mean": 0.4612,
+        "cpu_p95": 0.61525,
+        "exceed16": 2,
+        "triangles": 7444992,
+        "draws": 3368
+      },
+      {
+        "name": "all",
+        "label": "合计",
+        "frames": 2880,
+        "gpu_mean": 10.1755,
+        "gpu_p50": 10.02271,
+        "gpu_p95": 13.57733,
+        "gpu_p99": 14.86962,
+        "cpu_mean": 0.4718,
+        "cpu_p95": 0.63246,
+        "exceed16": 2,
+        "triangles": 7444992,
+        "draws": 3368
+      }
+    ],
+    "peakResidentMiB": [
+      5643.89,
+      5643.73
+    ]
+  },
+  "after": {
+    "overall": {
+      "name": "all",
+      "label": "合计",
+      "frames": 5760,
+      "gpu_mean": 8.0874,
+      "gpu_p50": 7.82558,
+      "gpu_p95": 11.914,
+      "gpu_p99": 13.51454,
+      "cpu_mean": 0.3543,
+      "cpu_p95": 0.45154,
+      "exceed16": 0,
+      "triangles": 3276892,
+      "draws": 1904
+    },
+    "scenes": [
+      {
+        "name": "street",
+        "label": "商业街步行",
+        "frames": 960,
+        "gpu_mean": 9.5622,
+        "gpu_p50": 9.33154,
+        "gpu_p95": 11.32075,
+        "gpu_p99": 12.29267,
+        "cpu_mean": 0.406,
+        "cpu_p95": 0.44621,
+        "exceed16": 0,
+        "triangles": 3781307,
+        "draws": 2296,
+        "positionChange": 3.601,
+        "maxSpeed": 3.02,
+        "modes": [
+          0
+        ],
+        "percent": {
+          "gpu_mean": -7.949,
+          "gpu_p50": -8.713,
+          "gpu_p95": -6.39,
+          "gpu_p99": -7.792,
+          "cpu_mean": -28.408,
+          "cpu_p95": -26.996,
+          "draws": -48.727,
+          "triangles": -57.911
+        }
+      },
+      {
+        "name": "drive",
+        "label": "黄昏驾车",
+        "frames": 960,
+        "gpu_mean": 10.7611,
+        "gpu_p50": 10.502,
+        "gpu_p95": 12.98583,
+        "gpu_p99": 14.15962,
+        "cpu_mean": 0.4418,
+        "cpu_p95": 0.52396,
+        "exceed16": 0,
+        "triangles": 4735723,
+        "draws": 2785,
+        "positionChange": 10.4731,
+        "maxSpeed": 12.16,
+        "modes": [
+          1
+        ],
+        "percent": {
+          "gpu_mean": -12.737,
+          "gpu_p50": -13.778,
+          "gpu_p95": -9.496,
+          "gpu_p99": -9.934,
+          "cpu_mean": -27.264,
+          "cpu_p95": -20.32,
+          "draws": -47.798,
+          "triangles": -55.841
+        }
+      },
+      {
+        "name": "night",
+        "label": "夜街转头",
+        "frames": 960,
+        "gpu_mean": 9.8002,
+        "gpu_p50": 9.89125,
+        "gpu_p95": 12.99225,
+        "gpu_p99": 14.26375,
+        "cpu_mean": 0.4103,
+        "cpu_p95": 0.48654,
+        "exceed16": 0,
+        "triangles": 3863445,
+        "draws": 2328,
+        "positionChange": 0.0,
+        "maxSpeed": 0.0,
+        "modes": [
+          0
+        ],
+        "percent": {
+          "gpu_mean": -5.618,
+          "gpu_p50": -3.788,
+          "gpu_p95": 3.125,
+          "gpu_p99": 5.147,
+          "cpu_mean": -28.544,
+          "cpu_p95": -22.762,
+          "draws": -48.518,
+          "triangles": -57.792
+        }
+      },
+      {
+        "name": "quay",
+        "label": "码头环视",
+        "frames": 960,
+        "gpu_mean": 6.9672,
+        "gpu_p50": 6.64433,
+        "gpu_p95": 9.10587,
+        "gpu_p99": 9.55337,
+        "cpu_mean": 0.3226,
+        "cpu_p95": 0.38796,
+        "exceed16": 0,
+        "triangles": 3225525,
+        "draws": 1584,
+        "positionChange": 0.0,
+        "maxSpeed": 0.0,
+        "modes": [
+          0
+        ],
+        "percent": {
+          "gpu_mean": -37.862,
+          "gpu_p50": -39.387,
+          "gpu_p95": -37.818,
+          "gpu_p99": -37.316,
+          "cpu_mean": -16.576,
+          "cpu_p95": -15.668,
+          "draws": -34.055,
+          "triangles": -49.818
+        }
+      },
+      {
+        "name": "sail",
+        "label": "日落行船",
+        "frames": 960,
+        "gpu_mean": 6.2739,
+        "gpu_p50": 6.16292,
+        "gpu_p95": 6.88875,
+        "gpu_p99": 7.62213,
+        "cpu_mean": 0.2742,
+        "cpu_p95": 0.31125,
+        "exceed16": 0,
+        "triangles": 2061223,
+        "draws": 1229,
+        "positionChange": 38.1954,
+        "maxSpeed": 5.45,
+        "modes": [
+          3
+        ],
+        "percent": {
+          "gpu_mean": -30.011,
+          "gpu_p50": -31.009,
+          "gpu_p95": -27.246,
+          "gpu_p99": -23.74,
+          "cpu_mean": -16.909,
+          "cpu_p95": -17.368,
+          "draws": -29.205,
+          "triangles": -56.93
+        }
+      },
+      {
+        "name": "moon",
+        "label": "夜航第一人称",
+        "frames": 960,
+        "gpu_mean": 5.1595,
+        "gpu_p50": 5.08162,
+        "gpu_p95": 5.7395,
+        "gpu_p99": 6.46117,
+        "cpu_mean": 0.2712,
+        "cpu_p95": 0.31271,
+        "exceed16": 0,
+        "triangles": 1994131,
+        "draws": 1201,
+        "positionChange": 38.1954,
+        "maxSpeed": 5.45,
+        "modes": [
+          3
+        ],
+        "percent": {
+          "gpu_mean": -31.773,
+          "gpu_p50": -33.219,
+          "gpu_p95": -30.809,
+          "gpu_p99": -24.871,
+          "cpu_mean": -18.729,
+          "cpu_p95": -19.144,
+          "draws": -30.858,
+          "triangles": -56.601
+        }
+      }
+    ],
+    "individual": [
+      {
+        "name": "all",
+        "label": "合计",
+        "frames": 2880,
+        "gpu_mean": 8.0912,
+        "gpu_p50": 7.82975,
+        "gpu_p95": 11.87871,
+        "gpu_p99": 13.541,
+        "cpu_mean": 0.3537,
+        "cpu_p95": 0.44717,
+        "exceed16": 0,
+        "triangles": 3276892,
+        "draws": 1904
+      },
+      {
+        "name": "all",
+        "label": "合计",
+        "frames": 2880,
+        "gpu_mean": 8.0836,
+        "gpu_p50": 7.80488,
+        "gpu_p95": 11.92187,
+        "gpu_p99": 13.42679,
+        "cpu_mean": 0.3549,
+        "cpu_p95": 0.45625,
+        "exceed16": 0,
+        "triangles": 3276892,
+        "draws": 1904
+      }
+    ],
+    "peakResidentMiB": [
+      4343.66,
+      4344.12
+    ]
+  },
+  "percent": {
+    "gpu_mean": -20.245,
+    "gpu_p50": -21.45,
+    "gpu_p95": -12.078,
+    "gpu_p99": -9.389,
+    "cpu_mean": -24.051,
+    "cpu_p95": -27.787,
+    "draws": -43.468,
+    "triangles": -55.985
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "actor": "西岸 · 卡里姆 · 芦苇船",
+    "poses": 16,
+    "vertices": 8653,
+    "checks": 3304,
+    "before": 83,
+    "after": 0,
+    "clearance_mm": 6.16
+  },
+  {
+    "actor": "西岸 · 努尔 · 芦苇船",
+    "poses": 16,
+    "vertices": 0,
+    "checks": 69,
+    "before": 0,
+    "after": 0,
+    "clearance_mm": 47.45
+  },
+  {
+    "actor": "西岸 · 萨米尔 · 芦苇船",
+    "poses": 16,
+    "vertices": 0,
+    "checks": 0,
+    "before": 0,
+    "after": 0,
+    "clearance_mm": null
+  },
+  {
+    "actor": "西岸 · 玛雅 · 芦苇船",
+    "poses": 16,
+    "vertices": 0,
+    "checks": 3,
+    "before": 0,
+    "after": 0,
+    "clearance_mm": 76.54
+  }
+]

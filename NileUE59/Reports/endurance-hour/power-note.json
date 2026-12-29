@@ -1,0 +1,6 @@
+{
+  "event": "system_sleep",
+  "sleep_after_launch_s": 2554,
+  "wake_after_launch_s": 5634,
+  "basis": "Relative wall times from launch to system sleep and to the next full wake. Includes short maintenance wakes."
+}

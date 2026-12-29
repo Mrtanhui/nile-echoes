@@ -1,0 +1,91 @@
+{
+  "source": "release-singleextra",
+  "note": "All actions after 1.25s pre-roll, including the first second of every segment. Maximum intervals use unrounded frame times.",
+  "skipped": {
+    "startup": 3,
+    "entry": 0,
+    "steady": 0
+  },
+  "ue": {
+    "total": {
+      "frames": 3240,
+      "seconds": 53.98585,
+      "rate": 59.997,
+      "low1_per_s": 46.003,
+      "p95": 18.674,
+      "p99": 19.653,
+      "max": 30.233,
+      "over33": 0,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "沙地骑行",
+        "max": 30.233
+      },
+      {
+        "route": 2,
+        "label": "运河马车",
+        "max": 23.698
+      },
+      {
+        "route": 3,
+        "label": "店内环视",
+        "max": 26.838
+      },
+      {
+        "route": 4,
+        "label": "吉萨近景",
+        "max": 23.648
+      },
+      {
+        "route": 5,
+        "label": "夕照转桨",
+        "max": 22.667
+      }
+    ]
+  },
+  "scene": {
+    "total": {
+      "frames": 3240,
+      "seconds": 53.98405,
+      "rate": 59.999,
+      "low1_per_s": 42.499,
+      "p95": 20.375,
+      "p99": 22.455,
+      "max": 30.43,
+      "over33": 0,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "沙地骑行",
+        "max": 19.55
+      },
+      {
+        "route": 2,
+        "label": "运河马车",
+        "max": 30.43
+      },
+      {
+        "route": 3,
+        "label": "店内环视",
+        "max": 24.516
+      },
+      {
+        "route": 4,
+        "label": "吉萨近景",
+        "max": 22.977
+      },
+      {
+        "route": 5,
+        "label": "夕照转桨",
+        "max": 23.658
+      }
+    ]
+  }
+}

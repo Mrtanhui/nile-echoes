@@ -1,0 +1,488 @@
+{
+  "source": "endurance-hour",
+  "first_segment": 181,
+  "method": "CAMetalDrawable.presentedTime",
+  "measured_segments": 0,
+  "coverage": [
+    {
+      "segment": 181,
+      "trial": 13.98311,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 182,
+      "trial": 13.98312,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 183,
+      "trial": 13.98389,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 184,
+      "trial": 13.97967,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 185,
+      "trial": 13.98334,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 186,
+      "trial": 13.98256,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 187,
+      "trial": 13.98326,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 188,
+      "trial": 13.98496,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 189,
+      "trial": 13.98246,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 190,
+      "trial": 13.97752,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 191,
+      "trial": 13.98685,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 192,
+      "trial": 13.98336,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 193,
+      "trial": 13.98311,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 194,
+      "trial": 13.99319,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 195,
+      "trial": 13.98241,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 196,
+      "trial": 13.98331,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 197,
+      "trial": 13.97916,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 198,
+      "trial": 13.98425,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 199,
+      "trial": 13.98434,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 200,
+      "trial": 13.98069,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 201,
+      "trial": 13.98332,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 202,
+      "trial": 13.97255,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 203,
+      "trial": 13.98315,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 204,
+      "trial": 13.98295,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 0,
+      "complete": false
+    },
+    {
+      "segment": 205,
+      "trial": 13.99035,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 704,
+      "complete": false
+    },
+    {
+      "segment": 206,
+      "trial": 13.98327,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 207,
+      "trial": 13.98376,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 208,
+      "trial": 13.98038,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 837,
+      "complete": false
+    },
+    {
+      "segment": 209,
+      "trial": 13.98644,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 839,
+      "complete": false
+    },
+    {
+      "segment": 210,
+      "trial": 13.98331,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 211,
+      "trial": 13.98293,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 212,
+      "trial": 13.97843,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 836,
+      "complete": false
+    },
+    {
+      "segment": 213,
+      "trial": 13.9834,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 214,
+      "trial": 13.9825,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 215,
+      "trial": 13.97848,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 836,
+      "complete": false
+    },
+    {
+      "segment": 216,
+      "trial": 13.98336,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 217,
+      "trial": 13.98335,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 218,
+      "trial": 13.98322,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 219,
+      "trial": 13.98341,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 220,
+      "trial": 13.98312,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 221,
+      "trial": 13.98641,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 839,
+      "complete": false
+    },
+    {
+      "segment": 222,
+      "trial": 13.98268,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 223,
+      "trial": 13.98323,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 224,
+      "trial": 13.98324,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 225,
+      "trial": 13.97197,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 839,
+      "complete": false
+    },
+    {
+      "segment": 226,
+      "trial": 13.98252,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 227,
+      "trial": 13.98322,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 228,
+      "trial": 13.98342,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 229,
+      "trial": 13.98349,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 230,
+      "trial": 13.98261,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 231,
+      "trial": 13.98369,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 232,
+      "trial": 13.99538,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 802,
+      "complete": false
+    },
+    {
+      "segment": 233,
+      "trial": 13.98372,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 234,
+      "trial": 13.98265,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 235,
+      "trial": 13.98327,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 236,
+      "trial": 13.98715,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 237,
+      "trial": 13.98366,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 238,
+      "trial": 13.97403,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 839,
+      "complete": false
+    },
+    {
+      "segment": 239,
+      "trial": 13.98359,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 840,
+      "complete": false
+    },
+    {
+      "segment": 240,
+      "trial": 13.9837,
+      "positive": 0.0,
+      "timestamps": 0,
+      "zero": 839,
+      "complete": false
+    }
+  ]
+}

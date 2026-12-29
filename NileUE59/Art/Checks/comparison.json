@@ -1,0 +1,104 @@
+{
+  "pageName": "四景对照.html",
+  "results": [
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 960,
+      "contentWidth": 1440,
+      "shots": [
+        [
+          "01",
+          3840,
+          2160
+        ],
+        [
+          "02",
+          3840,
+          2160
+        ],
+        [
+          "03",
+          3840,
+          2160
+        ],
+        [
+          "04",
+          3840,
+          2160
+        ]
+      ]
+    },
+    {
+      "label": "mobile",
+      "width": 393,
+      "height": 852,
+      "contentWidth": 393,
+      "shots": [
+        [
+          "01",
+          3840,
+          2160
+        ],
+        [
+          "02",
+          3840,
+          2160
+        ],
+        [
+          "03",
+          3840,
+          2160
+        ],
+        [
+          "04",
+          3840,
+          2160
+        ]
+      ]
+    },
+    {
+      "label": "tablet",
+      "width": 768,
+      "height": 1024,
+      "contentWidth": 768,
+      "shots": [
+        [
+          "01",
+          3840,
+          2160
+        ],
+        [
+          "02",
+          3840,
+          2160
+        ],
+        [
+          "03",
+          3840,
+          2160
+        ],
+        [
+          "04",
+          3840,
+          2160
+        ]
+      ]
+    }
+  ],
+  "issues": [],
+  "verified": [
+    "sources",
+    "PNG dimensions",
+    "links",
+    "position",
+    "controls",
+    "zoom",
+    "detail alignment",
+    "full view",
+    "keyboard",
+    "overflow",
+    "per-shot URL hashes",
+    "reload"
+  ]
+}

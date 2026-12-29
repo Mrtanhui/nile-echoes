@@ -1,0 +1,156 @@
+{
+  "summary": {
+    "candidates": 5192,
+    "merged": 2920,
+    "faces": 26898,
+    "open_edges_before": 7450,
+    "open_edges_after": 2338,
+    "key_pairs": 277400
+  },
+  "garments": {
+    "modern": [
+      {
+        "mesh": 2238,
+        "role": "相馆 · 卡里姆 · 行走与表演",
+        "frames": 95,
+        "panels": {
+          "hand-stitched satchel": {
+            "candidates": 1016,
+            "merged": 608,
+            "faces": 2566,
+            "open_edges_before": 1518,
+            "open_edges_after": 510,
+            "key_pairs": 57760
+          },
+          "丝线衬衣": {
+            "candidates": 410,
+            "merged": 210,
+            "faces": 3088,
+            "open_edges_before": 540,
+            "open_edges_after": 140,
+            "key_pairs": 19950
+          },
+          "牛仔裤": {
+            "candidates": 126,
+            "merged": 64,
+            "faces": 1712,
+            "open_edges_before": 184,
+            "open_edges_after": 62,
+            "key_pairs": 6080
+          }
+        }
+      },
+      {
+        "mesh": 2239,
+        "role": "相馆 · 努尔 · 行走与表演",
+        "frames": 95,
+        "panels": {
+          "hand-stitched satchel": {
+            "candidates": 1016,
+            "merged": 608,
+            "faces": 2566,
+            "open_edges_before": 1518,
+            "open_edges_after": 510,
+            "key_pairs": 57760
+          },
+          "丝线衬衣": {
+            "candidates": 410,
+            "merged": 210,
+            "faces": 3088,
+            "open_edges_before": 540,
+            "open_edges_after": 140,
+            "key_pairs": 19950
+          },
+          "牛仔裤": {
+            "candidates": 126,
+            "merged": 64,
+            "faces": 1712,
+            "open_edges_before": 184,
+            "open_edges_after": 62,
+            "key_pairs": 6080
+          }
+        }
+      },
+      {
+        "mesh": 2240,
+        "role": "相馆 · 萨米尔 · 行走与表演",
+        "frames": 95,
+        "panels": {
+          "丝线衬衣": {
+            "candidates": 410,
+            "merged": 210,
+            "faces": 3088,
+            "open_edges_before": 540,
+            "open_edges_after": 140,
+            "key_pairs": 19950
+          },
+          "牛仔裤": {
+            "candidates": 126,
+            "merged": 64,
+            "faces": 1712,
+            "open_edges_before": 184,
+            "open_edges_after": 62,
+            "key_pairs": 6080
+          }
+        }
+      },
+      {
+        "mesh": 2241,
+        "role": "相馆 · 玛雅 · 行走与表演",
+        "frames": 95,
+        "panels": {
+          "hand-stitched satchel": {
+            "candidates": 1016,
+            "merged": 608,
+            "faces": 2566,
+            "open_edges_before": 1518,
+            "open_edges_after": 510,
+            "key_pairs": 57760
+          },
+          "丝线衬衣": {
+            "candidates": 410,
+            "merged": 210,
+            "faces": 3088,
+            "open_edges_before": 540,
+            "open_edges_after": 140,
+            "key_pairs": 19950
+          },
+          "牛仔裤": {
+            "candidates": 126,
+            "merged": 64,
+            "faces": 1712,
+            "open_edges_before": 184,
+            "open_edges_after": 62,
+            "key_pairs": 6080
+          }
+        }
+      }
+    ],
+    "old": [
+      {
+        "mesh": 1540,
+        "role": "西岸 · 卡里姆 · 行走与表演",
+        "frames": 97,
+        "panels": {}
+      },
+      {
+        "mesh": 1541,
+        "role": "西岸 · 努尔 · 行走与表演",
+        "frames": 97,
+        "panels": {}
+      },
+      {
+        "mesh": 1542,
+        "role": "西岸 · 萨米尔 · 行走与表演",
+        "frames": 97,
+        "panels": {}
+      },
+      {
+        "mesh": 1543,
+        "role": "西岸 · 玛雅 · 行走与表演",
+        "frames": 97,
+        "panels": {}
+      }
+    ]
+  }
+}

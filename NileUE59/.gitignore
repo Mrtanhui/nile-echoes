@@ -1,0 +1,35 @@
+# Local Unreal and Metal tool output. Do not publish editor caches or user data.
+/Build/
+/Game/Saved/
+/Game/Intermediate/
+/Game/DerivedDataCache/
+/Game/Binaries/
+/Game/*.xcworkspace/
+/Game/*.xcodeproj/
+/Bridge/Build/
+/Bridge/libNileBridge.a
+/Verification/Build/
+/Reports/*/TestProfile/
+/Reports/*/console.log
+/Reports/*/launch.txt
+/Reports/*/UE.log
+/Reports/*/frame-*.png
+/Reports/**/crash*
+*.projectstore
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.dSYM
+.DS_Store
+__pycache__/
+# The locally signed release and complete media are delivered together outside the source tree in source control.
+/Delivery/*.app/
+/Delivery/游戏相册/
+/Delivery/Blender/
+/Delivery/画面/
+/Delivery/实机漫游.mp4
+/Reports/Trials-rc7/
+/Reports/Trials-rc8/
+/尼罗河回声-两颗星-*.zip
+/尼罗河回声-两颗星-*.zip.part
+/尼罗河回声-两颗星-*.zip.sha256

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>尼罗河回声 · 场景核对</title>
+<style>
+:root{color-scheme:dark;--sand:#e2ba7e;--dim:#a3b5ba;--fine:#304044;--paper:#ebebe2}
+*{box-sizing:border-box}body{margin:0;background:#101b1e;color:var(--paper);font:15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1580px;margin:auto;padding:28px clamp(14px,3.6vw,56px) 30px}header,.rail,nav,.legend,footer,.line,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,.line,footer{justify-content:space-between}header{padding-bottom:19px;border-bottom:1px solid var(--fine)}.kicker,.index{color:var(--sand);font:500 11px/1.5 ui-monospace,monospace;letter-spacing:.18em}.index{font-size:13px;letter-spacing:.07em}h1,h2,p,figure{margin:0}h1,h2{font-family:"Songti SC",STSong,serif;font-weight:500;line-height:1.3}h1{font-size:clamp(25px,2.5vw,35px);letter-spacing:.06em;margin-top:4px}h2{font-size:clamp(23px,2vw,32px)}.rail{gap:0;border:1px solid #536367;border-radius:4px;overflow:hidden}button,a{font:inherit;color:inherit;cursor:pointer}button{border:0;background:none;padding:8px 14px;border-radius:3px}button:hover{background:#25393c}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--sand);outline-offset:-3px}.rail button[aria-pressed=true]{background:var(--sand);color:#182327}.rail button{border-radius:0;padding:10px 23px}
+nav{gap:5px;padding:14px 0 20px}nav button{color:#c7d5d3}nav [aria-pressed=true]{background:#253b3f;color:var(--sand)}.line{padding-bottom:13px}.line>div:first-child{display:flex;align-items:center;gap:12px}.meta{font-size:13px;letter-spacing:.035em;color:var(--dim)}figure{position:relative;width:100%;aspect-ratio:16 / 9;background:#18282a;overflow:hidden;isolation:isolate;--split:50%}img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;user-select:none}#b{clip-path:inset(0 0 0 var(--split))}.drag input{position:absolute;inset:0;appearance:none;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}.drag:focus-within::after{content:"";position:absolute;inset:0;border:2px solid var(--sand);pointer-events:none}.knob{position:absolute;inset:0 auto 0 var(--split);width:1px;background:white;pointer-events:none;box-shadow:0 0 2px #101a1d}.knob::after{content:"◂   ▸";position:absolute;top:50%;background:#172226df;border:1px solid white;border-radius:99px;transform:translate(-50%,-50%);display:grid;place-items:center;width:42px;height:42px;font-size:17px;white-space:pre}.tag{position:absolute;top:14px;font-size:13px;padding:5px 11px;background:#101a1de0;border-radius:2px;pointer-events:none}#at{left:14px}#bt{right:14px}.legend{padding:15px 0 21px;justify-content:space-between;font-size:14px;color:#c1cfce}.links{color:var(--sand);font-size:13px}a{text-decoration:none;border-bottom:1px solid #a4855c;padding:3px 0}footer{border-top:1px solid var(--fine);padding-top:16px;color:var(--dim);font-size:13px}.fine{letter-spacing:.025em;font-size:12px;color:#8fa5a9;margin-top:8px}.line .meta{font-family:ui-monospace,monospace}.err{position:absolute;top:50%;width:100%;text-align:center}
+[hidden]{display:none!important}@media(min-width:1120px){figure{max-height:calc(100svh - 292px);width:auto;max-width:100%;margin:auto}.line,.legend{max-width:min(calc((100svh - 292px) * 1.77778),100%);margin:auto}}@media(max-width:660px){main{padding-top:17px}.rail{width:100%}.rail button{flex:1;font-size:14px;padding:9px 4px}nav{padding:10px 0 14px;gap:2px}nav button{font-size:14px;padding:6px 8px}.meta{font-size:12px}.line{gap:5px}.line>div:first-child{width:100%}.legend{gap:9px;align-items:flex-start;font-size:13px}.tag{font-size:11px;top:8px;padding:3px 6px}#at{left:8px}#bt{right:8px}.knob::after{width:32px;height:32px;font-size:14px}.links{gap:18px}footer{gap:7px}}
+</style>
+<main>
+<header><div><div class="kicker">NILE ECHOES &nbsp; / &nbsp; UE 5.9</div><h1>尼罗河回声 · 场景核对</h1></div>
+<div class="rail" aria-label="选择时代"><button id="modern" aria-pressed="true">现代 · 商业街</button><button id="old" aria-pressed="false">古代 · 港区</button></div></header>
+<nav aria-label="机位"></nav>
+<div class="line"><div><span class="index"></span><h2></h2></div><div class="meta"></div></div>
+<figure><img id="a" draggable="false" alt=""><img id="b" draggable="false" alt=""><div class="tag" id="at"></div><div class="tag" id="bt"></div>
+<div class="drag"><input aria-label="拖动对比线" type="range" min="0" max="100" value="50"><div class="knob"></div></div><p hidden class="err">未找到图像，请保留同目录的 Captures 文件夹</p></figure>
+<div class="legend"><p id="hint" aria-live="polite"></p><div class="links"></div></div>
+<footer><p id="numbers"></p><p>UE 原生编辑器实拍　1920 × 1080</p></footer>
+<p class="fine">人物保持取样时刻的姿势。这里展示工作坊关卡，游戏运行时的光影与动画请在试玩中查看。</p>
+</main>
+<script>
+const data=__NILE_PROOF__
+const q=s=>document.querySelector(s)
+let era='modern'
+const split=q('input')
+function slide(){q('figure').style.setProperty('--split',split.value+'%')}
+split.oninput=slide
+for(const id of ['a','b'])q('#'+id).onerror=()=>q('.err').hidden=false
+function openView(index){
+ const d=data[era],group=d.groups[index],pair=group.frames.length===2,f=group.frames[0]
+ Array.from(q('nav').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
+ q('h2').textContent=group.title
+ q('.index').textContent=String(index+1).padStart(2,'0')
+ q('.meta').textContent=d.map+'   /   视场角 '+f.fov+'°'
+ q('.err').hidden=true
+ q('#b').hidden=q('#bt').hidden=q('.drag').hidden=!pair
+ q('.links').replaceChildren()
+ for(const [i,x] of group.frames.entries()){
+   const slot=i?'b':'a'
+   q('#'+slot).src=x.src
+   q('#'+slot).alt=group.title+' · '+x.label
+   q('#'+slot+'t').textContent=x.label
+   const link=document.createElement('a')
+   link.textContent=x.label+'原图 ↗'
+   link.href=x.src
+   link.target='_blank'
+   link.rel='noopener'
+   q('.links').appendChild(link)
+ }
+ split.value=50
+ slide()
+ q('#hint').textContent=group.shift?'拖动分界线观察视差。相机右移后，'+d.points+' 个采样点中有 '+d.depth+' 个的深度变化超过 0.8 厘米。':pair?'拖动分界线，比较同一视角在不同时段的光影。':'UE 相机坐标　'+f.eye_m.join('  /  ')+' 米'
+ q('#numbers').textContent=d.objects.toLocaleString('zh-CN')+' 个原场景实例　·　'+d.mesh+' 个网格　·　'+d.cameras+' 台摄像机'
+}
+function switchEra(value){
+ era=value
+ for(const e in data)q('#'+e).setAttribute('aria-pressed',e===era)
+ q('nav').replaceChildren()
+ data[era].groups.forEach((x,i)=>{
+   const b=document.createElement('button')
+   b.textContent=x.title
+   b.onclick=()=>openView(i)
+   q('nav').appendChild(b)
+ })
+ openView(0)
+}
+for(const e in data)q('#'+e).onclick=()=>switchEra(e)
+switchEra('modern')
+</script>
+</html>

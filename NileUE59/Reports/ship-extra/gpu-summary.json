@@ -1,0 +1,1121 @@
+{
+  "source": "ship-extra",
+  "method": "MTLCommandBuffer.GPUEndTime, scene + HUD, before UE finish pass",
+  "overall": {
+    "seconds": 143.6939,
+    "samples": 8640,
+    "intervals": 8622,
+    "zero": 0,
+    "duplicates": 0,
+    "fps": 60.003,
+    "unique_fps": 60.003,
+    "p50": 16.624,
+    "p95": 20.805,
+    "p99": 22.535,
+    "unique_p95": 20.805,
+    "unique_p99": 22.535,
+    "low1_per_s": 41.857,
+    "worst": 29.372,
+    "over25": 14,
+    "over33": 0,
+    "over50": 0,
+    "full": 84.14,
+    "width": [
+      1664,
+      1920
+    ],
+    "widths": {
+      "1920": 7270,
+      "1664": 481,
+      "1792": 889
+    },
+    "display": [
+      "1920×1080"
+    ],
+    "gpu_p50": 12.968,
+    "gpu_p95": 16.853,
+    "mean_triangles": 3583942,
+    "mean_draws": 1753,
+    "engine_attempts": 8640,
+    "skipped": 0,
+    "engine_p95": 18.43,
+    "gpu_mean": 12.757
+  },
+  "scenes": [
+    {
+      "name": "cockpit",
+      "label": "夜间驾驶舱",
+      "seconds": 23.9403,
+      "samples": 1440,
+      "intervals": 1437,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.024,
+      "unique_fps": 60.024,
+      "p50": 16.644,
+      "p95": 20.141,
+      "p99": 22.929,
+      "unique_p95": 20.141,
+      "unique_p99": 22.929,
+      "low1_per_s": 42.044,
+      "worst": 25.584,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 66.67,
+      "width": [
+        1664,
+        1920
+      ],
+      "widths": {
+        "1920": 960,
+        "1664": 304,
+        "1792": 176
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 12.479,
+      "gpu_p95": 16.439,
+      "mean_triangles": 6888435,
+      "mean_draws": 4055,
+      "engine_attempts": 1440,
+      "skipped": 0,
+      "engine_p95": 18.45,
+      "gpu_mean": 12.876
+    },
+    {
+      "name": "horse",
+      "label": "沙地骑行",
+      "seconds": 23.9598,
+      "samples": 1440,
+      "intervals": 1437,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.975,
+      "unique_fps": 59.975,
+      "p50": 16.699,
+      "p95": 21.48,
+      "p99": 23.342,
+      "unique_p95": 21.48,
+      "unique_p99": 23.342,
+      "low1_per_s": 40.335,
+      "worst": 29.372,
+      "over25": 4,
+      "over33": 0,
+      "over50": 0,
+      "full": 91.32,
+      "width": [
+        1792,
+        1920
+      ],
+      "widths": {
+        "1920": 1315,
+        "1792": 125
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 12.037,
+      "gpu_p95": 15.818,
+      "mean_triangles": 1272505,
+      "mean_draws": 406,
+      "engine_attempts": 1440,
+      "skipped": 0,
+      "engine_p95": 18.44,
+      "gpu_mean": 11.432
+    },
+    {
+      "name": "cart",
+      "label": "运河马车",
+      "seconds": 23.9421,
+      "samples": 1440,
+      "intervals": 1437,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.02,
+      "unique_fps": 60.02,
+      "p50": 16.524,
+      "p95": 21.136,
+      "p99": 22.324,
+      "unique_p95": 21.136,
+      "unique_p99": 22.324,
+      "low1_per_s": 42.809,
+      "worst": 25.937,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 57.78,
+      "width": [
+        1664,
+        1920
+      ],
+      "widths": {
+        "1920": 832,
+        "1792": 431,
+        "1664": 177
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 12.042,
+      "gpu_p95": 16.864,
+      "mean_triangles": 4018259,
+      "mean_draws": 1610,
+      "engine_attempts": 1440,
+      "skipped": 0,
+      "engine_p95": 18.439,
+      "gpu_mean": 11.69
+    },
+    {
+      "name": "room",
+      "label": "店内环视",
+      "seconds": 23.946,
+      "samples": 1440,
+      "intervals": 1437,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.01,
+      "unique_fps": 60.01,
+      "p50": 16.573,
+      "p95": 21.312,
+      "p99": 22.801,
+      "unique_p95": 21.312,
+      "unique_p99": 22.801,
+      "low1_per_s": 41.472,
+      "worst": 29.224,
+      "over25": 3,
+      "over33": 0,
+      "over50": 0,
+      "full": 89.1,
+      "width": [
+        1792,
+        1920
+      ],
+      "widths": {
+        "1920": 1283,
+        "1792": 157
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.369,
+      "gpu_p95": 17.92,
+      "mean_triangles": 2665896,
+      "mean_draws": 1474,
+      "engine_attempts": 1440,
+      "skipped": 0,
+      "engine_p95": 18.468,
+      "gpu_mean": 12.904
+    },
+    {
+      "name": "giza",
+      "label": "吉萨近景",
+      "seconds": 23.9605,
+      "samples": 1440,
+      "intervals": 1437,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.974,
+      "unique_fps": 59.974,
+      "p50": 16.594,
+      "p95": 19.865,
+      "p99": 21.545,
+      "unique_p95": 19.865,
+      "unique_p99": 21.545,
+      "low1_per_s": 42.932,
+      "worst": 28.09,
+      "over25": 3,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 1440
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 14.188,
+      "gpu_p95": 16.361,
+      "mean_triangles": 3178095,
+      "mean_draws": 1227,
+      "engine_attempts": 1440,
+      "skipped": 0,
+      "engine_p95": 18.378,
+      "gpu_mean": 13.977
+    },
+    {
+      "name": "bend",
+      "label": "夕照转桨",
+      "seconds": 23.9451,
+      "samples": 1440,
+      "intervals": 1437,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.012,
+      "unique_fps": 60.012,
+      "p50": 16.689,
+      "p95": 20.11,
+      "p99": 21.868,
+      "unique_p95": 20.11,
+      "unique_p99": 21.868,
+      "low1_per_s": 44.556,
+      "worst": 24.003,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 1440
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.435,
+      "gpu_p95": 17.134,
+      "mean_triangles": 3480462,
+      "mean_draws": 1746,
+      "engine_attempts": 1440,
+      "skipped": 0,
+      "engine_p95": 18.384,
+      "gpu_mean": 13.661
+    }
+  ],
+  "loops": [
+    {
+      "seconds": 47.9099,
+      "samples": 2880,
+      "intervals": 2874,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.988,
+      "unique_fps": 59.988,
+      "p50": 16.664,
+      "p95": 21.166,
+      "p99": 22.391,
+      "unique_p95": 21.166,
+      "unique_p99": 22.391,
+      "low1_per_s": 43.058,
+      "worst": 27.318,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 2880
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 11.344,
+      "gpu_p95": 15.277,
+      "mean_triangles": 3595432,
+      "mean_draws": 1757,
+      "engine_attempts": 2880,
+      "skipped": 0,
+      "engine_p95": 18.467,
+      "gpu_mean": 10.669
+    },
+    {
+      "seconds": 47.8902,
+      "samples": 2880,
+      "intervals": 2874,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.012,
+      "unique_fps": 60.012,
+      "p50": 16.575,
+      "p95": 20.574,
+      "p99": 23.077,
+      "unique_p95": 20.574,
+      "unique_p99": 23.077,
+      "low1_per_s": 41.201,
+      "worst": 28.09,
+      "over25": 7,
+      "over33": 0,
+      "over50": 0,
+      "full": 74.55,
+      "width": [
+        1664,
+        1920
+      ],
+      "widths": {
+        "1664": 304,
+        "1792": 429,
+        "1920": 2147
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.47,
+      "gpu_p95": 17.315,
+      "mean_triangles": 3578655,
+      "mean_draws": 1751,
+      "engine_attempts": 2880,
+      "skipped": 0,
+      "engine_p95": 18.359,
+      "gpu_mean": 13.617
+    },
+    {
+      "seconds": 47.8938,
+      "samples": 2880,
+      "intervals": 2874,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.008,
+      "unique_fps": 60.008,
+      "p50": 16.625,
+      "p95": 20.624,
+      "p99": 22.597,
+      "unique_p95": 20.624,
+      "unique_p99": 22.597,
+      "low1_per_s": 41.501,
+      "worst": 29.372,
+      "over25": 5,
+      "over33": 0,
+      "over50": 0,
+      "full": 77.88,
+      "width": [
+        1664,
+        1920
+      ],
+      "widths": {
+        "1920": 2243,
+        "1664": 177,
+        "1792": 460
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.907,
+      "gpu_p95": 17.397,
+      "mean_triangles": 3577740,
+      "mean_draws": 1750,
+      "engine_attempts": 2880,
+      "skipped": 0,
+      "engine_p95": 18.439,
+      "gpu_mean": 13.985
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "seconds": 7.9841,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.994,
+      "unique_fps": 59.994,
+      "p50": 16.721,
+      "p95": 21.683,
+      "p99": 23.389,
+      "unique_p95": 21.683,
+      "unique_p99": 23.389,
+      "low1_per_s": 42.482,
+      "worst": 23.76,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 11.683,
+      "gpu_p95": 13.323,
+      "mean_triangles": 6897013,
+      "mean_draws": 4055,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.542,
+      "gpu_mean": 11.85
+    },
+    {
+      "index": 1,
+      "seconds": 7.9848,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.989,
+      "unique_fps": 59.989,
+      "p50": 16.692,
+      "p95": 21.431,
+      "p99": 22.174,
+      "unique_p95": 21.431,
+      "unique_p99": 22.174,
+      "low1_per_s": 44.405,
+      "worst": 23.042,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 7.596,
+      "gpu_p95": 9.803,
+      "mean_triangles": 1272436,
+      "mean_draws": 406,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.384,
+      "gpu_mean": 7.667
+    },
+    {
+      "index": 2,
+      "seconds": 7.9828,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.004,
+      "unique_fps": 60.004,
+      "p50": 16.463,
+      "p95": 21.674,
+      "p99": 22.311,
+      "unique_p95": 21.674,
+      "unique_p99": 22.311,
+      "low1_per_s": 42.364,
+      "worst": 25.937,
+      "over25": 1,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 7.715,
+      "gpu_p95": 8.828,
+      "mean_triangles": 4018258,
+      "mean_draws": 1611,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.503,
+      "gpu_mean": 7.821
+    },
+    {
+      "index": 3,
+      "seconds": 7.9839,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.996,
+      "unique_fps": 59.996,
+      "p50": 16.636,
+      "p95": 21.582,
+      "p99": 22.476,
+      "unique_p95": 21.582,
+      "unique_p99": 22.476,
+      "low1_per_s": 43.955,
+      "worst": 23.112,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 9.296,
+      "gpu_p95": 13.984,
+      "mean_triangles": 2662282,
+      "mean_draws": 1472,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.518,
+      "gpu_mean": 9.738
+    },
+    {
+      "index": 4,
+      "seconds": 7.9858,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.981,
+      "unique_fps": 59.981,
+      "p50": 16.664,
+      "p95": 19.382,
+      "p99": 21.286,
+      "unique_p95": 19.382,
+      "unique_p99": 21.286,
+      "low1_per_s": 43.695,
+      "worst": 27.318,
+      "over25": 1,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.181,
+      "gpu_p95": 16.227,
+      "mean_triangles": 3177887,
+      "mean_draws": 1227,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.472,
+      "gpu_mean": 13.309
+    },
+    {
+      "index": 5,
+      "seconds": 7.9884,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.962,
+      "unique_fps": 59.962,
+      "p50": 16.736,
+      "p95": 19.697,
+      "p99": 22.051,
+      "unique_p95": 19.697,
+      "unique_p99": 22.051,
+      "low1_per_s": 44.327,
+      "worst": 23.781,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.339,
+      "gpu_p95": 16.702,
+      "mean_triangles": 3544714,
+      "mean_draws": 1774,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.411,
+      "gpu_mean": 13.625
+    },
+    {
+      "index": 6,
+      "seconds": 7.9712,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.091,
+      "unique_fps": 60.091,
+      "p50": 16.55,
+      "p95": 20.687,
+      "p99": 23.699,
+      "unique_p95": 20.687,
+      "unique_p99": 23.699,
+      "low1_per_s": 40.626,
+      "worst": 25.584,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 0.0,
+      "width": [
+        1664,
+        1792
+      ],
+      "widths": {
+        "1664": 304,
+        "1792": 176
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.159,
+      "gpu_p95": 19.586,
+      "mean_triangles": 6884881,
+      "mean_draws": 4055,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.529,
+      "gpu_mean": 14.003
+    },
+    {
+      "index": 7,
+      "seconds": 7.9882,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.964,
+      "unique_fps": 59.964,
+      "p50": 16.755,
+      "p95": 21.416,
+      "p99": 23.79,
+      "unique_p95": 21.416,
+      "unique_p99": 23.79,
+      "low1_per_s": 40.179,
+      "worst": 26.405,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 73.96,
+      "width": [
+        1792,
+        1920
+      ],
+      "widths": {
+        "1792": 125,
+        "1920": 355
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.063,
+      "gpu_p95": 15.626,
+      "mean_triangles": 1272760,
+      "mean_draws": 406,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.354,
+      "gpu_mean": 13.016
+    },
+    {
+      "index": 8,
+      "seconds": 7.9829,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.003,
+      "unique_fps": 60.003,
+      "p50": 16.647,
+      "p95": 19.789,
+      "p99": 21.256,
+      "unique_p95": 19.789,
+      "unique_p99": 21.256,
+      "low1_per_s": 46.567,
+      "worst": 22.04,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 73.33,
+      "width": [
+        1792,
+        1920
+      ],
+      "widths": {
+        "1792": 128,
+        "1920": 352
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 12.622,
+      "gpu_p95": 15.238,
+      "mean_triangles": 4018174,
+      "mean_draws": 1610,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.308,
+      "gpu_mean": 12.592
+    },
+    {
+      "index": 9,
+      "seconds": 7.986,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.98,
+      "unique_fps": 59.98,
+      "p50": 16.307,
+      "p95": 21.327,
+      "p99": 23.437,
+      "unique_p95": 21.327,
+      "unique_p99": 23.437,
+      "low1_per_s": 41.608,
+      "worst": 26.042,
+      "over25": 1,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 14.762,
+      "gpu_p95": 18.369,
+      "mean_triangles": 2667991,
+      "mean_draws": 1474,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.425,
+      "gpu_mean": 14.587
+    },
+    {
+      "index": 10,
+      "seconds": 7.9837,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.997,
+      "unique_fps": 59.997,
+      "p50": 16.496,
+      "p95": 19.853,
+      "p99": 22.155,
+      "unique_p95": 19.853,
+      "unique_p99": 22.155,
+      "low1_per_s": 39.991,
+      "worst": 28.09,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 14.672,
+      "gpu_p95": 16.417,
+      "mean_triangles": 3178192,
+      "mean_draws": 1227,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.287,
+      "gpu_mean": 14.57
+    },
+    {
+      "index": 11,
+      "seconds": 7.9782,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.038,
+      "unique_fps": 60.038,
+      "p50": 16.659,
+      "p95": 19.966,
+      "p99": 21.386,
+      "unique_p95": 19.966,
+      "unique_p99": 21.386,
+      "low1_per_s": 44.948,
+      "worst": 24.003,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 12.88,
+      "gpu_p95": 16.105,
+      "mean_triangles": 3449931,
+      "mean_draws": 1733,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.345,
+      "gpu_mean": 12.931
+    },
+    {
+      "index": 12,
+      "seconds": 7.985,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.988,
+      "unique_fps": 59.988,
+      "p50": 16.648,
+      "p95": 18.861,
+      "p99": 19.553,
+      "unique_p95": 18.861,
+      "unique_p99": 19.553,
+      "low1_per_s": 50.2,
+      "worst": 20.215,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 12.781,
+      "gpu_p95": 13.849,
+      "mean_triangles": 6883412,
+      "mean_draws": 4054,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.422,
+      "gpu_mean": 12.774
+    },
+    {
+      "index": 13,
+      "seconds": 7.9869,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.973,
+      "unique_fps": 59.973,
+      "p50": 16.684,
+      "p95": 21.773,
+      "p99": 24.344,
+      "unique_p95": 21.773,
+      "unique_p99": 24.344,
+      "low1_per_s": 38.935,
+      "worst": 29.372,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 13.753,
+      "gpu_p95": 16.522,
+      "mean_triangles": 1272319,
+      "mean_draws": 406,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.509,
+      "gpu_mean": 13.613
+    },
+    {
+      "index": 14,
+      "seconds": 7.9764,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.052,
+      "unique_fps": 60.052,
+      "p50": 16.45,
+      "p95": 21.0,
+      "p99": 23.192,
+      "unique_p95": 21.0,
+      "unique_p99": 23.192,
+      "low1_per_s": 41.767,
+      "worst": 25.216,
+      "over25": 1,
+      "over33": 0,
+      "over50": 0,
+      "full": 0.0,
+      "width": [
+        1664,
+        1792
+      ],
+      "widths": {
+        "1664": 177,
+        "1792": 303
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 14.837,
+      "gpu_p95": 18.213,
+      "mean_triangles": 4018346,
+      "mean_draws": 1610,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.537,
+      "gpu_mean": 14.656
+    },
+    {
+      "index": 15,
+      "seconds": 7.9761,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.054,
+      "unique_fps": 60.054,
+      "p50": 16.616,
+      "p95": 20.984,
+      "p99": 22.924,
+      "unique_p95": 20.984,
+      "unique_p99": 22.924,
+      "low1_per_s": 39.53,
+      "worst": 29.224,
+      "over25": 2,
+      "over33": 0,
+      "over50": 0,
+      "full": 67.29,
+      "width": [
+        1792,
+        1920
+      ],
+      "widths": {
+        "1792": 157,
+        "1920": 323
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 14.348,
+      "gpu_p95": 18.245,
+      "mean_triangles": 2667414,
+      "mean_draws": 1474,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.465,
+      "gpu_mean": 14.386
+    },
+    {
+      "index": 16,
+      "seconds": 7.991,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 59.942,
+      "unique_fps": 59.942,
+      "p50": 16.562,
+      "p95": 20.511,
+      "p99": 21.582,
+      "unique_p95": 20.511,
+      "unique_p99": 21.582,
+      "low1_per_s": 45.59,
+      "worst": 22.238,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 14.364,
+      "gpu_p95": 16.324,
+      "mean_triangles": 3178206,
+      "mean_draws": 1227,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.352,
+      "gpu_mean": 14.05
+    },
+    {
+      "index": 17,
+      "seconds": 7.9784,
+      "samples": 480,
+      "intervals": 479,
+      "zero": 0,
+      "duplicates": 0,
+      "fps": 60.037,
+      "unique_fps": 60.037,
+      "p50": 16.721,
+      "p95": 20.584,
+      "p99": 21.961,
+      "unique_p95": 20.584,
+      "unique_p99": 21.961,
+      "low1_per_s": 44.748,
+      "worst": 22.597,
+      "over25": 0,
+      "over33": 0,
+      "over50": 0,
+      "full": 100.0,
+      "width": [
+        1920,
+        1920
+      ],
+      "widths": {
+        "1920": 480
+      },
+      "display": [
+        "1920×1080"
+      ],
+      "gpu_p50": 14.76,
+      "gpu_p95": 18.19,
+      "mean_triangles": 3446741,
+      "mean_draws": 1731,
+      "engine_attempts": 480,
+      "skipped": 0,
+      "engine_p95": 18.436,
+      "gpu_mean": 14.428
+    }
+  ]
+}

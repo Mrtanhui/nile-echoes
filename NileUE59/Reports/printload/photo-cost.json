@@ -1,0 +1,137 @@
+{
+  "camera": {
+    "era": 1,
+    "day": 2,
+    "eye": [
+      330.6630554199219,
+      -235.28521728515625,
+      4.718104362487793
+    ],
+    "target": [
+      340.3992614746094,
+      -234.35748291015625,
+      2.633505344390869
+    ],
+    "fov": 73,
+    "samples": 48,
+    "width": 2560,
+    "height": 1440,
+    "saveBlend": true
+  },
+  "trials": [
+    {
+      "source": "printload-cpuA",
+      "device": "CPU",
+      "threads": 6,
+      "blender_seconds": 636.44,
+      "serial_first": 50,
+      "serial_last": 38399,
+      "seconds": 639.319038,
+      "passes": 38359,
+      "unique": 38350,
+      "widths": {
+        "1920": 37865,
+        "1792": 240,
+        "1664": 245
+      },
+      "full": 98.735,
+      "rate": 59.9841,
+      "p95": 19.46,
+      "p99": 20.036,
+      "low1": 48.231,
+      "over50": 1,
+      "max": 91.217,
+      "scene_gpu_p95": 18.521
+    },
+    {
+      "source": "printload-metalA",
+      "device": "Metal",
+      "threads": null,
+      "blender_seconds": 80.41,
+      "serial_first": 59,
+      "serial_last": 3113,
+      "seconds": 82.040929,
+      "passes": 4199,
+      "unique": 3055,
+      "widths": {
+        "1920": 1341,
+        "1664": 164,
+        "1376": 1352,
+        "1536": 198
+      },
+      "full": 43.895,
+      "rate": 37.2253,
+      "p95": 64.207,
+      "p99": 86.873,
+      "low1": 10.324,
+      "over50": 442,
+      "max": 159.608,
+      "scene_gpu_p95": 63.161
+    },
+    {
+      "source": "printload-metalB",
+      "device": "Metal",
+      "threads": null,
+      "blender_seconds": 79.71,
+      "serial_first": 56,
+      "serial_last": 3027,
+      "seconds": 81.275222,
+      "passes": 4083,
+      "unique": 2972,
+      "widths": {
+        "1920": 1298,
+        "1664": 174,
+        "1376": 1275,
+        "1536": 225
+      },
+      "full": 43.674,
+      "rate": 36.5548,
+      "p95": 63.448,
+      "p99": 84.465,
+      "low1": 10.871,
+      "over50": 458,
+      "max": 178.578,
+      "scene_gpu_p95": 64.12
+    },
+    {
+      "source": "printload-cpuB",
+      "device": "CPU",
+      "threads": 6,
+      "blender_seconds": 725.43,
+      "serial_first": 56,
+      "serial_last": 43672,
+      "seconds": 726.973396,
+      "passes": 43618,
+      "unique": 43617,
+      "widths": {
+        "1920": 43617
+      },
+      "full": 100.0,
+      "rate": 59.9967,
+      "p95": 19.438,
+      "p99": 20.074,
+      "low1": 48.855,
+      "over50": 1,
+      "max": 52.027,
+      "scene_gpu_p95": 17.71
+    }
+  ],
+  "summary": {
+    "CPU": {
+      "blender_seconds": 680.935,
+      "rate": 59.9908,
+      "p95": 19.447,
+      "low1": 48.558,
+      "over50": 2,
+      "full": 99.408
+    },
+    "Metal": {
+      "blender_seconds": 80.06,
+      "rate": 36.8916,
+      "p95": 63.874,
+      "low1": 10.569,
+      "over50": 900,
+      "full": 43.786
+    }
+  }
+}

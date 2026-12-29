@@ -1,0 +1,211 @@
+{
+  "source": "ship-extra",
+  "note": "All actions after 1.25s pre-roll, including the first second of every segment. Maximum intervals use unrounded frame times.",
+  "skipped": {
+    "startup": 4,
+    "entry": 15,
+    "steady": 0
+  },
+  "ue": {
+    "total": {
+      "frames": 9705,
+      "seconds": 161.98686,
+      "rate": 59.906,
+      "low1_per_s": 39.435,
+      "p95": 20.605,
+      "p99": 22.615,
+      "max": 40.168,
+      "over33": 11,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "沙地骑行",
+        "max": 27.502
+      },
+      {
+        "route": 2,
+        "label": "运河马车",
+        "max": 26.746
+      },
+      {
+        "route": 3,
+        "label": "店内环视",
+        "max": 29.662
+      },
+      {
+        "route": 4,
+        "label": "吉萨近景",
+        "max": 21.422
+      },
+      {
+        "route": 5,
+        "label": "夕照转桨",
+        "max": 27.668
+      },
+      {
+        "route": 6,
+        "label": "夜间驾驶舱",
+        "max": 37.163
+      },
+      {
+        "route": 7,
+        "label": "沙地骑行",
+        "max": 22.615
+      },
+      {
+        "route": 8,
+        "label": "运河马车",
+        "max": 37.096
+      },
+      {
+        "route": 9,
+        "label": "店内环视",
+        "max": 24.799
+      },
+      {
+        "route": 10,
+        "label": "吉萨近景",
+        "max": 25.858
+      },
+      {
+        "route": 11,
+        "label": "夕照转桨",
+        "max": 24.021
+      },
+      {
+        "route": 12,
+        "label": "夜间驾驶舱",
+        "max": 22.302
+      },
+      {
+        "route": 13,
+        "label": "沙地骑行",
+        "max": 22.665
+      },
+      {
+        "route": 14,
+        "label": "运河马车",
+        "max": 40.168
+      },
+      {
+        "route": 15,
+        "label": "店内环视",
+        "max": 22.802
+      },
+      {
+        "route": 16,
+        "label": "吉萨近景",
+        "max": 22.735
+      },
+      {
+        "route": 17,
+        "label": "夕照转桨",
+        "max": 26.797
+      }
+    ]
+  },
+  "scene": {
+    "total": {
+      "frames": 9705,
+      "seconds": 161.98494,
+      "rate": 59.907,
+      "low1_per_s": 39.092,
+      "p95": 20.96,
+      "p99": 22.942,
+      "max": 42.904,
+      "over33": 4,
+      "over50": 0,
+      "over100": 0
+    },
+    "cuts": [
+      {
+        "route": 1,
+        "label": "沙地骑行",
+        "max": 21.681
+      },
+      {
+        "route": 2,
+        "label": "运河马车",
+        "max": 36.52
+      },
+      {
+        "route": 3,
+        "label": "店内环视",
+        "max": 28.733
+      },
+      {
+        "route": 4,
+        "label": "吉萨近景",
+        "max": 22.375
+      },
+      {
+        "route": 5,
+        "label": "夕照转桨",
+        "max": 31.072
+      },
+      {
+        "route": 6,
+        "label": "夜间驾驶舱",
+        "max": 36.101
+      },
+      {
+        "route": 7,
+        "label": "沙地骑行",
+        "max": 22.535
+      },
+      {
+        "route": 8,
+        "label": "运河马车",
+        "max": 41.555
+      },
+      {
+        "route": 9,
+        "label": "店内环视",
+        "max": 22.849
+      },
+      {
+        "route": 10,
+        "label": "吉萨近景",
+        "max": 20.384
+      },
+      {
+        "route": 11,
+        "label": "夕照转桨",
+        "max": 25.047
+      },
+      {
+        "route": 12,
+        "label": "夜间驾驶舱",
+        "max": 28.731
+      },
+      {
+        "route": 13,
+        "label": "沙地骑行",
+        "max": 23.93
+      },
+      {
+        "route": 14,
+        "label": "运河马车",
+        "max": 42.904
+      },
+      {
+        "route": 15,
+        "label": "店内环视",
+        "max": 22.637
+      },
+      {
+        "route": 16,
+        "label": "吉萨近景",
+        "max": 20.602
+      },
+      {
+        "route": 17,
+        "label": "夕照转桨",
+        "max": 28.764
+      }
+    ]
+  }
+}

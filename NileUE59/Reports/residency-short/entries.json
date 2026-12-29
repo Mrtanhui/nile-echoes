@@ -1,0 +1,1518 @@
+{
+  "summary": {
+    "without": {
+      "trials": [
+        "residency-short-coldA",
+        "residency-short-coldB"
+      ],
+      "crossing": {
+        "count": 22,
+        "mean": 57.646,
+        "median": 48.787,
+        "p95": 143.605,
+        "worst": 159.993,
+        "over50": 7,
+        "over100": 2
+      },
+      "within": {
+        "count": 48,
+        "mean": 25.988,
+        "median": 23.265,
+        "p95": 36.149,
+        "worst": 118.813,
+        "over50": 1,
+        "over100": 1
+      },
+      "first_scene_gpu": {
+        "count": 22,
+        "mean": 55.708,
+        "median": 50.204,
+        "p95": 133.726,
+        "worst": 151.771,
+        "over50": 12,
+        "over100": 2
+      },
+      "peak_gpu": {
+        "count": 22,
+        "mean": 55.708,
+        "median": 50.204,
+        "p95": 133.726,
+        "worst": 151.771,
+        "over50": 12,
+        "over100": 2
+      },
+      "peak_memory_mib": 7092.62,
+      "total_ue_over50": 8,
+      "entry_skips": 77,
+      "steady_skips": 1,
+      "avg_rate": 59.596
+    },
+    "with": {
+      "trials": [
+        "residency-short-warmA",
+        "residency-short-warmB"
+      ],
+      "crossing": {
+        "count": 22,
+        "mean": 27.352,
+        "median": 23.829,
+        "p95": 38.036,
+        "worst": 38.684,
+        "over50": 0,
+        "over100": 0
+      },
+      "within": {
+        "count": 48,
+        "mean": 23.688,
+        "median": 23.761,
+        "p95": 33.249,
+        "worst": 34.476,
+        "over50": 0,
+        "over100": 0
+      },
+      "first_scene_gpu": {
+        "count": 22,
+        "mean": 13.096,
+        "median": 8.526,
+        "p95": 25.901,
+        "worst": 33.74,
+        "over50": 0,
+        "over100": 0
+      },
+      "peak_gpu": {
+        "count": 22,
+        "mean": 24.915,
+        "median": 19.288,
+        "p95": 42.281,
+        "worst": 44.379,
+        "over50": 0,
+        "over100": 0
+      },
+      "peak_memory_mib": 7186.26,
+      "total_ue_over50": 0,
+      "entry_skips": 28,
+      "steady_skips": 0,
+      "avg_rate": 59.871
+    }
+  },
+  "traces": [
+    {
+      "name": "residency-short-coldA",
+      "hint": false,
+      "ue": {
+        "frames": 6436,
+        "seconds": 107.97567,
+        "rate": 59.597,
+        "low1_per_s": 30.214,
+        "p95": 21.255,
+        "p99": 23.717,
+        "max": 159.993,
+        "over33": 17,
+        "over50": 5,
+        "over100": 1
+      },
+      "warm_message": [],
+      "steady_fps": 59.982,
+      "full": 36.75,
+      "skips": {
+        "startup": 5,
+        "entry": 39,
+        "steady": 0
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 24.427,
+          "gpu_peak": 17.188,
+          "gpu_first": 12.996
+        },
+        {
+          "route": 2,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 20.375,
+          "gpu_peak": 14.283,
+          "gpu_first": 10.57
+        },
+        {
+          "route": 3,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 159.993,
+          "gpu_peak": 151.771,
+          "gpu_first": 151.771
+        },
+        {
+          "route": 4,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 26.844,
+          "gpu_peak": 12.058,
+          "gpu_first": 6.994
+        },
+        {
+          "route": 5,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 25.248,
+          "gpu_peak": 11.358,
+          "gpu_first": 6.369
+        },
+        {
+          "route": 6,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 50.187,
+          "gpu_peak": 43.157,
+          "gpu_first": 43.157
+        },
+        {
+          "route": 7,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 23.733,
+          "gpu_peak": 19.248,
+          "gpu_first": 13.329
+        },
+        {
+          "route": 8,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.251,
+          "gpu_peak": 17.414,
+          "gpu_first": 17.414
+        },
+        {
+          "route": 9,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 50.3,
+          "gpu_peak": 46.714,
+          "gpu_first": 46.714
+        },
+        {
+          "route": 10,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 22.016,
+          "gpu_peak": 14.603,
+          "gpu_first": 11.317
+        },
+        {
+          "route": 11,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.954,
+          "gpu_peak": 23.757,
+          "gpu_first": 12.436
+        },
+        {
+          "route": 12,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 66.686,
+          "gpu_peak": 53.064,
+          "gpu_first": 53.064
+        },
+        {
+          "route": 13,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 36.308,
+          "gpu_peak": 40.773,
+          "gpu_first": 25.819
+        },
+        {
+          "route": 14,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 22.236,
+          "gpu_peak": 17.37,
+          "gpu_first": 14.012
+        },
+        {
+          "route": 15,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 33.149,
+          "gpu_peak": 33.965,
+          "gpu_first": 33.965
+        },
+        {
+          "route": 16,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 26.271,
+          "gpu_peak": 22.72,
+          "gpu_first": 15.795
+        },
+        {
+          "route": 17,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 22.189,
+          "gpu_peak": 17.706,
+          "gpu_first": 13.679
+        },
+        {
+          "route": 18,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 46.977,
+          "gpu_peak": 54.391,
+          "gpu_first": 54.391
+        },
+        {
+          "route": 19,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 35.826,
+          "gpu_peak": 41.474,
+          "gpu_first": 25.749
+        },
+        {
+          "route": 20,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 20.673,
+          "gpu_peak": 17.905,
+          "gpu_first": 12.311
+        },
+        {
+          "route": 21,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 49.265,
+          "gpu_peak": 51.535,
+          "gpu_first": 51.535
+        },
+        {
+          "route": 22,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 25.668,
+          "gpu_peak": 22.842,
+          "gpu_first": 14.719
+        },
+        {
+          "route": 23,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 22.564,
+          "gpu_peak": 16.75,
+          "gpu_first": 14.538
+        },
+        {
+          "route": 24,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 48.532,
+          "gpu_peak": 55.341,
+          "gpu_first": 55.341
+        },
+        {
+          "route": 25,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 22.498,
+          "gpu_peak": 24.16,
+          "gpu_first": 19.102
+        },
+        {
+          "route": 26,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 20.099,
+          "gpu_peak": 14.735,
+          "gpu_first": 13.032
+        },
+        {
+          "route": 27,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 49.26,
+          "gpu_peak": 49.475,
+          "gpu_first": 49.475
+        },
+        {
+          "route": 28,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 22.621,
+          "gpu_peak": 23.786,
+          "gpu_first": 13.684
+        },
+        {
+          "route": 29,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.071,
+          "gpu_peak": 18.3,
+          "gpu_first": 12.497
+        },
+        {
+          "route": 30,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 76.79,
+          "gpu_peak": 60.684,
+          "gpu_first": 60.684
+        },
+        {
+          "route": 31,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 21.108,
+          "gpu_peak": 19.465,
+          "gpu_first": 19.465
+        },
+        {
+          "route": 32,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 20.041,
+          "gpu_peak": 15.408,
+          "gpu_first": 15.069
+        },
+        {
+          "route": 33,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 47.775,
+          "gpu_peak": 56.218,
+          "gpu_first": 56.218
+        },
+        {
+          "route": 34,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 26.215,
+          "gpu_peak": 24.159,
+          "gpu_first": 15.657
+        },
+        {
+          "route": 35,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.255,
+          "gpu_peak": 21.342,
+          "gpu_first": 13.283
+        }
+      ],
+      "over50": [
+        {
+          "ms": 159.993,
+          "age": 0.1669,
+          "route": 3
+        },
+        {
+          "ms": 50.187,
+          "age": 0.0689,
+          "route": 6
+        },
+        {
+          "ms": 50.3,
+          "age": 0.0671,
+          "route": 9
+        },
+        {
+          "ms": 66.686,
+          "age": 0.0855,
+          "route": 12
+        },
+        {
+          "ms": 76.79,
+          "age": 0.0855,
+          "route": 30
+        }
+      ],
+      "memory": 7077.52
+    },
+    {
+      "name": "residency-short-warmA",
+      "hint": true,
+      "ue": {
+        "frames": 6465,
+        "seconds": 107.98493,
+        "rate": 59.86,
+        "low1_per_s": 37.436,
+        "p95": 21.307,
+        "p99": 23.425,
+        "max": 35.645,
+        "over33": 7,
+        "over50": 0,
+        "over100": 0
+      },
+      "warm_message": [
+        "NILE STREAM immutable=3362.56 MiB, allocations=35, current=5906.55 MiB, budget=25559.05 MiB"
+      ],
+      "steady_fps": 60.005,
+      "full": 55.91,
+      "skips": {
+        "startup": 4,
+        "entry": 15,
+        "steady": 0
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 24.981,
+          "gpu_peak": 17.611,
+          "gpu_first": 15.106
+        },
+        {
+          "route": 2,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 23.075,
+          "gpu_peak": 13.382,
+          "gpu_first": 11.266
+        },
+        {
+          "route": 3,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 25.38,
+          "gpu_peak": 9.622,
+          "gpu_first": 6.139
+        },
+        {
+          "route": 4,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 26.69,
+          "gpu_peak": 8.256,
+          "gpu_first": 6.69
+        },
+        {
+          "route": 5,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 27.748,
+          "gpu_peak": 9.122,
+          "gpu_first": 6.62
+        },
+        {
+          "route": 6,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 24.226,
+          "gpu_peak": 10.552,
+          "gpu_first": 10.552
+        },
+        {
+          "route": 7,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 25.78,
+          "gpu_peak": 16.454,
+          "gpu_first": 13.332
+        },
+        {
+          "route": 8,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.102,
+          "gpu_peak": 15.457,
+          "gpu_first": 12.129
+        },
+        {
+          "route": 9,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 22.787,
+          "gpu_peak": 19.207,
+          "gpu_first": 7.228
+        },
+        {
+          "route": 10,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 22.018,
+          "gpu_peak": 18.68,
+          "gpu_first": 10.33
+        },
+        {
+          "route": 11,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 28.458,
+          "gpu_peak": 25.687,
+          "gpu_first": 11.465
+        },
+        {
+          "route": 12,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 33.356,
+          "gpu_peak": 33.393,
+          "gpu_first": 24.542
+        },
+        {
+          "route": 13,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 33.249,
+          "gpu_peak": 43.204,
+          "gpu_first": 30.897
+        },
+        {
+          "route": 14,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 20.419,
+          "gpu_peak": 16.193,
+          "gpu_first": 10.727
+        },
+        {
+          "route": 15,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 22.908,
+          "gpu_peak": 21.16,
+          "gpu_first": 7.713
+        },
+        {
+          "route": 16,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 26.894,
+          "gpu_peak": 24.129,
+          "gpu_first": 17.893
+        },
+        {
+          "route": 17,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 23.906,
+          "gpu_peak": 19.191,
+          "gpu_first": 12.594
+        },
+        {
+          "route": 18,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 35.645,
+          "gpu_peak": 41.563,
+          "gpu_first": 21.051
+        },
+        {
+          "route": 19,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 34.476,
+          "gpu_peak": 31.024,
+          "gpu_first": 22.357
+        },
+        {
+          "route": 20,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 18.581,
+          "gpu_peak": 17.516,
+          "gpu_first": 11.395
+        },
+        {
+          "route": 21,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 19.923,
+          "gpu_peak": 16.712,
+          "gpu_first": 8.42
+        },
+        {
+          "route": 22,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 26.295,
+          "gpu_peak": 22.518,
+          "gpu_first": 18.198
+        },
+        {
+          "route": 23,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.27,
+          "gpu_peak": 16.555,
+          "gpu_first": 15.286
+        },
+        {
+          "route": 24,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 34.364,
+          "gpu_peak": 42.281,
+          "gpu_first": 20.995
+        },
+        {
+          "route": 25,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 20.192,
+          "gpu_peak": 22.801,
+          "gpu_first": 13.706
+        },
+        {
+          "route": 26,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.052,
+          "gpu_peak": 15.33,
+          "gpu_first": 11.042
+        },
+        {
+          "route": 27,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 20.99,
+          "gpu_peak": 17.226,
+          "gpu_first": 7.11
+        },
+        {
+          "route": 28,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 24.765,
+          "gpu_peak": 25.116,
+          "gpu_first": 11.52
+        },
+        {
+          "route": 29,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.991,
+          "gpu_peak": 23.095,
+          "gpu_first": 14.843
+        },
+        {
+          "route": 30,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 33.693,
+          "gpu_peak": 39.778,
+          "gpu_first": 33.74
+        },
+        {
+          "route": 31,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 34.19,
+          "gpu_peak": 35.632,
+          "gpu_first": 26.325
+        },
+        {
+          "route": 32,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 20.027,
+          "gpu_peak": 16.824,
+          "gpu_first": 12.476
+        },
+        {
+          "route": 33,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 22.187,
+          "gpu_peak": 19.557,
+          "gpu_first": 6.728
+        },
+        {
+          "route": 34,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 25.051,
+          "gpu_peak": 24.255,
+          "gpu_first": 9.728
+        },
+        {
+          "route": 35,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.135,
+          "gpu_peak": 16.945,
+          "gpu_first": 11.508
+        }
+      ],
+      "over50": [],
+      "memory": 7186.26
+    },
+    {
+      "name": "residency-short-warmB",
+      "hint": true,
+      "ue": {
+        "frames": 6467,
+        "seconds": 107.9791,
+        "rate": 59.882,
+        "low1_per_s": 38.332,
+        "p95": 20.7,
+        "p99": 22.984,
+        "max": 38.684,
+        "over33": 7,
+        "over50": 0,
+        "over100": 0
+      },
+      "warm_message": [
+        "NILE STREAM immutable=3362.56 MiB, allocations=35, current=5906.88 MiB, budget=25559.05 MiB"
+      ],
+      "steady_fps": 59.983,
+      "full": 57.23,
+      "skips": {
+        "startup": 5,
+        "entry": 13,
+        "steady": 0
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 26.672,
+          "gpu_peak": 19.041,
+          "gpu_first": 13.165
+        },
+        {
+          "route": 2,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 20.339,
+          "gpu_peak": 15.655,
+          "gpu_first": 10.745
+        },
+        {
+          "route": 3,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 22.601,
+          "gpu_peak": 10.212,
+          "gpu_first": 5.92
+        },
+        {
+          "route": 4,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 24.039,
+          "gpu_peak": 8.987,
+          "gpu_first": 7.288
+        },
+        {
+          "route": 5,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 25.732,
+          "gpu_peak": 9.528,
+          "gpu_first": 5.84
+        },
+        {
+          "route": 6,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 24.982,
+          "gpu_peak": 12.836,
+          "gpu_first": 9.32
+        },
+        {
+          "route": 7,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 22.341,
+          "gpu_peak": 16.353,
+          "gpu_first": 12.991
+        },
+        {
+          "route": 8,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.447,
+          "gpu_peak": 17.323,
+          "gpu_first": 12.376
+        },
+        {
+          "route": 9,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 21.005,
+          "gpu_peak": 17.069,
+          "gpu_first": 6.071
+        },
+        {
+          "route": 10,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 23.796,
+          "gpu_peak": 20.362,
+          "gpu_first": 10.03
+        },
+        {
+          "route": 11,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.229,
+          "gpu_peak": 19.225,
+          "gpu_first": 10.667
+        },
+        {
+          "route": 12,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 35.547,
+          "gpu_peak": 36.482,
+          "gpu_first": 15.113
+        },
+        {
+          "route": 13,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 20.836,
+          "gpu_peak": 22.474,
+          "gpu_first": 17.932
+        },
+        {
+          "route": 14,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.291,
+          "gpu_peak": 16.619,
+          "gpu_first": 13.68
+        },
+        {
+          "route": 15,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 21.364,
+          "gpu_peak": 18.511,
+          "gpu_first": 8.632
+        },
+        {
+          "route": 16,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 23.725,
+          "gpu_peak": 23.894,
+          "gpu_first": 15.352
+        },
+        {
+          "route": 17,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 24.418,
+          "gpu_peak": 17.765,
+          "gpu_first": 13.397
+        },
+        {
+          "route": 18,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 38.036,
+          "gpu_peak": 39.899,
+          "gpu_first": 24.606
+        },
+        {
+          "route": 19,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 21.133,
+          "gpu_peak": 24.899,
+          "gpu_first": 21.431
+        },
+        {
+          "route": 20,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.404,
+          "gpu_peak": 17.567,
+          "gpu_first": 10.698
+        },
+        {
+          "route": 21,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 21.208,
+          "gpu_peak": 18.17,
+          "gpu_first": 6.353
+        },
+        {
+          "route": 22,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 21.48,
+          "gpu_peak": 17.62,
+          "gpu_first": 14.583
+        },
+        {
+          "route": 23,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 25.62,
+          "gpu_peak": 22.786,
+          "gpu_first": 13.568
+        },
+        {
+          "route": 24,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 36.412,
+          "gpu_peak": 41.598,
+          "gpu_first": 25.901
+        },
+        {
+          "route": 25,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 22.566,
+          "gpu_peak": 24.687,
+          "gpu_first": 19.664
+        },
+        {
+          "route": 26,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 18.79,
+          "gpu_peak": 16.816,
+          "gpu_first": 10.537
+        },
+        {
+          "route": 27,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 23.433,
+          "gpu_peak": 19.37,
+          "gpu_first": 7.274
+        },
+        {
+          "route": 28,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 20.612,
+          "gpu_peak": 18.259,
+          "gpu_first": 9.596
+        },
+        {
+          "route": 29,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 22.961,
+          "gpu_peak": 16.762,
+          "gpu_first": 10.022
+        },
+        {
+          "route": 30,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 38.684,
+          "gpu_peak": 44.379,
+          "gpu_first": 18.085
+        },
+        {
+          "route": 31,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 23.118,
+          "gpu_peak": 28.068,
+          "gpu_first": 19.955
+        },
+        {
+          "route": 32,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.22,
+          "gpu_peak": 16.049,
+          "gpu_first": 10.234
+        },
+        {
+          "route": 33,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 23.019,
+          "gpu_peak": 18.542,
+          "gpu_first": 6.624
+        },
+        {
+          "route": 34,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 21.614,
+          "gpu_peak": 16.906,
+          "gpu_first": 11.139
+        },
+        {
+          "route": 35,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 27.276,
+          "gpu_peak": 27.219,
+          "gpu_first": 11.977
+        }
+      ],
+      "over50": [],
+      "memory": 7178.94
+    },
+    {
+      "name": "residency-short-coldB",
+      "hint": false,
+      "ue": {
+        "frames": 6435,
+        "seconds": 107.96125,
+        "rate": 59.595,
+        "low1_per_s": 30.114,
+        "p95": 21.214,
+        "p99": 23.349,
+        "max": 143.605,
+        "over33": 19,
+        "over50": 3,
+        "over100": 2
+      },
+      "warm_message": [],
+      "steady_fps": 59.961,
+      "full": 70.46,
+      "skips": {
+        "startup": 4,
+        "entry": 38,
+        "steady": 1
+      },
+      "cuts": [
+        {
+          "route": 1,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 118.813,
+          "gpu_peak": 117.582,
+          "gpu_first": 13.632
+        },
+        {
+          "route": 2,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 23.718,
+          "gpu_peak": 14.666,
+          "gpu_first": 10.655
+        },
+        {
+          "route": 3,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 143.605,
+          "gpu_peak": 133.726,
+          "gpu_first": 133.726
+        },
+        {
+          "route": 4,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 27.491,
+          "gpu_peak": 10.438,
+          "gpu_first": 8.849
+        },
+        {
+          "route": 5,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 25.158,
+          "gpu_peak": 11.471,
+          "gpu_first": 5.787
+        },
+        {
+          "route": 6,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 48.648,
+          "gpu_peak": 52.898,
+          "gpu_first": 52.898
+        },
+        {
+          "route": 7,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 25.559,
+          "gpu_peak": 20.353,
+          "gpu_first": 13.183
+        },
+        {
+          "route": 8,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 18.679,
+          "gpu_peak": 14.873,
+          "gpu_first": 12.411
+        },
+        {
+          "route": 9,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 34.64,
+          "gpu_peak": 32.64,
+          "gpu_first": 32.64
+        },
+        {
+          "route": 10,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 21.955,
+          "gpu_peak": 21.522,
+          "gpu_first": 14.035
+        },
+        {
+          "route": 11,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 27.099,
+          "gpu_peak": 22.836,
+          "gpu_first": 14.318
+        },
+        {
+          "route": 12,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 46.833,
+          "gpu_peak": 50.123,
+          "gpu_first": 50.123
+        },
+        {
+          "route": 13,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 19.488,
+          "gpu_peak": 16.698,
+          "gpu_first": 14.066
+        },
+        {
+          "route": 14,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.992,
+          "gpu_peak": 14.474,
+          "gpu_first": 11.226
+        },
+        {
+          "route": 15,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 21.551,
+          "gpu_peak": 28.131,
+          "gpu_first": 28.131
+        },
+        {
+          "route": 16,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 24.069,
+          "gpu_peak": 25.042,
+          "gpu_first": 9.621
+        },
+        {
+          "route": 17,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 23.041,
+          "gpu_peak": 22.275,
+          "gpu_first": 15.392
+        },
+        {
+          "route": 18,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 48.926,
+          "gpu_peak": 44.276,
+          "gpu_first": 44.276
+        },
+        {
+          "route": 19,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 36.149,
+          "gpu_peak": 37.506,
+          "gpu_first": 23.377
+        },
+        {
+          "route": 20,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.898,
+          "gpu_peak": 15.302,
+          "gpu_first": 12.46
+        },
+        {
+          "route": 21,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 36.687,
+          "gpu_peak": 34.582,
+          "gpu_first": 34.582
+        },
+        {
+          "route": 22,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 24.191,
+          "gpu_peak": 23.799,
+          "gpu_first": 15.371
+        },
+        {
+          "route": 23,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 25.861,
+          "gpu_peak": 20.357,
+          "gpu_first": 12.298
+        },
+        {
+          "route": 24,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 48.432,
+          "gpu_peak": 50.286,
+          "gpu_first": 50.286
+        },
+        {
+          "route": 25,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 23.103,
+          "gpu_peak": 30.341,
+          "gpu_first": 21.951
+        },
+        {
+          "route": 26,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 19.012,
+          "gpu_peak": 15.794,
+          "gpu_first": 11.272
+        },
+        {
+          "route": 27,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 49.74,
+          "gpu_peak": 46.188,
+          "gpu_first": 46.188
+        },
+        {
+          "route": 28,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 33.548,
+          "gpu_peak": 24.77,
+          "gpu_first": 18.007
+        },
+        {
+          "route": 29,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 22.357,
+          "gpu_peak": 19.97,
+          "gpu_first": 8.749
+        },
+        {
+          "route": 30,
+          "label": "商业街步行",
+          "era": 1,
+          "change": true,
+          "peak": 76.282,
+          "gpu_peak": 59.93,
+          "gpu_first": 59.93
+        },
+        {
+          "route": 31,
+          "label": "黄昏驾车",
+          "era": 1,
+          "change": false,
+          "peak": 21.949,
+          "gpu_peak": 20.542,
+          "gpu_first": 13.494
+        },
+        {
+          "route": 32,
+          "label": "夜街转头",
+          "era": 1,
+          "change": false,
+          "peak": 22.712,
+          "gpu_peak": 25.675,
+          "gpu_first": 16.427
+        },
+        {
+          "route": 33,
+          "label": "码头环视",
+          "era": 0,
+          "change": true,
+          "peak": 33.962,
+          "gpu_peak": 36.48,
+          "gpu_first": 36.48
+        },
+        {
+          "route": 34,
+          "label": "日落行船",
+          "era": 0,
+          "change": false,
+          "peak": 20.64,
+          "gpu_peak": 18.464,
+          "gpu_first": 14.691
+        },
+        {
+          "route": 35,
+          "label": "夜航第一人称",
+          "era": 0,
+          "change": false,
+          "peak": 23.427,
+          "gpu_peak": 23.526,
+          "gpu_first": 9.916
+        }
+      ],
+      "over50": [
+        {
+          "ms": 118.813,
+          "age": 0.2167,
+          "route": 1
+        },
+        {
+          "ms": 143.605,
+          "age": 0.1478,
+          "route": 3
+        },
+        {
+          "ms": 76.282,
+          "age": 0.0893,
+          "route": 30
+        }
+      ],
+      "memory": 7092.62
+    }
+  ]
+}

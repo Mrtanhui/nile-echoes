@@ -1,0 +1,82 @@
+{
+  "first": {
+    "backbuffer": [
+      1920,
+      1080
+    ],
+    "scene": [
+      1920,
+      1080
+    ],
+    "ui": [
+      1920,
+      1080
+    ],
+    "quality": 1,
+    "confirmed": 233
+  },
+  "small": {
+    "backbuffer": [
+      1280,
+      720
+    ],
+    "scene": [
+      1280,
+      720
+    ],
+    "ui": [
+      1280,
+      720
+    ],
+    "quality": 1,
+    "confirmed": 246
+  },
+  "tall": {
+    "backbuffer": [
+      1728,
+      1118
+    ],
+    "scene": [
+      1728,
+      1118
+    ],
+    "ui": [
+      1728,
+      1118
+    ],
+    "quality": 1,
+    "confirmed": 239
+  },
+  "wide": {
+    "backbuffer": [
+      2560,
+      1440
+    ],
+    "scene": [
+      1920,
+      1080
+    ],
+    "ui": [
+      1920,
+      1080
+    ],
+    "quality": 1,
+    "confirmed": 228
+  },
+  "fixed": {
+    "backbuffer": [
+      2560,
+      1440
+    ],
+    "scene": [
+      2560,
+      1440
+    ],
+    "ui": [
+      2560,
+      1440
+    ],
+    "quality": 2,
+    "confirmed": 228
+  }
+}

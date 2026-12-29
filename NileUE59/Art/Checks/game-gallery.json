@@ -1,0 +1,94 @@
+[
+  {
+    "key": "street",
+    "source": "01-开罗商业街.png",
+    "source_sha256": "6aa746705563cfe145876bf42c02c98f0e895acf4f82f14e62018a76517f4c1c",
+    "output": "street.jpg",
+    "bytes": 1519404,
+    "sha256": "7ea54034fecb91081ddb711ad04a13c2469afdd58a1d700ef9f820767fff47cf",
+    "quality": 96,
+    "sips": {
+      "pixelWidth": "2560",
+      "pixelHeight": "1440",
+      "typeIdentifier": "public.jpeg",
+      "format": "jpeg",
+      "formatOptions": "default",
+      "dpiWidth": "72.000",
+      "dpiHeight": "72.000",
+      "samplesPerPixel": "3",
+      "bitsPerSample": "8",
+      "hasAlpha": "no",
+      "space": "RGB",
+      "profile": "sRGB IEC61966-2.1"
+    }
+  },
+  {
+    "key": "river",
+    "source": "02-尼罗河与吉萨.png",
+    "source_sha256": "936b2092fcc6811652fdcc9d700baffee7e1885b29ed4d418e79988477bf765c",
+    "output": "river.jpg",
+    "bytes": 1263395,
+    "sha256": "e16aec6f8eb547fc4fa4a4dc805ed166334719ecb07a1674d50079e06ca38383",
+    "quality": 96,
+    "sips": {
+      "pixelWidth": "2560",
+      "pixelHeight": "1440",
+      "typeIdentifier": "public.jpeg",
+      "format": "jpeg",
+      "formatOptions": "default",
+      "dpiWidth": "72.000",
+      "dpiHeight": "72.000",
+      "samplesPerPixel": "3",
+      "bitsPerSample": "8",
+      "hasAlpha": "no",
+      "space": "RGB",
+      "profile": "sRGB IEC61966-2.1"
+    }
+  },
+  {
+    "key": "hero",
+    "source": "03-集市人物近景.png",
+    "source_sha256": "f96a999245a65f28dedd8898d661afdf58edf4241ffe7f3b7e25b78dde86bec7",
+    "output": "hero.jpg",
+    "bytes": 707780,
+    "sha256": "c36404741ac2350c78cb79505c0529bebf0f5cb6a133391666bb3dcba279a1b9",
+    "quality": 96,
+    "sips": {
+      "pixelWidth": "2560",
+      "pixelHeight": "1440",
+      "typeIdentifier": "public.jpeg",
+      "format": "jpeg",
+      "formatOptions": "default",
+      "dpiWidth": "72.000",
+      "dpiHeight": "72.000",
+      "samplesPerPixel": "3",
+      "bitsPerSample": "8",
+      "hasAlpha": "no",
+      "space": "RGB",
+      "profile": "sRGB IEC61966-2.1"
+    }
+  },
+  {
+    "key": "night",
+    "source": "04-照相馆夜街.png",
+    "source_sha256": "f7f02374e005cd2c80e9336cced9688e2f8fbdb56cf1e2ebc0a6417d4b092fb0",
+    "output": "night.jpg",
+    "bytes": 1363067,
+    "sha256": "e6da20b581b67787ffb0614e0454de41f19c0a43c26e50c10afea9e0fc5d0d83",
+    "quality": 96,
+    "sips": {
+      "pixelWidth": "2560",
+      "pixelHeight": "1440",
+      "typeIdentifier": "public.jpeg",
+      "format": "jpeg",
+      "formatOptions": "default",
+      "dpiWidth": "72.000",
+      "dpiHeight": "72.000",
+      "samplesPerPixel": "3",
+      "bitsPerSample": "8",
+      "hasAlpha": "no",
+      "space": "RGB",
+      "profile": "sRGB IEC61966-2.1"
+    }
+  }
+]
