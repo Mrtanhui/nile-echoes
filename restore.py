@@ -41,12 +41,13 @@ def archive(folder, download, repo):
     for item in DEV['parts']:
         path = folder / item['name']
         if download and not path.exists() and not path.is_symlink():
-            if not shutil.which('gh'):
-                raise ValueError('请先安装并登录 GitHub CLI，或手动下载全部 Dev 分卷，运行 python3 restore.py --from-dir ~/Downloads')
             print('正在下载', path.name, flush=True)
             with tempfile.TemporaryDirectory(dir=folder) as tmp:
-                subprocess.run(['gh', 'release', 'download', RELEASE['tag'], '--repo', repo,
-                                '--pattern', path.name, '--dir', tmp], cwd=ROOT, check=True)
+                url = f"https://github.com/{repo}/releases/download/{RELEASE['tag']}/{path.name}"
+                subprocess.run(['curl', '--disable', '--fail', '--location', '--proto', '=https',
+                                '--proto-redir', '=https', '--retry', '4', '--retry-delay', '3',
+                                '--connect-timeout', '30', '--progress-bar', '--output',
+                                str(Path(tmp) / path.name), url], cwd=ROOT, check=True)
                 verify(Path(tmp) / path.name, item)
                 os.link(Path(tmp) / path.name, path)
         else:

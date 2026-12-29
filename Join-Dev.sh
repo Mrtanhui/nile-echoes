@@ -1,26 +1,114 @@
 #!/bin/bash
-# Run with bash, with every part in the same directory as this script.
+# Download this release's missing parts, check them, and join without overwriting.
 set -euo pipefail
 cd -- "$(dirname -- "$0")"
-target=NileEchoes-4.0.0-Dev.zip
-test_hash() {
-    if [[ ! -f "$1" || -L "$1" ]]; then echo "缺少文件或遇到链接 $1" >&2; exit 1; fi
-    actual=$(/usr/bin/shasum -a 256 "$1")
-    if [[ "${actual%% *}" != "$2" ]]; then echo "校验失败，请重新下载 $1" >&2; exit 1; fi
+target='NileEchoes-4.0.0-Dev.zip'
+expected='138b2185f6a6ddf61c92459960d901f151f4dcde596d8252a93d93db456b90dd'
+base='https://github.com/Mrtanhui/nile-echoes/releases/download/v4.0.0'
+mode="${1:-download}"
+case "$mode" in download|--offline) ;; *) echo "Usage: bash $0 [--offline]" >&2; exit 2;; esac
+verify() {
+    local actual
+    [[ -f "$1" && ! -L "$1" ]] || return 1
+    actual=$(/usr/bin/shasum -a 256 "$1") || return 1
+    [[ "${actual%% *}" == "$2" ]]
 }
 if [[ -e "$target" || -L "$target" ]]; then
-    test_hash "$target" 138b2185f6a6ddf61c92459960d901f151f4dcde596d8252a93d93db456b90dd
-    echo "已存在完整的 $target，无需重复合并。"
-    exit 0
+    if verify "$target" "$expected"; then echo "已校验 $target，可以解压。"; exit 0; fi
+    echo "同名文件校验失败。请先将它移到其他文件夹，已保留原文件。" >&2
+    exit 1
 fi
-echo '正在检查分卷，请稍候。'
-test_hash NileEchoes-4.0.0-Dev.zip.001 bbac26745791f40140ef0739483310a53a81bc0e7b9b22c2a29d55d99059f24a
-test_hash NileEchoes-4.0.0-Dev.zip.002 3441fc604b00e14f38e16bdd7675a8b729535e5ce25b60073218cc68d65ef74a
-test_hash NileEchoes-4.0.0-Dev.zip.003 e90ff69f9baaecdbe0366b848e1af847bc10646e69787c17c6dbf3770928cd78
-test_hash NileEchoes-4.0.0-Dev.zip.004 c964577bd66c05a0cd3a4ea8a0b00a7cb8edf8c48ed5c0827e2bb1be9fe7e17d
-temporary=$(/usr/bin/mktemp "./.$target.XXXXXXXX")
-trap '/bin/rm -f -- "$temporary"' EXIT
-/bin/cat NileEchoes-4.0.0-Dev.zip.001 NileEchoes-4.0.0-Dev.zip.002 NileEchoes-4.0.0-Dev.zip.003 NileEchoes-4.0.0-Dev.zip.004 > "$temporary"
-test_hash "$temporary" 138b2185f6a6ddf61c92459960d901f151f4dcde596d8252a93d93db456b90dd
-/bin/ln "$temporary" "$target"
-echo "合并和 SHA-256 校验通过。请双击 $target 解压。"
+temp=''
+cleanup() { if [[ -n "$temp" && -f "$temp" ]]; then /bin/rm -f -- "$temp"; fi; }
+trap cleanup EXIT
+parts=()
+while read -r number sha; do
+    part="$target.$number"
+    echo "检查分卷 $number / 64"
+    if [[ ! -e "$part" && ! -L "$part" ]]; then
+        if [[ "$mode" == --offline ]]; then echo "缺少 $part" >&2; exit 1; fi
+        temp=$(/usr/bin/mktemp "./.$part.XXXXXXXX")
+        /usr/bin/curl --disable --fail --location --proto '=https' --proto-redir '=https' \
+            --retry 4 --retry-delay 3 --connect-timeout 30 --progress-bar \
+            --output "$temp" "$base/$part" </dev/null
+        verify "$temp" "$sha" || { echo "下载校验失败，请重试 $part" >&2; exit 1; }
+        /bin/ln "$temp" "$part"
+        cleanup
+        temp=''
+    else
+        verify "$part" "$sha" || { echo "校验失败，请将 $part 移出此文件夹再重试。" >&2; exit 1; }
+    fi
+    parts+=("$part")
+done <<'CHECKSUMS'
+001 09fd11f63dc824dd35fa3fd86b7dd052a940485b5559aae080cf611236ff009d
+002 8a1acb0668dde1bc396e0a9b30b16aa17f053aead71857a054f15fb390ff4790
+003 4dd74f19a475a1fadd529d414a8d415e7a73c29fcc917ebc4685fda8d11b6615
+004 2304f5b18cc5229083b17c430e64011e9101ca8cfebff2055234c60390cbfd39
+005 823023ab02840506be25c7ec10eede485d08297bf007c9092ff58eacacdfcdce
+006 4ccc10b962e0151db2c736c065171c08cdf16d28549aa304cb6407854a95383f
+007 ff3dcde29f5b233636aa52fa3256d0940b9c42da54f773fc4d47a8e79d15fbd5
+008 f90f18ec71d4e8d3903e3ee85f661e7bb91494275fc00325a46e44c1a1f0eabb
+009 e705fd7093322cbb51695689b65626afe2549330e6b2d08dac817a1d93e86ffe
+010 8447c91210e39cdceb46bcdbd7964e66355cc096ecfc7d3f98f7846e1a0a848e
+011 7a557d932e1eeefb1a56010286fd457d373ba2748fc6cfce91b6c8853653dc88
+012 bec517e77374a2ded915a5d285fb6be3fcdd9ca0e633085d9f3a9d3cdde0c144
+013 c91678250c37399c9d0280908cac5f5756ec88f85d860f7dc609febc97c4636f
+014 012d2b4a3cbf67b6ad21449b3640551a4856d2df91bd027ab12ac945dd5f5b60
+015 c60cbc306ab8d3e1cfcca6501ae0b0db16b6620889a16777361804e32b0718a8
+016 41246802c3c7313774f11e1137a4b5085634187accaa3b93d9dc956cec17300e
+017 727b80e18e4a7d481a83deda57dc2399d2bfbe1a1651c2131088e9755e447de1
+018 7215c2f8d0a837922e8178e78adf321f38c68476a6e33b12b6017fae2ae0eb6b
+019 c785f3c00d191a9442ca773ece1948071fc5d161b02aac6245da817ce7b41b69
+020 969458d731931d4dc146bb0b01c77d5effbd0d870cb94f69acc6bd343fae2629
+021 ffd1d9b6945aa6652e97dc80451847b77307344deadce207fafab77d973e53b0
+022 4570ad7124bfa66e976890d00c4423cb4bf7a08a9118d35a344a74590f97f960
+023 0bd7824c8fa74d2000f7a87575b0bb90cba8c21cff14b5d26012de59d6327318
+024 943310ff00f030f3a5e04ee8223f8e7e925608924a68ef09c1af089ae47cc998
+025 3bce6ce90eb4687bbbb93b675292b8928f952200888c6c71a94e0024367c56a3
+026 590e4c074d0aeb1aa399f1ba40d8f5ffcc65bb08618374c58ef336b9bae16461
+027 689b11a37e5b552e87c6e62148016f0b11a4836af7ff7cacd137fb7954643c7c
+028 f4713938d5dfa086fed934e819fa90e24d257dc8ba3e8557e2ce231fc96c724f
+029 3e5f7b33ae05a164f00c61881d8e14da30843ae9859e410a30ef5582a31afff8
+030 69db904bf34c3098f6e12f63701d4c9e914b6f2d155f26da51f7e4e232493245
+031 7beabc4c11a049cce019a0e01ef993dc7a7e02a220b0dec72bf23decb9c0db05
+032 4a5c547491fb4723ccc6baeb068015502f2fc89e2b269a3aa4b4a57882181caf
+033 d6dcdbd17b7a8ee74fd61718c99e77c7d05533b0aae93ec41af2cd0b666b501d
+034 c94323ae4ebd087722aa138fe35309e4ee8f9b653e42fbed541a63c60c15bca0
+035 d7d9b0816fba33f9b75c21142117deb11faf1da5156618944f242654c34443f1
+036 640ab967682927bcb3d64d9196dccb2b526d9318482c1b6c444ecd2ce20b0d6a
+037 a962eb05111581f975302af27ec0cf39788d273c2d4901477d28347b2ae6d338
+038 388a7481a26e5669e53f80b374052a3f4887619f75531690a274b1b438b86a14
+039 4dde45a66d9191cd21d302f27fde42ac9120eba38ee9487079472fde7bb9eef1
+040 ad20222de503303ce5d44c0742b934c59a0142dc51a46123914f1d2060096ce9
+041 2174b9655e497dc16aeb08ded0a19842c10b7b8911f0df4d324ea4c215ed0f5b
+042 fc41794894837906a7581b39712ac5984fe75153b47f88c681422b79c79240d3
+043 60bdeb99af5ba7c3a00e478b6ad2784b8c849283ae04523d452ac895bf6523c7
+044 175408f74475d664e81071dec3eba9f7a294239fa42f3362bfc8ed1087e383e5
+045 cc179b4d1fb7c5195bfdc923be46f67f2c23b8f612787fcbf8f6585c75330101
+046 ce070fb60339b5def533b0e1539b3fc870b605a4849db4444bed656c1d0601af
+047 f6a53d82ddb494397ae7f9cd6e5635d667e02a2bad0d9027ec3524d81ea3ce83
+048 f018768be8c9d3ec8618dbd47c316d00d663d477acb361a92ca5ec3e0dc4b696
+049 ad34ad6e006a3ec16481cfa7d49b10cd20be23a87535be79908776baaa6fd592
+050 59cb549240a490c1a2bb9babc6a51769d654403e05664c21319a54a62ff1fa59
+051 607ee10325dd1a06469cbeee6fe7c8c4bc9e9d512fcb2f788b598af36aa41812
+052 08e68a694c315256e42071b89312c67f06a08c157663b959dc2911bb6f23578c
+053 ad9833e855ba1d7669eb5a83926e74d27ef815d0aae4dc82171e1b3d3dd945d4
+054 7954ae041906a6c72683fb1ddd31bff7308fa5244a7222321818fe86177c7de8
+055 8b0441473b0f67d60294d402eb8969b4677fe534ed58e186f6f534cd8d2b525d
+056 a492d4936cd272eb7bd30c95146219c1f82f7d76cd7a9fc9a0f70b0a5fe7a5c4
+057 296fe7b778be86b1d25811122c20c12fc91cbad8e9d1579cc88c4d157b37ff25
+058 9eed773fab35c2aeabba0a8cb6926eebee8c2e3d8b7bcfffc4ccdac862a69544
+059 32a350e7f8a85ae0ea8fbf76e824559097eed83bee377f240aa421d19870c3b7
+060 f48fe425c0b76f0c0b49bfca12d210227013b7c3ff3556fdb24b0ded77c75800
+061 22aeccdced5e0a5fd80663604bd8475931073e9a95c2415610490b4fac7a310d
+062 5ba066228e05b6cd70767c6fb24d7320f09e0eb60ac92e96927f7e7738d66004
+063 e00495c81fd1382c32289e37e3f8fa18694f16699cae8d6775a5dbda45178137
+064 af90f7b95f3598bc01fad86eaaac1a7092841649d5b61367aae56122ffc084d6
+CHECKSUMS
+echo '正在合并并校验完整 ZIP。'
+temp=$(/usr/bin/mktemp "./.$target.XXXXXXXX")
+/bin/cat "${parts[@]}" > "$temp"
+verify "$temp" "$expected" || { echo '合并校验失败。' >&2; exit 1; }
+/bin/ln "$temp" "$target"
+echo "已校验并生成 $target。请双击解压。"
+

@@ -8,13 +8,163 @@
       "parts": [
         {
           "name": "NileEchoes-4.0.0-Mac.zip.001",
-          "bytes": 1887686757,
-          "sha256": "c392ada3caa04b5611047d852baff3e7047fdfef76fa8f7826c66efdd9270a6d"
+          "bytes": 117980423,
+          "sha256": "416441ebf61300b39eae4d78df5d0936d89ef635e867a40bb31671b06522a2b6"
         },
         {
           "name": "NileEchoes-4.0.0-Mac.zip.002",
-          "bytes": 1887686757,
-          "sha256": "e076add89ad331005db3ad692a33165a02a13dfa8a3c96ec959358d60236755e"
+          "bytes": 117980423,
+          "sha256": "6483570fad138c2320a67929e6817502bd6e7b6f9ec5e8b938c88f1106f301a8"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.003",
+          "bytes": 117980423,
+          "sha256": "18a9d4febfa0ed5366d05e1da1980ec256e22b922fb4a473142225aeb46abbd7"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.004",
+          "bytes": 117980423,
+          "sha256": "27c6ca6cb8a35f5bf0bbb63d6bdfff47b5a354c2e815bf8c4063c8e70aff15fc"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.005",
+          "bytes": 117980423,
+          "sha256": "827eb000f2608fad73651a517e03a47b7e58766f1af4fa99bebb33caf99083f3"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.006",
+          "bytes": 117980423,
+          "sha256": "ea68d7e25d6a3c9fc03263247fbc795201c23c5d1c96a07e0f4f0ab39fbc72b3"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.007",
+          "bytes": 117980423,
+          "sha256": "1b367ccf0d554636bc24e4ffee357d5e8cc95cc01cc03aceecb9161a02a9cea0"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.008",
+          "bytes": 117980423,
+          "sha256": "af079d368672a405c9e7af8503b9d3d878b06b420a2d5f115078fa6fdd858c9b"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.009",
+          "bytes": 117980423,
+          "sha256": "cd3c3a6a208ea9d1af2769ba770e65f6fc8669f7bdc67ca9e73842ded06d2a10"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.010",
+          "bytes": 117980423,
+          "sha256": "23c8b0778cd7c71e2d29ca19011039b64b9dac94ac62a455f523df4d3e1af690"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.011",
+          "bytes": 117980423,
+          "sha256": "4567edadf9b4073fdd1e66f66f9a443dcdb336e2a9cfbf9bb789281f3e3bf125"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.012",
+          "bytes": 117980423,
+          "sha256": "a801d70c8fc97cefc21b46767aa5825b5d1c2525cb8d15bad9b1d778a178cab7"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.013",
+          "bytes": 117980423,
+          "sha256": "153db98d13bad81b8feb804478179886b9a046827994e8c1a1097ab323e0ab02"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.014",
+          "bytes": 117980423,
+          "sha256": "5605c5716c3631eb564cdac915f3a0c515eb29af20167211a03a82648bb2f1c1"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.015",
+          "bytes": 117980423,
+          "sha256": "7c5c79da4fd864dcbcf0aea0513b3f6e2c37e0a6fe7f0e9dba8a5d7667ac4e57"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.016",
+          "bytes": 117980423,
+          "sha256": "7eda0d5df539f7a0a5fce2c207aab0d59a9caf3f8ca5efcb86e15a4f2e1f2519"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.017",
+          "bytes": 117980423,
+          "sha256": "0b8805964ed4c00a632c119a0021f43092c591fed5a8907087cd798e03d7a0d7"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.018",
+          "bytes": 117980423,
+          "sha256": "401987093141a2c7660a7966eaf42d60b7d739fb8608d7f49640c5e9d7b58ae2"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.019",
+          "bytes": 117980423,
+          "sha256": "69093a045c35a95676d6dc989bd0c34a3f4d8f16a332f57844d926f8c2f6df79"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.020",
+          "bytes": 117980423,
+          "sha256": "6af58c50d3d30d96098eb2af163dbf5845652b6ef638bf9780783c3caab12fac"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.021",
+          "bytes": 117980423,
+          "sha256": "9b2b960053cb64b06855a68cc6a92b928ad4483f3c5f60fb3968af726d3fc745"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.022",
+          "bytes": 117980423,
+          "sha256": "7d872b7e6ce3803ac0a2a3ae8e584bc676646003ec2570c81616465e301fae91"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.023",
+          "bytes": 117980423,
+          "sha256": "b4e5a31107051038bf8309c8a862da9a287fae5fe7e70fc1dc1c68741e5dd347"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.024",
+          "bytes": 117980423,
+          "sha256": "d124075eaba377804717e85fe7c3b6a3e7dbc5ce321231882689745fd6d32ed2"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.025",
+          "bytes": 117980423,
+          "sha256": "0b2f912d34707b60d414c5c1006bd0107a1bd53087bab096ea28042c06deda61"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.026",
+          "bytes": 117980423,
+          "sha256": "cd12e1b39463fcbacdcc474222dcaa304a1ef4906f4a1a38a0a2ddb7a1191467"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.027",
+          "bytes": 117980423,
+          "sha256": "9ddff76195f5626a80e7934db0c55cc302e18a152745fbd9952afad9820c18ca"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.028",
+          "bytes": 117980423,
+          "sha256": "373b9a7bd1c5050c34fd472685f4376bdec3ad96185ffee8e30f6be7487f1ed2"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.029",
+          "bytes": 117980423,
+          "sha256": "1d30fb576172fbc6f57ff42a89b63838492d2b12e42a0ec0cad397f41494f915"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.030",
+          "bytes": 117980423,
+          "sha256": "353cd85326e1e505b2d83141575d16a76b0c3019f53915a8989bb743594d2eda"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.031",
+          "bytes": 117980423,
+          "sha256": "4751ffd4c0e48f7cf7fd9dfdb214ef221df59d2691d3022715a92292bae87631"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Mac.zip.032",
+          "bytes": 117980401,
+          "sha256": "86a81e32be8401c37b5d131149a25a06bed883baf190fe691ecaef27b3de863e"
         }
       ]
     },
@@ -25,23 +175,323 @@
       "parts": [
         {
           "name": "NileEchoes-4.0.0-Dev.zip.001",
-          "bytes": 1527788347,
-          "sha256": "bbac26745791f40140ef0739483310a53a81bc0e7b9b22c2a29d55d99059f24a"
+          "bytes": 95486772,
+          "sha256": "09fd11f63dc824dd35fa3fd86b7dd052a940485b5559aae080cf611236ff009d"
         },
         {
           "name": "NileEchoes-4.0.0-Dev.zip.002",
-          "bytes": 1527788347,
-          "sha256": "3441fc604b00e14f38e16bdd7675a8b729535e5ce25b60073218cc68d65ef74a"
+          "bytes": 95486772,
+          "sha256": "8a1acb0668dde1bc396e0a9b30b16aa17f053aead71857a054f15fb390ff4790"
         },
         {
           "name": "NileEchoes-4.0.0-Dev.zip.003",
-          "bytes": 1527788347,
-          "sha256": "e90ff69f9baaecdbe0366b848e1af847bc10646e69787c17c6dbf3770928cd78"
+          "bytes": 95486772,
+          "sha256": "4dd74f19a475a1fadd529d414a8d415e7a73c29fcc917ebc4685fda8d11b6615"
         },
         {
           "name": "NileEchoes-4.0.0-Dev.zip.004",
-          "bytes": 1527788347,
-          "sha256": "c964577bd66c05a0cd3a4ea8a0b00a7cb8edf8c48ed5c0827e2bb1be9fe7e17d"
+          "bytes": 95486772,
+          "sha256": "2304f5b18cc5229083b17c430e64011e9101ca8cfebff2055234c60390cbfd39"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.005",
+          "bytes": 95486772,
+          "sha256": "823023ab02840506be25c7ec10eede485d08297bf007c9092ff58eacacdfcdce"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.006",
+          "bytes": 95486772,
+          "sha256": "4ccc10b962e0151db2c736c065171c08cdf16d28549aa304cb6407854a95383f"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.007",
+          "bytes": 95486772,
+          "sha256": "ff3dcde29f5b233636aa52fa3256d0940b9c42da54f773fc4d47a8e79d15fbd5"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.008",
+          "bytes": 95486772,
+          "sha256": "f90f18ec71d4e8d3903e3ee85f661e7bb91494275fc00325a46e44c1a1f0eabb"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.009",
+          "bytes": 95486772,
+          "sha256": "e705fd7093322cbb51695689b65626afe2549330e6b2d08dac817a1d93e86ffe"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.010",
+          "bytes": 95486772,
+          "sha256": "8447c91210e39cdceb46bcdbd7964e66355cc096ecfc7d3f98f7846e1a0a848e"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.011",
+          "bytes": 95486772,
+          "sha256": "7a557d932e1eeefb1a56010286fd457d373ba2748fc6cfce91b6c8853653dc88"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.012",
+          "bytes": 95486772,
+          "sha256": "bec517e77374a2ded915a5d285fb6be3fcdd9ca0e633085d9f3a9d3cdde0c144"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.013",
+          "bytes": 95486772,
+          "sha256": "c91678250c37399c9d0280908cac5f5756ec88f85d860f7dc609febc97c4636f"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.014",
+          "bytes": 95486772,
+          "sha256": "012d2b4a3cbf67b6ad21449b3640551a4856d2df91bd027ab12ac945dd5f5b60"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.015",
+          "bytes": 95486772,
+          "sha256": "c60cbc306ab8d3e1cfcca6501ae0b0db16b6620889a16777361804e32b0718a8"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.016",
+          "bytes": 95486772,
+          "sha256": "41246802c3c7313774f11e1137a4b5085634187accaa3b93d9dc956cec17300e"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.017",
+          "bytes": 95486772,
+          "sha256": "727b80e18e4a7d481a83deda57dc2399d2bfbe1a1651c2131088e9755e447de1"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.018",
+          "bytes": 95486772,
+          "sha256": "7215c2f8d0a837922e8178e78adf321f38c68476a6e33b12b6017fae2ae0eb6b"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.019",
+          "bytes": 95486772,
+          "sha256": "c785f3c00d191a9442ca773ece1948071fc5d161b02aac6245da817ce7b41b69"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.020",
+          "bytes": 95486772,
+          "sha256": "969458d731931d4dc146bb0b01c77d5effbd0d870cb94f69acc6bd343fae2629"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.021",
+          "bytes": 95486772,
+          "sha256": "ffd1d9b6945aa6652e97dc80451847b77307344deadce207fafab77d973e53b0"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.022",
+          "bytes": 95486772,
+          "sha256": "4570ad7124bfa66e976890d00c4423cb4bf7a08a9118d35a344a74590f97f960"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.023",
+          "bytes": 95486772,
+          "sha256": "0bd7824c8fa74d2000f7a87575b0bb90cba8c21cff14b5d26012de59d6327318"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.024",
+          "bytes": 95486772,
+          "sha256": "943310ff00f030f3a5e04ee8223f8e7e925608924a68ef09c1af089ae47cc998"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.025",
+          "bytes": 95486772,
+          "sha256": "3bce6ce90eb4687bbbb93b675292b8928f952200888c6c71a94e0024367c56a3"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.026",
+          "bytes": 95486772,
+          "sha256": "590e4c074d0aeb1aa399f1ba40d8f5ffcc65bb08618374c58ef336b9bae16461"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.027",
+          "bytes": 95486772,
+          "sha256": "689b11a37e5b552e87c6e62148016f0b11a4836af7ff7cacd137fb7954643c7c"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.028",
+          "bytes": 95486772,
+          "sha256": "f4713938d5dfa086fed934e819fa90e24d257dc8ba3e8557e2ce231fc96c724f"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.029",
+          "bytes": 95486772,
+          "sha256": "3e5f7b33ae05a164f00c61881d8e14da30843ae9859e410a30ef5582a31afff8"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.030",
+          "bytes": 95486772,
+          "sha256": "69db904bf34c3098f6e12f63701d4c9e914b6f2d155f26da51f7e4e232493245"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.031",
+          "bytes": 95486772,
+          "sha256": "7beabc4c11a049cce019a0e01ef993dc7a7e02a220b0dec72bf23decb9c0db05"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.032",
+          "bytes": 95486772,
+          "sha256": "4a5c547491fb4723ccc6baeb068015502f2fc89e2b269a3aa4b4a57882181caf"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.033",
+          "bytes": 95486772,
+          "sha256": "d6dcdbd17b7a8ee74fd61718c99e77c7d05533b0aae93ec41af2cd0b666b501d"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.034",
+          "bytes": 95486772,
+          "sha256": "c94323ae4ebd087722aa138fe35309e4ee8f9b653e42fbed541a63c60c15bca0"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.035",
+          "bytes": 95486772,
+          "sha256": "d7d9b0816fba33f9b75c21142117deb11faf1da5156618944f242654c34443f1"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.036",
+          "bytes": 95486772,
+          "sha256": "640ab967682927bcb3d64d9196dccb2b526d9318482c1b6c444ecd2ce20b0d6a"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.037",
+          "bytes": 95486772,
+          "sha256": "a962eb05111581f975302af27ec0cf39788d273c2d4901477d28347b2ae6d338"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.038",
+          "bytes": 95486772,
+          "sha256": "388a7481a26e5669e53f80b374052a3f4887619f75531690a274b1b438b86a14"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.039",
+          "bytes": 95486772,
+          "sha256": "4dde45a66d9191cd21d302f27fde42ac9120eba38ee9487079472fde7bb9eef1"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.040",
+          "bytes": 95486772,
+          "sha256": "ad20222de503303ce5d44c0742b934c59a0142dc51a46123914f1d2060096ce9"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.041",
+          "bytes": 95486772,
+          "sha256": "2174b9655e497dc16aeb08ded0a19842c10b7b8911f0df4d324ea4c215ed0f5b"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.042",
+          "bytes": 95486772,
+          "sha256": "fc41794894837906a7581b39712ac5984fe75153b47f88c681422b79c79240d3"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.043",
+          "bytes": 95486772,
+          "sha256": "60bdeb99af5ba7c3a00e478b6ad2784b8c849283ae04523d452ac895bf6523c7"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.044",
+          "bytes": 95486772,
+          "sha256": "175408f74475d664e81071dec3eba9f7a294239fa42f3362bfc8ed1087e383e5"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.045",
+          "bytes": 95486772,
+          "sha256": "cc179b4d1fb7c5195bfdc923be46f67f2c23b8f612787fcbf8f6585c75330101"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.046",
+          "bytes": 95486772,
+          "sha256": "ce070fb60339b5def533b0e1539b3fc870b605a4849db4444bed656c1d0601af"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.047",
+          "bytes": 95486772,
+          "sha256": "f6a53d82ddb494397ae7f9cd6e5635d667e02a2bad0d9027ec3524d81ea3ce83"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.048",
+          "bytes": 95486772,
+          "sha256": "f018768be8c9d3ec8618dbd47c316d00d663d477acb361a92ca5ec3e0dc4b696"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.049",
+          "bytes": 95486772,
+          "sha256": "ad34ad6e006a3ec16481cfa7d49b10cd20be23a87535be79908776baaa6fd592"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.050",
+          "bytes": 95486772,
+          "sha256": "59cb549240a490c1a2bb9babc6a51769d654403e05664c21319a54a62ff1fa59"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.051",
+          "bytes": 95486772,
+          "sha256": "607ee10325dd1a06469cbeee6fe7c8c4bc9e9d512fcb2f788b598af36aa41812"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.052",
+          "bytes": 95486772,
+          "sha256": "08e68a694c315256e42071b89312c67f06a08c157663b959dc2911bb6f23578c"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.053",
+          "bytes": 95486772,
+          "sha256": "ad9833e855ba1d7669eb5a83926e74d27ef815d0aae4dc82171e1b3d3dd945d4"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.054",
+          "bytes": 95486772,
+          "sha256": "7954ae041906a6c72683fb1ddd31bff7308fa5244a7222321818fe86177c7de8"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.055",
+          "bytes": 95486772,
+          "sha256": "8b0441473b0f67d60294d402eb8969b4677fe534ed58e186f6f534cd8d2b525d"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.056",
+          "bytes": 95486772,
+          "sha256": "a492d4936cd272eb7bd30c95146219c1f82f7d76cd7a9fc9a0f70b0a5fe7a5c4"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.057",
+          "bytes": 95486772,
+          "sha256": "296fe7b778be86b1d25811122c20c12fc91cbad8e9d1579cc88c4d157b37ff25"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.058",
+          "bytes": 95486772,
+          "sha256": "9eed773fab35c2aeabba0a8cb6926eebee8c2e3d8b7bcfffc4ccdac862a69544"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.059",
+          "bytes": 95486772,
+          "sha256": "32a350e7f8a85ae0ea8fbf76e824559097eed83bee377f240aa421d19870c3b7"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.060",
+          "bytes": 95486772,
+          "sha256": "f48fe425c0b76f0c0b49bfca12d210227013b7c3ff3556fdb24b0ded77c75800"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.061",
+          "bytes": 95486772,
+          "sha256": "22aeccdced5e0a5fd80663604bd8475931073e9a95c2415610490b4fac7a310d"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.062",
+          "bytes": 95486772,
+          "sha256": "5ba066228e05b6cd70767c6fb24d7320f09e0eb60ac92e96927f7e7738d66004"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.063",
+          "bytes": 95486772,
+          "sha256": "e00495c81fd1382c32289e37e3f8fa18694f16699cae8d6775a5dbda45178137"
+        },
+        {
+          "name": "NileEchoes-4.0.0-Dev.zip.064",
+          "bytes": 95486752,
+          "sha256": "af90f7b95f3598bc01fad86eaaac1a7092841649d5b61367aae56122ffc084d6"
         }
       ]
     }

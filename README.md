@@ -6,8 +6,8 @@
 
 ## 试玩
 
-1. 在 [v4.0.0](https://github.com/Mrtanhui/nile-echoes/releases/tag/v4.0.0) 的 Assets 里下载 `Join-Mac.sh` 和全部 `NileEchoes-4.0.0-Mac.zip.00*` 分卷，保留原名，放到同一个下载文件夹。分卷共约 3.78 GB，建议预留 16 GB。
-2. 如果文件都在 Mac 的下载文件夹，在终端运行以下命令。脚本只在本地校验和合并，不安装软件，也不删除分卷。
+1. 下载 [Join-Mac.sh](https://github.com/Mrtanhui/nile-echoes/releases/download/v4.0.0/Join-Mac.sh)，保留文件名并放入 Mac 的「下载」文件夹。建议预留 16 GB 空间。
+2. 打开终端，运行下面的命令。脚本会从本仓库自动下载 32 个分卷（共约 3.78 GB），校验后合并为 ZIP。中断后重新运行即可继续，已经校验通过的分卷可以复用。
 
 ```bash
 bash ~/Downloads/Join-Mac.sh
@@ -19,17 +19,17 @@ bash ~/Downloads/Join-Mac.sh
 
 ## 参与开发
 
-建议在克隆前预留约 22 GB 用于下载和还原，另留出 UE 编译空间。使用已获仓库访问权限的 GitHub 账号登录 GitHub CLI，在终端运行以下命令。
+建议在克隆前预留约 22 GB 用于下载和还原，另留出 UE 编译空间。本仓库可公开读取。确保已安装 Git、Python 3 和 curl，在终端运行以下命令。
 
 ```bash
-gh repo clone Mrtanhui/nile-echoes
+git clone https://github.com/Mrtanhui/nile-echoes.git
 cd nile-echoes
 python3 restore.py
 ```
 
 首次运行会将约 6.11 GB 的 Dev 分卷下载到被 Git 忽略的 `.cache/`，检查各卷与整包的 SHA-256，按清单只补齐缺失文件。已有文件即使不同也会保留并报告。首次还原 4.0.0 应显示「匹配 2089 项，缺少 0 项，差异 0 项」。另外还有清单本身，共 2090 个工程文件。
 
-也可以在浏览器下载全部 `NileEchoes-4.0.0-Dev.zip.00*` 分卷，放在同一个文件夹。在已克隆的仓库根目录执行 `python3 restore.py --from-dir ~/Downloads` 即可离线还原。若只需要一份独立的原工程，另下 `Join-Dev.sh`，运行 `bash ~/Downloads/Join-Dev.sh` 后将得到的 ZIP 解压到新目录。
+如果只想下载一份完整工程，获取 [Join-Dev.sh](https://github.com/Mrtanhui/nile-echoes/releases/download/v4.0.0/Join-Dev.sh) 后运行 `bash ~/Downloads/Join-Dev.sh`，脚本会自动下载 64 个 Dev 分卷并合并为可独立解压的 ZIP。已下载的 ZIP 或全部 Dev 分卷也可用于离线还原。在已克隆的仓库根目录运行 `python3 restore.py --from-dir ~/Downloads`。两个下载脚本都支持 `--offline`，用于合并已经备齐的分卷。
 
 ### 第一次构建
 
