@@ -14,7 +14,7 @@ verify() {
     [[ "${actual%% *}" == "$2" ]]
 }
 if [[ -e "$target" || -L "$target" ]]; then
-    if verify "$target" "$expected"; then echo "已校验 $target，可以解压。"; exit 0; fi
+    if verify "$target" "$expected"; then echo "已校验 ${target}，可以解压。"; exit 0; fi
     echo "同名文件校验失败。请先将它移到其他文件夹，已保留原文件。" >&2
     exit 1
 fi
@@ -78,5 +78,4 @@ temp=$(/usr/bin/mktemp "./.$target.XXXXXXXX")
 /bin/cat "${parts[@]}" > "$temp"
 verify "$temp" "$expected" || { echo '合并校验失败。' >&2; exit 1; }
 /bin/ln "$temp" "$target"
-echo "已校验并生成 $target。请双击解压。"
-
+echo "已校验并生成 ${target}。请双击解压。"
