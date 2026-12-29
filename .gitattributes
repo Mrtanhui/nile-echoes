@@ -1,0 +1,9 @@
+# Keep the supplied byte stream stable for 工程文件.sha256.
+NileUE59/** -text
+*.umap binary
+*.uasset binary
+*.blend binary
+*.raw binary
+*.metallib binary
+*.sh text eol=lf
+*.py text eol=lf
